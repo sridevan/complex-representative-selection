@@ -1,0 +1,211 @@
+domain,first,second,count,of,share,low,high,population_estimate
+all,current,coverage_first,5729,5962,0.96095,0.956358,0.965075,38201.318206
+all,current,score8_mean,3442,5962,0.577351,0.566136,0.588487,22951.849761
+all,current,M_simplified,3569,5962,0.59869,0.587846,0.609439,23800.16427
+all,current,S,3797,5962,0.636942,0.626152,0.647595,25320.795926
+all,current,S+policy_v2,5116,5962,0.858146,0.850424,0.865531,34114.473954
+all,coverage_first,score8_mean,3361,5962,0.563741,0.552529,0.574888,22410.796181
+all,coverage_first,M_simplified,3584,5962,0.601207,0.590338,0.611977,23900.19913
+all,coverage_first,S,3860,5962,0.647513,0.636711,0.658166,25741.038436
+all,coverage_first,S+policy_v2,5068,5962,0.850079,0.842108,0.857715,33793.794029
+all,score8_mean,M_simplified,3607,5962,0.605008,0.593732,0.616174,24051.317958
+all,score8_mean,S,3874,5962,0.649823,0.638833,0.660656,25832.873126
+all,score8_mean,S+policy_v2,3697,5962,0.620127,0.608947,0.631181,24652.361997
+all,M_simplified,S,5000,5962,0.838679,0.830124,0.846882,33340.588035
+all,M_simplified,S+policy_v2,4143,5962,0.694968,0.684367,0.705367,27627.576846
+all,S,S+policy_v2,4642,5962,0.778628,0.768819,0.788136,30953.356992
+heteromer,current,coverage_first,1132,1161,0.975019,0.965419,0.982004,7546.468103
+heteromer,current,score8_mean,672,1161,0.578663,0.552962,0.603945,4478.741916
+heteromer,current,M_simplified,770,1161,0.662982,0.63876,0.686377,5131.358414
+heteromer,current,S,767,1161,0.660512,0.635944,0.684246,5112.243075
+heteromer,current,S+policy_v2,977,1161,0.841387,0.822621,0.85851,6512.18111
+heteromer,coverage_first,score8_mean,662,1161,0.570054,0.544378,0.595359,4412.113458
+heteromer,coverage_first,M_simplified,768,1161,0.661276,0.636977,0.684753,5118.152878
+heteromer,coverage_first,S,777,1161,0.669135,0.644488,0.692888,5178.980996
+heteromer,coverage_first,S+policy_v2,973,1161,0.837927,0.818905,0.855305,6485.401226
+heteromer,score8_mean,M_simplified,687,1161,0.591682,0.565892,0.616976,4579.505561
+heteromer,score8_mean,S,706,1161,0.608104,0.582594,0.633038,4706.613862
+heteromer,score8_mean,S+policy_v2,679,1161,0.584879,0.559043,0.610256,4526.851256
+heteromer,M_simplified,S,1011,1161,0.87084,0.852422,0.887264,6740.141744
+heteromer,M_simplified,S+policy_v2,900,1161,0.775123,0.752626,0.796129,5999.308599
+heteromer,S,S+policy_v2,950,1161,0.818262,0.797016,0.837737,6333.195341
+homomer,current,coverage_first,2414,2534,0.952795,0.944981,0.959547,16100.830926
+homomer,current,score8_mean,1530,2534,0.603954,0.58692,0.620739,10205.929527
+homomer,current,M_simplified,1533,2534,0.605246,0.588567,0.621683,10227.76336
+homomer,current,S,1646,2534,0.649833,0.633461,0.665858,10981.213664
+homomer,current,S+policy_v2,2212,2534,0.873131,0.861673,0.883768,14754.634944
+homomer,coverage_first,score8_mean,1485,2534,0.586187,0.569083,0.603085,9905.696432
+homomer,coverage_first,M_simplified,1535,2534,0.606019,0.589279,0.622514,10240.832596
+homomer,coverage_first,S,1669,2534,0.658896,0.642455,0.674964,11134.375488
+homomer,coverage_first,S+policy_v2,2178,2534,0.859689,0.847567,0.870994,14527.475443
+homomer,score8_mean,M_simplified,1581,2534,0.624008,0.606768,0.640938,10544.809881
+homomer,score8_mean,S,1717,2534,0.677686,0.661086,0.693849,11451.891894
+homomer,score8_mean,S+policy_v2,1651,2534,0.651647,0.634676,0.668242,11011.876848
+homomer,M_simplified,S,2110,2534,0.832718,0.819168,0.845445,14071.71565
+homomer,M_simplified,S+policy_v2,1753,2534,0.691937,0.675494,0.707908,11692.724395
+homomer,S,S+policy_v2,1968,2534,0.776701,0.761481,0.791216,13125.106696
+monomer,current,coverage_first,2183,2267,0.962862,0.955312,0.969178,14554.019177
+monomer,current,score8_mean,1240,2267,0.546938,0.528562,0.565188,8267.178318
+monomer,current,M_simplified,1266,2267,0.558441,0.540649,0.576084,8441.042496
+monomer,current,S,1384,2267,0.610461,0.592607,0.628022,9227.339187
+monomer,current,S+policy_v2,1927,2267,0.849973,0.836976,0.862105,12847.6579
+monomer,coverage_first,score8_mean,1214,2267,0.535414,0.517144,0.55359,8092.986291
+monomer,coverage_first,M_simplified,1281,2267,0.565068,0.547265,0.582705,8541.213656
+monomer,coverage_first,S,1414,2267,0.623715,0.6059,0.641202,9427.681952
+monomer,coverage_first,S+policy_v2,1917,2267,0.845557,0.832355,0.857898,12780.91736
+monomer,score8_mean,M_simplified,1339,2267,0.590591,0.57218,0.608751,8927.002516
+monomer,score8_mean,S,1451,2267,0.640035,0.621935,0.657745,9674.36737
+monomer,score8_mean,S+policy_v2,1367,2267,0.602938,0.584626,0.620966,9113.633893
+monomer,M_simplified,S,1879,2267,0.828873,0.81463,0.842234,12528.730641
+monomer,M_simplified,S+policy_v2,1490,2267,0.657314,0.639505,0.67469,9935.543852
+monomer,S,S+policy_v2,1724,2267,0.760488,0.743986,0.776245,11495.054955
+monomer/em,current,coverage_first,37,40,0.925284,0.806968,0.973465,251.809531
+monomer/em,current,score8_mean,18,40,0.450919,0.320049,0.588951,122.714289
+monomer/em,current,M_simplified,27,40,0.675941,0.538182,0.788737,183.952386
+monomer/em,current,S,24,40,0.601225,0.469352,0.719884,163.619052
+monomer/em,current,S+policy_v2,32,40,0.800758,0.669437,0.888592,217.920641
+monomer/em,coverage_first,score8_mean,17,40,0.426013,0.299352,0.563189,115.936511
+monomer/em,coverage_first,M_simplified,28,40,0.700846,0.562042,0.810491,190.730164
+monomer/em,coverage_first,S,25,40,0.62613,0.491842,0.743442,170.39683
+monomer/em,coverage_first,S+policy_v2,33,40,0.825663,0.695624,0.907531,224.698419
+monomer/em,score8_mean,M_simplified,23,40,0.575736,0.433886,0.706118,156.682544
+monomer/em,score8_mean,S,25,40,0.625547,0.480093,0.751381,170.2381
+monomer/em,score8_mean,S+policy_v2,19,40,0.475824,0.341195,0.614061,129.492067
+monomer/em,M_simplified,S,33,40,0.825663,0.695624,0.907531,224.698419
+monomer/em,M_simplified,S+policy_v2,31,40,0.775561,0.636555,0.872086,211.063498
+monomer/em,S,S+policy_v2,32,40,0.800467,0.662456,0.891307,217.841276
+monomer/mixed,current,coverage_first,33,43,0.764575,0.633887,0.85899,219.432912
+monomer/mixed,current,score8_mean,26,43,0.603089,0.462178,0.728749,173.086589
+monomer/mixed,current,M_simplified,15,43,0.346697,0.229675,0.485747,99.50217
+monomer/mixed,current,S,16,43,0.370424,0.248746,0.511127,106.311694
+monomer/mixed,current,S+policy_v2,21,43,0.486297,0.352748,0.621831,139.567107
+monomer/mixed,coverage_first,score8_mean,22,43,0.508183,0.378332,0.636939,145.848493
+monomer/mixed,coverage_first,M_simplified,20,43,0.46349,0.330813,0.601546,133.021652
+monomer/mixed,coverage_first,S,22,43,0.510943,0.372936,0.647302,146.6407
+monomer/mixed,coverage_first,S+policy_v2,24,43,0.555636,0.419134,0.684228,159.467541
+monomer/mixed,score8_mean,M_simplified,21,43,0.485376,0.355108,0.617663,139.303038
+monomer/mixed,score8_mean,S,16,43,0.370424,0.248746,0.511127,106.311694
+monomer/mixed,score8_mean,S+policy_v2,18,43,0.416957,0.289213,0.556916,119.666673
+monomer/mixed,M_simplified,S,30,43,0.697075,0.55477,0.809514,200.060616
+monomer/mixed,M_simplified,S+policy_v2,26,43,0.604929,0.462294,0.731688,173.614727
+monomer/mixed,S,S+policy_v2,38,43,0.884127,0.760163,0.94837,253.744601
+monomer/other,current,coverage_first,193,200,0.964862,0.932467,0.982017,1285.666912
+monomer/other,current,score8_mean,86,200,0.429879,0.369062,0.492889,572.808639
+monomer/other,current,M_simplified,73,200,0.364385,0.308214,0.424511,485.538229
+monomer/other,current,S,90,200,0.449481,0.38865,0.511861,598.927611
+monomer/other,current,S+policy_v2,142,200,0.709778,0.649534,0.763438,945.770225
+monomer/other,coverage_first,score8_mean,80,200,0.399761,0.34058,0.46202,532.676565
+monomer/other,coverage_first,M_simplified,73,200,0.364385,0.308214,0.424511,485.538229
+monomer/other,coverage_first,S,90,200,0.449481,0.38865,0.511861,598.927611
+monomer/other,coverage_first,S+policy_v2,138,200,0.689699,0.62916,0.744371,919.015509
+monomer/other,score8_mean,M_simplified,97,200,0.484617,0.423001,0.546703,645.74562
+monomer/other,score8_mean,S,104,200,0.519896,0.456604,0.582556,692.755478
+monomer/other,score8_mean,S+policy_v2,104,200,0.519844,0.456909,0.582155,692.685535
+monomer/other,M_simplified,S,143,200,0.715037,0.654771,0.768501,952.777416
+monomer/other,M_simplified,S+policy_v2,108,200,0.539734,0.476277,0.601928,719.188396
+monomer/other,S,S+policy_v2,148,200,0.739703,0.679974,0.791699,985.645051
+monomer/xray,current,coverage_first,1920,1984,0.967737,0.96002,0.974005,12797.109822
+monomer/xray,current,score8_mean,1110,1984,0.559491,0.53985,0.578948,7398.568801
+monomer/xray,current,M_simplified,1151,1984,0.580172,0.561064,0.599043,7672.049711
+monomer/xray,current,S,1254,1984,0.632081,0.613031,0.650728,8358.48083
+monomer/xray,current,S+policy_v2,1732,1984,0.873005,0.859851,0.88509,11544.399927
+monomer/xray,coverage_first,score8_mean,1095,1984,0.551926,0.532344,0.571347,7298.524722
+monomer/xray,coverage_first,M_simplified,1160,1984,0.5847,0.565607,0.603542,7731.923611
+monomer/xray,coverage_first,S,1277,1984,0.643669,0.624699,0.6622,8511.716811
+monomer/xray,coverage_first,S+policy_v2,1722,1984,0.867964,0.854547,0.880317,11477.735891
+monomer/xray,score8_mean,M_simplified,1198,1984,0.603859,0.584173,0.623214,7985.271314
+monomer/xray,score8_mean,S,1306,1984,0.65829,0.639024,0.677048,8705.062098
+monomer/xray,score8_mean,S+policy_v2,1226,1984,0.617963,0.598432,0.637121,8171.789618
+monomer/xray,M_simplified,S,1673,1984,0.843271,0.828477,0.857008,11151.19419
+monomer/xray,M_simplified,S+policy_v2,1325,1984,0.667865,0.648924,0.686278,8831.677231
+monomer/xray,S,S+policy_v2,1506,1984,0.759076,0.74137,0.775936,10037.824027
+monomer/all negative,current,coverage_first,811,840,0.965403,0.952167,0.975071,5408.503749
+monomer/all negative,current,score8_mean,439,840,0.522579,0.491682,0.553303,2927.658509
+monomer/all negative,current,M_simplified,525,840,0.625087,0.594902,0.65433,3501.944805
+monomer/all negative,current,S,539,840,0.641739,0.611769,0.670642,3595.236537
+monomer/all negative,current,S+policy_v2,768,840,0.914293,0.895633,0.929879,5122.172514
+monomer/all negative,coverage_first,score8_mean,424,840,0.504667,0.473948,0.535351,2827.309713
+monomer/all negative,coverage_first,M_simplified,530,840,0.631048,0.600901,0.660206,3535.340468
+monomer/all negative,coverage_first,S,552,840,0.65725,0.627477,0.685835,3682.133137
+monomer/all negative,coverage_first,S+policy_v2,760,840,0.904781,0.885207,0.921314,5068.881361
+monomer/all negative,score8_mean,M_simplified,352,840,0.419187,0.388933,0.45006,2348.421492
+monomer/all negative,score8_mean,S,357,840,0.425262,0.395032,0.456061,2382.455647
+monomer/all negative,score8_mean,S+policy_v2,440,840,0.523842,0.492977,0.554525,2934.734162
+monomer/all negative,M_simplified,S,751,840,0.894106,0.873456,0.911726,5009.074387
+monomer/all negative,M_simplified,S+policy_v2,568,840,0.676352,0.646752,0.704604,3789.146548
+monomer/all negative,S,S+policy_v2,611,840,0.727446,0.698917,0.754223,4075.394199
+monomer/all positive,current,coverage_first,675,684,0.986834,0.976174,0.99276,4499.340323
+monomer/all positive,current,score8_mean,447,684,0.653506,0.620107,0.685458,2979.576377
+monomer/all positive,current,M_simplified,426,684,0.622824,0.589228,0.655279,2839.68363
+monomer/all positive,current,S,476,684,0.695875,0.663327,0.726575,3172.753786
+monomer/all positive,current,S+policy_v2,644,684,0.941551,0.923223,0.955714,4292.881035
+monomer/all positive,coverage_first,score8_mean,448,684,0.654969,0.621576,0.6869,2986.246796
+monomer/all positive,coverage_first,M_simplified,430,684,0.628677,0.595123,0.661034,2866.370098
+monomer/all positive,coverage_first,S,481,684,0.703196,0.670797,0.733672,3206.128933
+monomer/all positive,coverage_first,S+policy_v2,641,684,0.937164,0.918285,0.95191,4272.87755
+monomer/all positive,score8_mean,M_simplified,530,684,0.774903,0.745133,0.802119,3533.071409
+monomer/all positive,score8_mean,S,575,684,0.840662,0.81395,0.864178,3832.888041
+monomer/all positive,score8_mean,S+policy_v2,477,684,0.697371,0.664805,0.728067,3179.571362
+monomer/all positive,M_simplified,S,588,684,0.859697,0.8342,0.881829,3919.676972
+monomer/all positive,M_simplified,S+policy_v2,461,684,0.673972,0.641084,0.705233,3072.889386
+monomer/all positive,S,S+policy_v2,516,684,0.754324,0.723436,0.782799,3439.242961
+monomer/both signs,current,coverage_first,697,743,0.937925,0.920223,0.951905,4646.175105
+monomer/both signs,current,score8_mean,354,743,0.476403,0.443789,0.509219,2359.943432
+monomer/both signs,current,M_simplified,315,743,0.42381,0.392173,0.456083,2099.414061
+monomer/both signs,current,S,369,743,0.49647,0.463947,0.529023,2459.348864
+monomer/both signs,current,S+policy_v2,515,743,0.692941,0.662332,0.72194,3432.604351
+monomer/both signs,coverage_first,score8_mean,342,743,0.460149,0.42777,0.492869,2279.429782
+monomer/both signs,coverage_first,M_simplified,321,743,0.431902,0.400145,0.46423,2139.50309
+monomer/both signs,coverage_first,S,381,743,0.512634,0.480072,0.545089,2539.419882
+monomer/both signs,coverage_first,S+policy_v2,516,743,0.694264,0.663734,0.723179,3439.158449
+monomer/both signs,score8_mean,M_simplified,457,743,0.614798,0.582797,0.645836,3045.509615
+monomer/both signs,score8_mean,S,519,743,0.698274,0.667777,0.727116,3459.023682
+monomer/both signs,score8_mean,S+policy_v2,450,743,0.605476,0.573022,0.637025,2999.328369
+monomer/both signs,M_simplified,S,540,743,0.726729,0.696368,0.755122,3599.979282
+monomer/both signs,M_simplified,S+policy_v2,461,743,0.62045,0.588067,0.651795,3073.507918
+monomer/both signs,S,S+policy_v2,597,743,0.803529,0.775915,0.828492,3980.417795
+monomer/not compared,current,coverage_first,0,0,,,,
+monomer/not compared,current,score8_mean,0,0,,,,
+monomer/not compared,current,M_simplified,0,0,,,,
+monomer/not compared,current,S,0,0,,,,
+monomer/not compared,current,S+policy_v2,0,0,,,,
+monomer/not compared,coverage_first,score8_mean,0,0,,,,
+monomer/not compared,coverage_first,M_simplified,0,0,,,,
+monomer/not compared,coverage_first,S,0,0,,,,
+monomer/not compared,coverage_first,S+policy_v2,0,0,,,,
+monomer/not compared,score8_mean,M_simplified,0,0,,,,
+monomer/not compared,score8_mean,S,0,0,,,,
+monomer/not compared,score8_mean,S+policy_v2,0,0,,,,
+monomer/not compared,M_simplified,S,0,0,,,,
+monomer/not compared,M_simplified,S+policy_v2,0,0,,,,
+monomer/not compared,S,S+policy_v2,0,0,,,,
+monomer/seen before,current,coverage_first,109,121,0.899957,0.84342,0.937591,727.815846
+monomer/seen before,current,score8_mean,66,121,0.544331,0.462281,0.624043,440.212665
+monomer/seen before,current,M_simplified,60,121,0.495502,0.41573,0.575504,400.723787
+monomer/seen before,current,S,67,121,0.553378,0.472775,0.631269,447.529283
+monomer/seen before,current,S+policy_v2,89,121,0.735127,0.661817,0.79741,594.514328
+monomer/seen before,coverage_first,score8_mean,62,121,0.51065,0.430351,0.590404,412.974569
+monomer/seen before,coverage_first,M_simplified,65,121,0.536949,0.454838,0.617104,434.243269
+monomer/seen before,coverage_first,S,73,121,0.603245,0.520512,0.680467,487.858289
+monomer/seen before,coverage_first,S+policy_v2,91,121,0.751483,0.677704,0.813032,607.741495
+monomer/seen before,score8_mean,M_simplified,69,121,0.568881,0.487724,0.6465,460.06717
+monomer/seen before,score8_mean,S,69,121,0.569408,0.489097,0.646225,460.492897
+monomer/seen before,score8_mean,S+policy_v2,66,121,0.544194,0.463001,0.623103,440.101939
+monomer/seen before,M_simplified,S,97,121,0.801529,0.727982,0.859042,648.21521
+monomer/seen before,M_simplified,S+policy_v2,78,121,0.644818,0.562106,0.719697,521.478867
+monomer/seen before,S,S+policy_v2,99,121,0.81825,0.745921,0.873482,661.737837
+monomer/unseen,current,coverage_first,2074,2146,0.966418,0.958857,0.972629,13826.203331
+monomer/unseen,current,score8_mean,1174,2146,0.547086,0.528191,0.565846,7826.965653
+monomer/unseen,current,M_simplified,1206,2146,0.561999,0.543664,0.580166,8040.318709
+monomer/unseen,current,S,1317,2146,0.613687,0.59532,0.631737,8779.809904
+monomer/unseen,current,S+policy_v2,1838,2146,0.856465,0.843219,0.868766,12253.143572
+monomer/unseen,coverage_first,score8_mean,1152,2146,0.536814,0.518015,0.555509,7680.011722
+monomer/unseen,coverage_first,M_simplified,1216,2146,0.566657,0.548336,0.584799,8106.970387
+monomer/unseen,coverage_first,S,1341,2146,0.624872,0.606569,0.642825,8939.823663
+monomer/unseen,coverage_first,S+policy_v2,1826,2146,0.850875,0.83741,0.863407,12173.175865
+monomer/unseen,score8_mean,M_simplified,1270,2146,0.591818,0.572886,0.610482,8466.935346
+monomer/unseen,score8_mean,S,1382,2146,0.644027,0.625409,0.66222,9213.874473
+monomer/unseen,score8_mean,S+policy_v2,1301,2146,0.606259,0.58743,0.624777,8673.531954
+monomer/unseen,M_simplified,S,1782,2146,0.830419,0.815798,0.844102,11880.515431
+monomer/unseen,M_simplified,S+policy_v2,1412,2146,0.65802,0.639713,0.675869,9414.064985
+monomer/unseen,S,S+policy_v2,1625,2146,0.757222,0.740169,0.773499,10833.317118

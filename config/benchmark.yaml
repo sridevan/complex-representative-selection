@@ -1,0 +1,120 @@
+# Input snapshots. Paths are relative to the RS_INPUT_DIR environment variable (default: the parent of this repository).
+inputs:
+  coverage_zip:
+    path: assemblies_structural_coverage.zip
+    sha256: 66865e751da3bd07ad6e7cf58a62c68fc372c0b59283a8fe38fa339f2d427c48
+  complexes_zip:
+    path: data_files_latest 2.zip
+    sha256: e138e75758f2be417829f4f98a52ec0e2cc916242d33e626a7784127a452b8a0
+  entry_methods:
+    path: entry_exp_method.csv
+    sha256: 298bc78a5ca65c3f64db3857622fd0af2355da58a8d5ba3dc398881a6be56b35
+  negative_score_examples:
+    path: representative_score8_coverage_first_analysis/score8_negative_examples.csv
+    sha256: 5de2384f991eb982842082280be168804b713f544a09e32e36e90ace02ffe3c0
+
+scoring_version: phase1-v1
+grouped_scoring_version: phase2-v1
+
+thresholds:
+  severe_incomplete: 0.50      # a core chain below this is severely incomplete
+  material_coverage: 0.05      # coverage differences below this are treated as minor
+  coverage_first_tiers: [0.85, 0.80]
+  em_margin: 0.5               # angstrom, existing production rule
+
+benchmark:
+  seed: 20261230
+  max_candidates: 40           # keeps each complex small enough to inspect
+  strata:                      # filled in this order; a complex is used once
+    heteromer_min_harmonic_disagree: 10
+    heteromer_imbalanced: 10
+    incomplete_representative: 8
+    negative_score_case: 8
+    xray_and_em: 8
+    homomer_multi_entry: 4
+    homomer_same_entry: 4
+    control_similar_coverage: 8
+
+quality:
+  api: https://www.ebi.ac.uk/pdbe/api
+  endpoints:
+    quality: validation/summary_quality_scores/entry/
+    percentiles: validation/global-percentiles/entry/
+    experiment: pdb/entry/experiment/
+  emdb_analysis: https://www.ebi.ac.uk/emdb/api/analysis/
+  validation_xml: https://files.wwpdb.org/pub/pdb/validation_reports/{mid}/{entry}/{entry}_validation.xml.gz
+  batch_size: 50
+
+# Mixed-method benchmark. Sampling and scoring rules are fixed here; no score is used to select complexes.
+cross_method:
+  scoring_version: phase2-cm-v1
+  seed: 20261231
+  max_candidates: 40
+  per_cell: 5                          # complexes per cell; a smaller cell is used in full
+  coverage_range_bins: [0.05, 0.30]    # spread of c_min within the complex
+  resolution_gap_bins: [-0.5, 0.5]     # best cryo-EM minus best X-ray resolution, angstrom
+  candidate_bins: [5, 12]              # last count in the first and second bin
+  calibration:
+    per_method: 500                    # one entry per complex, no complex with both methods, no benchmark entry
+    max_resolution: 4.0
+    matched_resolution: [2.5, 3.5]     # window in which the typical fit penalty is set equal for both methods
+  benefit:                             # a change is supported if at least one of these is met
+    coverage: 0.05
+    resolution: 0.5
+    molprobity: 0.5
+  matched_pair: {resolution: 0.3, coverage: 0.05}
+  workers: 6
+
+# Final computational assessment: every eligible mixed-method complex, plus random samples of single-method complexes.
+final:
+  scoring_version: phase2-final-v1
+  seed: 20270101
+  single_method_sample: 1000           # complexes per method
+  header_bytes: 4096                   # start of each validation file that holds the entry-level values
+  workers: 12
+  batch_size: 300
+  similar_resolution: {neighbours: 1000, closest: 25, minimum: 200, max_window: 0.25}   # entries of the same method nearest in resolution
+  low_coverage: 0.05
+  improvement_margins: [0.0, 0.05, 0.10, 0.20, 0.30]
+  material: {coverage: 0.05, resolution: 0.3, geometry: 10, rfree: 0.02, q_score: 0.05, rsrz: 2}   # differences treated as real
+
+# Score from reported values only. Coefficients are in angstrom per unit of each term.
+raw_metrics:
+  scoring_version: phase2-raw-v1
+  primary: ratio
+  calibration: {max_resolution: 4.0, matched_resolution: [2.5, 3.5]}
+  coefficients: {geometry: 3, rfree: 17, q_score: 6, em_offset: 1.5, coverage: 2}   # rounded from results/raw_calibration.json
+  published_geometry: 3.3333           # 100 / 30, from the PDBe quality formula (Smart et al. 2018)
+  best_fit: {rfree: 0.15, q_score: 0.75}   # assumed for a missing fit value when testing whether an unscored candidate could win
+
+# Selection rules that are kept outside the raw-metric score.
+safeguards:
+  policy_version: phase2-policy-v1
+  selected: {rule: conditional, limit: 6}
+  replacement_margin: 0.10
+  test_set: {poor: 4.5, good: 4.0}     # angstrom; complexes with one candidate worse than `poor` and one at `good` or better
+  absolute: [4.5, 6, 10]               # candidates worse than this are not eligible
+  conditional: [4.5, 6, 10]            # the same, but only if a candidate at `good` or better exists
+  good: 4.0
+  relative: [2, 3, 5]                  # candidates this much worse than the best available resolution are not eligible
+  large_coverage_gain: 0.20
+  shortlist_seed: 20270201
+
+# Comparison with stored ranking_score_8 values, and the corrected safeguard.
+reconciliation:
+  ranking_export:                      # optional; needed only by scripts/prepare_score8.py
+    path: observed_segments_with_ranking.csv
+    sha256: 6845fee9474abbad3bc81a67cdf33c3ec86817facb341ce559b6446c376aa2f3
+    exported: "2026-11-20"
+  policy_version: phase2-policy-v2     # as phase2-policy-v1, but only a scored candidate can trigger the safeguard
+  substantial_coverage: 0.20
+  shortlist_seed: 20270301
+
+# Phase 3: random sample of all eligible complexes. Formula phase2-raw-v1 and policy phase2-policy-v2 are used unchanged.
+large_scale:
+  seed: 20270401
+  fraction: 0.15
+  candidate_classes: [2, 5]            # 2, 3-5, 6 or more candidates
+  varied_coverage: 0.05                # c_min differs by at least this between candidates
+  smallest_stratum: 70                 # smaller cells are joined within complex type and method group
+  shortlist_seed: 20270402

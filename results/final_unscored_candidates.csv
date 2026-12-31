@@ -1,0 +1,87 @@
+group,complex_id,assembly,method,resolution,deposited,c_min,evidence,reason,is_current
+em_only,PDB-CPX-101892,8qo1_1,electron microscopy,9.76,2023.0,0.113043,none,"Q-score step run, no result",True
+em_only,PDB-CPX-105564,3jcb_1,electron microscopy,,2015.0,0.382096,none,"Q-score step run, no result",True
+em_only,PDB-CPX-105564,3jcc_1,electron microscopy,,2015.0,0.382096,none,"Q-score step run, no result",False
+xray_only,PDB-CPX-129189,1abb_1,x-ray diffraction,2.8,1992.0,0.977461,none,no experimental data deposited,False
+xray_only,PDB-CPX-129189,1gpa_1,x-ray diffraction,2.9,1990.0,0.98102,none,no experimental data deposited,False
+xray_only,PDB-CPX-129189,1pyg_1,x-ray diffraction,2.87,1992.0,0.938316,none,no experimental data deposited,False
+xray_only,PDB-CPX-129189,7gpb_1,x-ray diffraction,2.9,1990.0,0.977461,none,no experimental data deposited,False
+xray_only,PDB-CPX-129189,9gpb_1,x-ray diffraction,2.9,1990.0,0.976275,none,no experimental data deposited,False
+xray_only,PDB-CPX-129896,1smr_1,x-ray diffraction,2.0,1992.0,0.016771,none,no experimental data deposited,True
+xray_only,PDB-CPX-129896,1smr_2,x-ray diffraction,2.0,1992.0,0.016771,none,no experimental data deposited,False
+xray_only,PDB-CPX-129896,1smr_3,x-ray diffraction,2.0,1992.0,0.016771,none,no experimental data deposited,False
+xray_only,PDB-CPX-129896,1smr_9,x-ray diffraction,2.0,1992.0,0.016771,none,no experimental data deposited,False
+xray_only,PDB-CPX-130029,1tim_1,x-ray diffraction,2.5,1976.0,0.991935,none,no experimental data deposited,False
+xray_only,PDB-CPX-130029,1tpb_1,x-ray diffraction,1.9,1994.0,0.987903,none,no experimental data deposited,False
+xray_only,PDB-CPX-130029,1tpc_1,x-ray diffraction,1.9,1994.0,0.987903,none,no experimental data deposited,False
+xray_only,PDB-CPX-130029,1tph_1,x-ray diffraction,1.8,1993.0,0.987903,none,no experimental data deposited,False
+xray_only,PDB-CPX-130029,1tpu_1,x-ray diffraction,1.9,1994.0,0.987903,none,no experimental data deposited,False
+xray_only,PDB-CPX-130029,1tpv_1,x-ray diffraction,1.9,1994.0,0.987903,none,no experimental data deposited,False
+xray_only,PDB-CPX-130029,1tpw_1,x-ray diffraction,1.9,1994.0,0.987903,none,no experimental data deposited,False
+xray_only,PDB-CPX-130029,8tim_1,x-ray diffraction,2.5,1998.0,0.995968,none,no experimental data deposited,False
+em_only,PDB-CPX-132137,2w4g_1,electron microscopy,35.0,2008.0,0.414647,none,"Q-score step run, no result",True
+em_only,PDB-CPX-132137,2w4h_1,electron microscopy,35.0,2008.0,0.414647,none,"Q-score step run, no result",False
+em_only,PDB-CPX-132141,1o1d_1,electron microscopy,70.0,2002.0,0.433213,none,"Q-score step run, no result",False
+mixed,PDB-CPX-132835,1al2_1,x-ray diffraction,2.9,1997.0,0.027162,none,no experimental data deposited,False
+mixed,PDB-CPX-132835,1ar6_1,x-ray diffraction,2.9,1997.0,0.027162,none,no experimental data deposited,False
+mixed,PDB-CPX-132835,1ar7_1,x-ray diffraction,2.9,1997.0,0.027162,none,no experimental data deposited,False
+mixed,PDB-CPX-132835,1ar8_1,x-ray diffraction,2.9,1997.0,0.027162,none,no experimental data deposited,False
+mixed,PDB-CPX-132835,1ar9_1,x-ray diffraction,2.9,1997.0,0.027162,none,no experimental data deposited,False
+mixed,PDB-CPX-132835,1asj_1,x-ray diffraction,2.9,1997.0,0.027162,none,no experimental data deposited,False
+mixed,PDB-CPX-132835,1hxs_1,x-ray diffraction,2.2,2001.0,0.030783,none,no experimental data deposited,True
+mixed,PDB-CPX-132835,1vbd_1,x-ray diffraction,2.9,1996.0,0.028067,none,no experimental data deposited,False
+mixed,PDB-CPX-132835,2plv_1,x-ray diffraction,2.88,1989.0,0.02852,none,no experimental data deposited,False
+mixed,PDB-CPX-132844,1piv_1,x-ray diffraction,2.9,1995.0,0.028105,none,no experimental data deposited,False
+mixed,PDB-CPX-132844,1pvc_1,x-ray diffraction,2.4,1995.0,0.028105,none,no experimental data deposited,True
+mixed,PDB-CPX-132844,1vba_1,x-ray diffraction,2.9,1996.0,0.028105,none,no experimental data deposited,False
+mixed,PDB-CPX-132844,1vbb_1,x-ray diffraction,2.8,1996.0,0.028105,none,no experimental data deposited,False
+mixed,PDB-CPX-132844,1vbc_1,x-ray diffraction,2.8,1996.0,0.028105,none,no experimental data deposited,False
+mixed,PDB-CPX-132844,1vbe_1,x-ray diffraction,2.8,1996.0,0.028105,none,no experimental data deposited,False
+mixed,PDB-CPX-133482,1ain_1,x-ray diffraction,2.5,1992.0,0.907514,none,no experimental data deposited,True
+mixed,PDB-CPX-133482,1bo9_1,solution nmr,,,0.210983,none,method not supported,False
+mixed,PDB-CPX-133482,5vfw_1,solution nmr,,,0.072254,none,method not supported,False
+xray_only,PDB-CPX-133719,1eni_1,x-ray diffraction,2.2,1994.0,0.992754,none,no experimental data deposited,False
+xray_only,PDB-CPX-133719,1enj_1,x-ray diffraction,1.8,1994.0,0.992754,none,no experimental data deposited,False
+xray_only,PDB-CPX-133719,1enk_1,x-ray diffraction,2.0,1994.0,0.992754,none,no experimental data deposited,False
+xray_only,PDB-CPX-133719,2end_1,x-ray diffraction,1.45,1994.0,0.992754,none,no experimental data deposited,True
+em_only,PDB-CPX-134326,9umh_1,electron microscopy,3.1,2025.0,0.035065,complete,,True
+xray_only,PDB-CPX-136318,1hyl_1,x-ray diffraction,1.8,1995.0,0.884615,none,no experimental data deposited,False
+em_only,PDB-CPX-136479,9ef5_1,electron microscopy,3.7,2024.0,0.167883,complete,,True
+mixed,PDB-CPX-136599,22fx_1,electron microscopy,1.24,2026.0,0.950549,none,"map linked, Q-score step not run",False
+mixed,PDB-CPX-136599,39jj_1,electron microscopy,1.13,2026.0,0.945055,none,"map linked, Q-score step not run",False
+mixed,PDB-CPX-136599,7a4m_1,electron microscopy,1.22,2020.0,0.945055,none,"map linked, Q-score step not run",False
+mixed,PDB-CPX-136599,8j5a_1,electron microscopy,1.19,2023.0,0.945055,none,"map linked, Q-score step not run",False
+mixed,PDB-CPX-136599,8rqb_1,electron microscopy,1.09,2024.0,0.945055,none,"map linked, Q-score step not run",True
+mixed,PDB-CPX-137435,2rec_1,electron microscopy,,1996.0,0.858357,none,no EMDB map linked,False
+mixed,PDB-CPX-141840,3izp_1,electron microscopy,,2010.0,0.995658,none,no EMDB map linked,False
+em_only,PDB-CPX-142095,1k4r_1,electron microscopy,24.0,2001.0,0.1157,none,no EMDB map linked,False
+em_only,PDB-CPX-142095,1n6g_1,electron microscopy,16.0,2002.0,0.1157,none,no EMDB map linked,True
+em_only,PDB-CPX-142095,1na4_1,electron microscopy,25.0,2002.0,0.1157,none,no EMDB map linked,False
+xray_only,PDB-CPX-142794,1b0j_1,x-ray diffraction,2.5,1998.0,0.964149,none,no experimental data deposited,False
+xray_only,PDB-CPX-142794,1b0k_1,x-ray diffraction,2.5,1998.0,0.964149,none,no experimental data deposited,False
+xray_only,PDB-CPX-142794,1b0m_1,x-ray diffraction,2.5,1998.0,0.964149,none,no experimental data deposited,False
+xray_only,PDB-CPX-142794,5acn_1,x-ray diffraction,2.1,1990.0,0.965429,none,no experimental data deposited,False
+xray_only,PDB-CPX-142794,6acn_1,x-ray diffraction,2.5,1990.0,0.965429,none,no experimental data deposited,False
+xray_only,PDB-CPX-142794,7acn_1,x-ray diffraction,2.0,1991.0,0.964149,none,no experimental data deposited,True
+mixed,PDB-CPX-143307,2plt_1,x-ray diffraction,1.5,1993.0,0.675862,none,no experimental data deposited,True
+xray_only,PDB-CPX-143924,1htr_2,x-ray diffraction,1.62,1994.0,0.110825,none,no experimental data deposited,True
+em_only,PDB-CPX-146797,9ik9_1,electron microscopy,3.37,2024.0,0.612994,complete,,False
+mixed,PDB-CPX-153332,21gj_1,x-ray diffraction,1.83,,0.831933,none,no validation file,False
+em_only,PDB-CPX-176548,6ksp_1,electron microscopy,8.1,2019.0,0.746283,none,"Q-score step run, no result",True
+mixed,PDB-CPX-180728,1ihm_1,x-ray diffraction,3.4,2001.0,0.928302,none,no experimental data deposited,True
+mixed,PDB-CPX-184729,43ls_1,electron microscopy,1.36,2026.0,0.982507,complete,,False
+mixed,PDB-CPX-188737,9hj6_1,electron microscopy,2.3,2024.0,0.784483,complete,,False
+mixed,PDB-CPX-188737,9hj8_1,electron microscopy,2.1,2024.0,0.791379,complete,,False
+mixed,PDB-CPX-188737,9hl6_1,electron microscopy,2.2,2024.0,0.787931,complete,,False
+mixed,PDB-CPX-188737,9hl8_1,electron microscopy,2.2,2024.0,0.793103,complete,,False
+mixed,PDB-CPX-188737,9hla_1,electron microscopy,2.4,2024.0,0.787931,complete,,False
+mixed,PDB-CPX-188737,9hlb_1,electron microscopy,2.1,2024.0,0.791379,complete,,False
+mixed,PDB-CPX-188737,9hlc_1,electron microscopy,2.1,2024.0,0.789655,complete,,False
+mixed,PDB-CPX-188737,9hld_1,electron microscopy,2.2,2024.0,0.793103,complete,,False
+mixed,PDB-CPX-203763,9h03_1,electron microscopy,2.1,2024.0,0.99146,none,no EMDB map linked,False
+mixed,PDB-CPX-204456,9xch_1,electron microscopy,2.93,,0.665165,none,no validation file,False
+em_only,PDB-CPX-229937,25tw_1,electron microscopy,3.5,,0.153382,none,no validation file,False
+em_only,PDB-CPX-229937,25tx_1,electron microscopy,4.0,,0.17029,none,no validation file,False
+em_only,PDB-CPX-229937,25uj_1,electron microscopy,3.1,,0.214976,none,no validation file,True
+em_only,PDB-CPX-229951,9wkz_1,electron microscopy,2.7,,0.927083,none,no validation file,False
+em_only,PDB-CPX-229951,9wnb_1,electron microscopy,2.5,,0.927083,none,no validation file,True

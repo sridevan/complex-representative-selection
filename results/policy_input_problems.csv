@@ -1,0 +1,20 @@
+group,problem,assemblies,complexes
+em_only,fit_value missing,24,17
+em_only,g missing,6,6
+em_only,g missing;fit_value missing,6,3
+em_only,none,3831,996
+em_only,resolution missing,2,1
+mixed,fit_value missing,505,96
+mixed,g missing,35,21
+mixed,g missing;fit_value missing,112,23
+mixed,none,28147,1243
+mixed,resolution missing;fit_value missing,2,2
+mixed,resolution missing;g missing;fit_value missing,264,84
+safeguard_test,fit_value missing,29,15
+safeguard_test,g missing,2,1
+safeguard_test,g missing;fit_value missing,18,12
+safeguard_test,none,1851,269
+safeguard_test,resolution missing;g missing;fit_value missing,40,10
+xray_only,fit_value missing,92,21
+xray_only,g missing,2,1
+xray_only,none,5152,996

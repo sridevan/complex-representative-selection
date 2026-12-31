@@ -1,0 +1,4 @@
+group,current,coverage_first,Q2,M_exclude,M_exclude_fallback,M_partial,M_partial_fallback,M_rfree_fallback
+em_only,18,12,3,3,2,2,2,2
+mixed,30,24,19,24,21,21,21,4
+xray_only,16,8,27,25,16,18,18,12

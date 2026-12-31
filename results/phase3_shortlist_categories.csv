@@ -1,0 +1,12 @@
+category,complexes_in_sample,cases
+monomer_strong_disagreement,72,4
+score8_severely_incomplete_monomer,19,2
+score8_severely_incomplete_multichain,29,2
+S_gives_up_resolution,70,4
+score8_possibly_better_monomer,10,3
+score8_possibly_better_multichain,32,2
+heteromer_poor_component,70,4
+method_disagreement,71,3
+missing_data_fallback,55,3
+safeguard_decides,2,1
+kept_by_10_percent_rule,521,3

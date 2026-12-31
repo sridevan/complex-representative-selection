@@ -1,0 +1,14 @@
+method,parts,entries,flag
+electron microscopy,none,77,missing
+x-ray diffraction,none,173,missing
+x-ray diffraction,data_quality,28,missing
+x-ray diffraction,geometry;data_quality,2,missing
+electron microscopy,none,67,incomplete
+electron microscopy,ramachandran;rotamers,5,incomplete
+electron microscopy,rotamers,3,incomplete
+electron microscopy,clashscore,2,incomplete
+x-ray diffraction,none,183,incomplete
+x-ray diffraction,rfree,12,incomplete
+x-ray diffraction,clashscore,4,incomplete
+x-ray diffraction,rsrz,3,incomplete
+x-ray diffraction,rotamers,1,incomplete

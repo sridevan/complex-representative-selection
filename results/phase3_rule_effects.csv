@@ -1,0 +1,561 @@
+domain,measure,count,of,share,low,high,population_estimate,rule
+all,changed,55,6383,0.008611,0.006754,0.010972,366.377765,fallback
+all,changed_entry,54,6383,0.008454,0.006616,0.010796,359.709597,fallback
+all,coverage_up_5,9,6383,0.001404,0.000771,0.002556,59.753248,fallback
+all,coverage_down_5,4,6383,0.000627,0.000254,0.001548,26.68945,fallback
+all,coverage_up_10,6,6383,0.000935,0.000449,0.001948,39.799055,fallback
+all,coverage_down_10,2,6383,0.000315,8.8e-05,0.00113,13.394561,fallback
+all,coverage_up_20,4,6383,0.000622,0.000254,0.001522,26.445821,fallback
+all,coverage_down_20,1,6383,0.000157,2.6e-05,0.000958,6.688679,fallback
+all,resolution_better_0.3,19,6383,0.002978,0.001967,0.004506,126.71783,fallback
+all,resolution_worse_0.3,0,6383,0.0,0.0,0.00047,0.0,fallback
+all,resolution_better_0.5,11,6383,0.001724,0.001,0.002973,73.375528,fallback
+all,resolution_worse_0.5,0,6383,0.0,0.0,0.00047,0.0,fallback
+all,resolution_better_1.0,3,6383,0.00047,0.000166,0.001334,20.010069,fallback
+all,resolution_worse_1.0,0,6383,0.0,0.0,0.00047,0.0,fallback
+all,geometry_better,6,6383,0.000942,0.00045,0.001968,40.060957,fallback
+all,geometry_worse,26,6383,0.004077,0.002861,0.005807,173.495399,fallback
+all,xray_pair_changed,12,6383,0.001882,0.001118,0.003167,80.094992,fallback
+all,rfree_better,0,6383,0.0,0.0,0.00047,0.0,fallback
+all,rfree_worse,5,6383,0.000783,0.000349,0.001755,33.317201,fallback
+all,em_pair_changed,4,6383,0.000623,0.000253,0.001538,26.527273,fallback
+all,q_score_better,2,6383,0.000319,8.9e-05,0.001145,13.560606,fallback
+all,q_score_worse,0,6383,0.0,0.0,0.00047,0.0,fallback
+all,xray_to_em,0,6383,0.0,0.0,0.00047,0.0,fallback
+all,em_to_xray,3,6383,0.00047,0.000166,0.001334,19.999582,fallback
+all,selected_em,615,6383,0.0965,0.093965,0.099096,4106.073278,fallback
+all,below_50,1909,6383,0.298994,0.289639,0.30852,12722.198807,fallback
+all,below_50_better_available,38,6383,0.005934,0.004458,0.007895,252.484634,fallback
+all,more_complete_available_5,176,6383,0.027501,0.024309,0.031098,1170.163363,fallback
+all,more_complete_available_20,25,6383,0.003907,0.002745,0.005558,166.24509,fallback
+all,nothing_better,25,6383,0.003912,0.002728,0.005606,166.451336,fallback
+all,only_worse,16,6383,0.002509,0.001598,0.00394,106.777199,fallback
+all,gain_with_two_quality_losses,0,6383,0.0,0.0,0.00047,0.0,fallback
+all,gain_with_1A_loss,0,6383,0.0,0.0,0.00047,0.0,fallback
+all,small_gain_with_1A_loss,0,6383,0.0,0.0,0.00047,0.0,fallback
+all,worse_1A_without_gain,0,6383,0.0,0.0,0.00047,0.0,fallback
+monomer,changed,19,2552,0.007447,0.004927,0.011241,126.667661,fallback
+monomer,changed_entry,19,2552,0.007447,0.004927,0.011241,126.667661,fallback
+monomer,coverage_up_5,5,2552,0.001958,0.000878,0.004361,33.301167,fallback
+monomer,coverage_down_5,3,2552,0.001175,0.000414,0.003331,19.983568,fallback
+monomer,coverage_up_10,4,2552,0.001565,0.000638,0.003832,26.612488,fallback
+monomer,coverage_down_10,1,2552,0.000393,6.4e-05,0.002394,6.688679,fallback
+monomer,coverage_up_20,3,2552,0.001173,0.000417,0.003291,19.945821,fallback
+monomer,coverage_down_20,1,2552,0.000393,6.4e-05,0.002394,6.688679,fallback
+monomer,resolution_better_0.3,6,2552,0.002358,0.001127,0.004927,40.110738,fallback
+monomer,resolution_worse_0.3,0,2552,0.0,0.0,0.001176,0.0,fallback
+monomer,resolution_better_0.5,5,2552,0.001966,0.000876,0.00441,33.449338,fallback
+monomer,resolution_worse_0.5,0,2552,0.0,0.0,0.001176,0.0,fallback
+monomer,resolution_better_1.0,0,2552,0.0,0.0,0.001176,0.0,fallback
+monomer,resolution_worse_1.0,0,2552,0.0,0.0,0.001176,0.0,fallback
+monomer,geometry_better,3,2552,0.001174,0.000414,0.00333,19.975432,fallback
+monomer,geometry_worse,9,2552,0.003531,0.001934,0.006438,60.057092,fallback
+monomer,xray_pair_changed,3,2552,0.001173,0.000413,0.003322,19.9478,fallback
+monomer,rfree_better,0,2552,0.0,0.0,0.001176,0.0,fallback
+monomer,rfree_worse,2,2552,0.000783,0.000218,0.002804,13.3228,fallback
+monomer,em_pair_changed,0,2552,0.0,0.0,0.001176,0.0,fallback
+monomer,q_score_better,0,2552,0.0,0.0,0.001176,0.0,fallback
+monomer,q_score_worse,0,2552,0.0,0.0,0.001176,0.0,fallback
+monomer,xray_to_em,0,2552,0.0,0.0,0.001176,0.0,fallback
+monomer,em_to_xray,1,2552,0.0004,6.5e-05,0.002444,6.809524,fallback
+monomer,selected_em,70,2552,0.02777,0.024775,0.031115,472.368586,fallback
+monomer,below_50,666,2552,0.260846,0.24599,0.27627,4436.986005,fallback
+monomer,below_50_better_available,23,2552,0.008995,0.006246,0.012936,152.999582,fallback
+monomer,more_complete_available_5,92,2552,0.036006,0.030458,0.04252,612.460721,fallback
+monomer,more_complete_available_20,20,2552,0.007826,0.005282,0.011581,133.12306,fallback
+monomer,nothing_better,7,2552,0.002742,0.001385,0.005421,46.633738,fallback
+monomer,only_worse,5,2552,0.001958,0.000873,0.004388,33.306368,fallback
+monomer,gain_with_two_quality_losses,0,2552,0.0,0.0,0.001176,0.0,fallback
+monomer,gain_with_1A_loss,0,2552,0.0,0.0,0.001176,0.0,fallback
+monomer,small_gain_with_1A_loss,0,2552,0.0,0.0,0.001176,0.0,fallback
+monomer,worse_1A_without_gain,0,2552,0.0,0.0,0.001176,0.0,fallback
+homomer,changed,28,2618,0.010692,0.007602,0.015019,186.617418,fallback
+homomer,changed_entry,27,2618,0.01031,0.007284,0.014574,179.94925,fallback
+homomer,coverage_up_5,3,2618,0.001139,0.000402,0.003219,19.873134,fallback
+homomer,coverage_down_5,1,2618,0.000384,6.3e-05,0.00234,6.705882,fallback
+homomer,coverage_up_10,2,2618,0.000756,0.000211,0.002706,13.186567,fallback
+homomer,coverage_down_10,1,2618,0.000384,6.3e-05,0.00234,6.705882,fallback
+homomer,coverage_up_20,1,2618,0.000372,6.1e-05,0.002257,6.5,fallback
+homomer,coverage_down_20,0,2618,0.0,0.0,0.001146,0.0,fallback
+homomer,resolution_better_0.3,11,2618,0.00419,0.00243,0.007215,73.124552,fallback
+homomer,resolution_worse_0.3,0,2618,0.0,0.0,0.001146,0.0,fallback
+homomer,resolution_better_0.5,5,2618,0.001905,0.000849,0.004269,33.24365,fallback
+homomer,resolution_worse_0.5,0,2618,0.0,0.0,0.001146,0.0,fallback
+homomer,resolution_better_1.0,2,2618,0.000764,0.000213,0.002737,13.327529,fallback
+homomer,resolution_worse_1.0,0,2618,0.0,0.0,0.001146,0.0,fallback
+homomer,geometry_better,2,2618,0.000768,0.000214,0.002755,13.402985,fallback
+homomer,geometry_worse,14,2618,0.005353,0.003303,0.008664,93.432277,fallback
+homomer,xray_pair_changed,8,2618,0.003056,0.001616,0.005775,53.347192,fallback
+homomer,rfree_better,0,2618,0.0,0.0,0.001146,0.0,fallback
+homomer,rfree_worse,3,2618,0.001146,0.000404,0.003247,19.994401,fallback
+homomer,em_pair_changed,2,2618,0.000758,0.000211,0.002715,13.227273,fallback
+homomer,q_score_better,1,2618,0.000385,6.3e-05,0.002349,6.727273,fallback
+homomer,q_score_worse,0,2618,0.0,0.0,0.001146,0.0,fallback
+homomer,xray_to_em,0,2618,0.0,0.0,0.001146,0.0,fallback
+homomer,em_to_xray,2,2618,0.000756,0.000211,0.002706,13.190058,fallback
+homomer,selected_em,245,2618,0.093727,0.089521,0.09811,1635.914422,fallback
+homomer,below_50,479,2618,0.182962,0.169727,0.196983,3193.410027,fallback
+homomer,below_50_better_available,13,2618,0.00494,0.003012,0.008093,86.226105,fallback
+homomer,more_complete_available_5,71,2618,0.026971,0.022154,0.032801,470.753345,fallback
+homomer,more_complete_available_20,5,2618,0.001898,0.00085,0.004233,33.12203,fallback
+homomer,nothing_better,14,2618,0.005364,0.003309,0.008683,93.619732,fallback
+homomer,only_worse,10,2618,0.003832,0.002164,0.006776,66.877081,fallback
+homomer,gain_with_two_quality_losses,0,2618,0.0,0.0,0.001146,0.0,fallback
+homomer,gain_with_1A_loss,0,2618,0.0,0.0,0.001146,0.0,fallback
+homomer,small_gain_with_1A_loss,0,2618,0.0,0.0,0.001146,0.0,fallback
+homomer,worse_1A_without_gain,0,2618,0.0,0.0,0.001146,0.0,fallback
+heteromer,changed,8,1213,0.006566,0.003481,0.012349,53.092686,fallback
+heteromer,changed_entry,8,1213,0.006566,0.003481,0.012349,53.092686,fallback
+heteromer,coverage_up_5,1,1213,0.000814,0.000134,0.004933,6.578947,fallback
+heteromer,coverage_down_5,0,1213,0.0,0.0,0.002473,0.0,fallback
+heteromer,coverage_up_10,0,1213,0.0,0.0,0.002473,0.0,fallback
+heteromer,coverage_down_10,0,1213,0.0,0.0,0.002473,0.0,fallback
+heteromer,coverage_up_20,0,1213,0.0,0.0,0.002473,0.0,fallback
+heteromer,coverage_down_20,0,1213,0.0,0.0,0.002473,0.0,fallback
+heteromer,resolution_better_0.3,2,1213,0.001667,0.000464,0.005978,13.48254,fallback
+heteromer,resolution_worse_0.3,0,1213,0.0,0.0,0.002473,0.0,fallback
+heteromer,resolution_better_0.5,1,1213,0.000826,0.000135,0.005023,6.68254,fallback
+heteromer,resolution_worse_0.5,0,1213,0.0,0.0,0.002473,0.0,fallback
+heteromer,resolution_better_1.0,1,1213,0.000826,0.000135,0.005023,6.68254,fallback
+heteromer,resolution_worse_1.0,0,1213,0.0,0.0,0.002473,0.0,fallback
+heteromer,geometry_better,1,1213,0.000826,0.000135,0.005023,6.68254,fallback
+heteromer,geometry_worse,3,1213,0.002474,0.000871,0.007011,20.00603,fallback
+heteromer,xray_pair_changed,1,1213,0.000841,0.000137,0.005125,6.8,fallback
+heteromer,rfree_better,0,1213,0.0,0.0,0.002473,0.0,fallback
+heteromer,rfree_worse,0,1213,0.0,0.0,0.002473,0.0,fallback
+heteromer,em_pair_changed,2,1213,0.001645,0.000458,0.005892,13.3,fallback
+heteromer,q_score_better,1,1213,0.000845,0.000138,0.005154,6.833333,fallback
+heteromer,q_score_worse,0,1213,0.0,0.0,0.002473,0.0,fallback
+heteromer,xray_to_em,0,1213,0.0,0.0,0.002473,0.0,fallback
+heteromer,em_to_xray,0,1213,0.0,0.0,0.002473,0.0,fallback
+heteromer,selected_em,300,1213,0.247068,0.239922,0.254356,1997.79027,fallback
+heteromer,below_50,764,1213,0.629706,0.605134,0.653624,5091.802775,fallback
+heteromer,below_50_better_available,2,1213,0.00164,0.000457,0.005868,13.258947,fallback
+heteromer,more_complete_available_5,13,1213,0.010753,0.006601,0.017471,86.949297,fallback
+heteromer,more_complete_available_20,0,1213,0.0,0.0,0.002473,0.0,fallback
+heteromer,nothing_better,4,1213,0.00324,0.001334,0.007847,26.197866,fallback
+heteromer,only_worse,1,1213,0.000815,0.000134,0.004946,6.59375,fallback
+heteromer,gain_with_two_quality_losses,0,1213,0.0,0.0,0.002473,0.0,fallback
+heteromer,gain_with_1A_loss,0,1213,0.0,0.0,0.002473,0.0,fallback
+heteromer,small_gain_with_1A_loss,0,1213,0.0,0.0,0.002473,0.0,fallback
+heteromer,worse_1A_without_gain,0,1213,0.0,0.0,0.002473,0.0,fallback
+all,changed,2,6383,0.000315,8.8e-05,0.00113,13.396418,safeguard
+all,changed_entry,2,6383,0.000315,8.8e-05,0.00113,13.396418,safeguard
+all,coverage_up_5,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,coverage_down_5,1,6383,0.000157,2.6e-05,0.000956,6.68,safeguard
+all,coverage_up_10,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,coverage_down_10,1,6383,0.000157,2.6e-05,0.000956,6.68,safeguard
+all,coverage_up_20,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,coverage_down_20,1,6383,0.000157,2.6e-05,0.000956,6.68,safeguard
+all,resolution_better_0.3,2,6383,0.000315,8.8e-05,0.00113,13.396418,safeguard
+all,resolution_worse_0.3,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,resolution_better_0.5,2,6383,0.000315,8.8e-05,0.00113,13.396418,safeguard
+all,resolution_worse_0.5,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,resolution_better_1.0,2,6383,0.000315,8.8e-05,0.00113,13.396418,safeguard
+all,resolution_worse_1.0,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,geometry_better,1,6383,0.000158,2.6e-05,0.000962,6.716418,safeguard
+all,geometry_worse,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,xray_pair_changed,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,rfree_better,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,rfree_worse,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,em_pair_changed,2,6383,0.000315,8.8e-05,0.00113,13.396418,safeguard
+all,q_score_better,2,6383,0.000315,8.8e-05,0.00113,13.396418,safeguard
+all,q_score_worse,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,xray_to_em,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,em_to_xray,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,selected_em,615,6383,0.0965,0.093965,0.099096,4106.073278,safeguard
+all,below_50,1910,6383,0.299151,0.289795,0.308678,12728.878807,safeguard
+all,below_50_better_available,39,6383,0.006091,0.004593,0.008073,259.164634,safeguard
+all,more_complete_available_5,177,6383,0.027658,0.024456,0.031265,1176.843363,safeguard
+all,more_complete_available_20,26,6383,0.004064,0.002874,0.005744,172.92509,safeguard
+all,nothing_better,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,only_worse,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,gain_with_two_quality_losses,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,gain_with_1A_loss,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,small_gain_with_1A_loss,0,6383,0.0,0.0,0.00047,0.0,safeguard
+all,worse_1A_without_gain,0,6383,0.0,0.0,0.00047,0.0,safeguard
+monomer,changed,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,changed_entry,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,coverage_up_5,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,coverage_down_5,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,coverage_up_10,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,coverage_down_10,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,coverage_up_20,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,coverage_down_20,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,resolution_better_0.3,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,resolution_worse_0.3,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,resolution_better_0.5,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,resolution_worse_0.5,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,resolution_better_1.0,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,resolution_worse_1.0,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,geometry_better,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,geometry_worse,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,xray_pair_changed,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,rfree_better,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,rfree_worse,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,em_pair_changed,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,q_score_better,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,q_score_worse,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,xray_to_em,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,em_to_xray,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,selected_em,70,2552,0.02777,0.024775,0.031115,472.368586,safeguard
+monomer,below_50,666,2552,0.260846,0.24599,0.27627,4436.986005,safeguard
+monomer,below_50_better_available,23,2552,0.008995,0.006246,0.012936,152.999582,safeguard
+monomer,more_complete_available_5,92,2552,0.036006,0.030458,0.04252,612.460721,safeguard
+monomer,more_complete_available_20,20,2552,0.007826,0.005282,0.011581,133.12306,safeguard
+monomer,nothing_better,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,only_worse,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,gain_with_two_quality_losses,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,gain_with_1A_loss,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,small_gain_with_1A_loss,0,2552,0.0,0.0,0.001176,0.0,safeguard
+monomer,worse_1A_without_gain,0,2552,0.0,0.0,0.001176,0.0,safeguard
+homomer,changed,1,2618,0.000385,6.3e-05,0.002344,6.716418,safeguard
+homomer,changed_entry,1,2618,0.000385,6.3e-05,0.002344,6.716418,safeguard
+homomer,coverage_up_5,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,coverage_down_5,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,coverage_up_10,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,coverage_down_10,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,coverage_up_20,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,coverage_down_20,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,resolution_better_0.3,1,2618,0.000385,6.3e-05,0.002344,6.716418,safeguard
+homomer,resolution_worse_0.3,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,resolution_better_0.5,1,2618,0.000385,6.3e-05,0.002344,6.716418,safeguard
+homomer,resolution_worse_0.5,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,resolution_better_1.0,1,2618,0.000385,6.3e-05,0.002344,6.716418,safeguard
+homomer,resolution_worse_1.0,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,geometry_better,1,2618,0.000385,6.3e-05,0.002344,6.716418,safeguard
+homomer,geometry_worse,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,xray_pair_changed,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,rfree_better,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,rfree_worse,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,em_pair_changed,1,2618,0.000385,6.3e-05,0.002344,6.716418,safeguard
+homomer,q_score_better,1,2618,0.000385,6.3e-05,0.002344,6.716418,safeguard
+homomer,q_score_worse,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,xray_to_em,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,em_to_xray,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,selected_em,245,2618,0.093727,0.089521,0.09811,1635.914422,safeguard
+homomer,below_50,479,2618,0.182962,0.169727,0.196983,3193.410027,safeguard
+homomer,below_50_better_available,13,2618,0.00494,0.003012,0.008093,86.226105,safeguard
+homomer,more_complete_available_5,71,2618,0.026971,0.022154,0.032801,470.753345,safeguard
+homomer,more_complete_available_20,5,2618,0.001898,0.00085,0.004233,33.12203,safeguard
+homomer,nothing_better,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,only_worse,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,gain_with_two_quality_losses,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,gain_with_1A_loss,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,small_gain_with_1A_loss,0,2618,0.0,0.0,0.001146,0.0,safeguard
+homomer,worse_1A_without_gain,0,2618,0.0,0.0,0.001146,0.0,safeguard
+heteromer,changed,1,1213,0.000826,0.000135,0.005021,6.68,safeguard
+heteromer,changed_entry,1,1213,0.000826,0.000135,0.005021,6.68,safeguard
+heteromer,coverage_up_5,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,coverage_down_5,1,1213,0.000826,0.000135,0.005021,6.68,safeguard
+heteromer,coverage_up_10,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,coverage_down_10,1,1213,0.000826,0.000135,0.005021,6.68,safeguard
+heteromer,coverage_up_20,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,coverage_down_20,1,1213,0.000826,0.000135,0.005021,6.68,safeguard
+heteromer,resolution_better_0.3,1,1213,0.000826,0.000135,0.005021,6.68,safeguard
+heteromer,resolution_worse_0.3,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,resolution_better_0.5,1,1213,0.000826,0.000135,0.005021,6.68,safeguard
+heteromer,resolution_worse_0.5,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,resolution_better_1.0,1,1213,0.000826,0.000135,0.005021,6.68,safeguard
+heteromer,resolution_worse_1.0,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,geometry_better,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,geometry_worse,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,xray_pair_changed,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,rfree_better,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,rfree_worse,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,em_pair_changed,1,1213,0.000826,0.000135,0.005021,6.68,safeguard
+heteromer,q_score_better,1,1213,0.000826,0.000135,0.005021,6.68,safeguard
+heteromer,q_score_worse,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,xray_to_em,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,em_to_xray,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,selected_em,300,1213,0.247068,0.239922,0.254356,1997.79027,safeguard
+heteromer,below_50,765,1213,0.630532,0.605946,0.654459,5098.482775,safeguard
+heteromer,below_50_better_available,3,1213,0.002466,0.000881,0.006882,19.938947,safeguard
+heteromer,more_complete_available_5,14,1213,0.011579,0.007249,0.018448,93.629297,safeguard
+heteromer,more_complete_available_20,1,1213,0.000826,0.000135,0.005021,6.68,safeguard
+heteromer,nothing_better,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,only_worse,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,gain_with_two_quality_losses,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,gain_with_1A_loss,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,small_gain_with_1A_loss,0,1213,0.0,0.0,0.002473,0.0,safeguard
+heteromer,worse_1A_without_gain,0,1213,0.0,0.0,0.002473,0.0,safeguard
+all,changed,1316,6383,0.206185,0.197271,0.215394,8773.180786,replacement rule
+all,changed_entry,772,6383,0.120967,0.113888,0.128422,5147.143051,replacement rule
+all,coverage_up_5,4,6383,0.000623,0.000252,0.001537,26.5098,replacement rule
+all,coverage_down_5,63,6383,0.009873,0.00792,0.012301,420.083613,replacement rule
+all,coverage_up_10,0,6383,0.0,0.0,0.00047,0.0,replacement rule
+all,coverage_down_10,20,6383,0.003134,0.002094,0.004687,133.348092,replacement rule
+all,coverage_up_20,0,6383,0.0,0.0,0.00047,0.0,replacement rule
+all,coverage_down_20,4,6383,0.000623,0.000252,0.001535,26.490201,replacement rule
+all,resolution_better_0.3,201,6383,0.031495,0.027786,0.03568,1340.09241,replacement rule
+all,resolution_worse_0.3,10,6383,0.001566,0.000884,0.002771,66.612493,replacement rule
+all,resolution_better_0.5,82,6383,0.012843,0.010538,0.015644,546.47243,replacement rule
+all,resolution_worse_0.5,4,6383,0.000631,0.000256,0.001559,26.867301,replacement rule
+all,resolution_better_1.0,19,6383,0.002974,0.001967,0.004494,126.554269,replacement rule
+all,resolution_worse_1.0,0,6383,0.0,0.0,0.00047,0.0,replacement rule
+all,geometry_better,52,6383,0.008139,0.006343,0.010439,346.318093,replacement rule
+all,geometry_worse,312,6383,0.048881,0.044258,0.053958,2079.868698,replacement rule
+all,xray_pair_changed,1209,6383,0.189413,0.180897,0.198232,8059.510951,replacement rule
+all,rfree_better,55,6383,0.008618,0.006763,0.010976,366.706707,replacement rule
+all,rfree_worse,166,6383,0.026012,0.022666,0.029836,1106.789589,replacement rule
+all,em_pair_changed,90,6383,0.014127,0.011863,0.016814,601.083879,replacement rule
+all,q_score_better,16,6383,0.002509,0.001605,0.00392,106.745376,replacement rule
+all,q_score_worse,12,6383,0.001878,0.001122,0.003142,79.917744,replacement rule
+all,xray_to_em,0,6383,0.0,0.0,0.00047,0.0,replacement rule
+all,em_to_xray,17,6383,0.002646,0.001738,0.004026,112.585956,replacement rule
+all,selected_em,598,6383,0.093854,0.091339,0.096431,3993.487322,replacement rule
+all,below_50,1922,6383,0.301037,0.291657,0.310586,12809.107122,replacement rule
+all,below_50_better_available,51,6383,0.007976,0.006225,0.010215,339.392949,replacement rule
+all,more_complete_available_5,246,6383,0.038475,0.034743,0.04259,1637.104059,replacement rule
+all,more_complete_available_20,31,6383,0.004842,0.003527,0.006645,206.04687,replacement rule
+all,nothing_better,1047,6383,0.164041,0.155912,0.172507,6979.939046,replacement rule
+all,only_worse,283,6383,0.044344,0.039942,0.049207,1886.85297,replacement rule
+all,gain_with_two_quality_losses,0,6383,0.0,0.0,0.00047,0.0,replacement rule
+all,gain_with_1A_loss,0,6383,0.0,0.0,0.00047,0.0,replacement rule
+all,small_gain_with_1A_loss,0,6383,0.0,0.0,0.00047,0.0,replacement rule
+all,worse_1A_without_gain,0,6383,0.0,0.0,0.00047,0.0,replacement rule
+monomer,changed,542,2552,0.212433,0.198352,0.22723,3613.478885,replacement rule
+monomer,changed_entry,266,2552,0.104293,0.094018,0.115548,1774.025789,replacement rule
+monomer,coverage_up_5,2,2552,0.000783,0.000218,0.002808,13.323233,replacement rule
+monomer,coverage_down_5,21,2552,0.008232,0.00559,0.012107,140.018004,replacement rule
+monomer,coverage_up_10,0,2552,0.0,0.0,0.001176,0.0,replacement rule
+monomer,coverage_down_10,7,2552,0.002751,0.001391,0.005434,46.794422,replacement rule
+monomer,coverage_up_20,0,2552,0.0,0.0,0.001176,0.0,replacement rule
+monomer,coverage_down_20,2,2552,0.000783,0.000218,0.002805,13.31163,replacement rule
+monomer,resolution_better_0.3,60,2552,0.023516,0.018679,0.029569,400.01162,replacement rule
+monomer,resolution_worse_0.3,3,2552,0.001187,0.000418,0.003369,20.196249,replacement rule
+monomer,resolution_better_0.5,31,2552,0.012148,0.0088,0.016748,206.634303,replacement rule
+monomer,resolution_worse_0.5,2,2552,0.000795,0.000221,0.002856,13.526696,replacement rule
+monomer,resolution_better_1.0,7,2552,0.00274,0.001385,0.005411,46.602931,replacement rule
+monomer,resolution_worse_1.0,0,2552,0.0,0.0,0.001176,0.0,replacement rule
+monomer,geometry_better,15,2552,0.005879,0.003691,0.009353,100.004683,replacement rule
+monomer,geometry_worse,112,2552,0.043921,0.03719,0.051804,747.089503,replacement rule
+monomer,xray_pair_changed,530,2552,0.207673,0.193769,0.222299,3532.51057,replacement rule
+monomer,rfree_better,29,2552,0.011359,0.008135,0.01584,193.216506,replacement rule
+monomer,rfree_worse,56,2552,0.021946,0.017303,0.027799,373.302508,replacement rule
+monomer,em_pair_changed,10,2552,0.003975,0.002353,0.006706,67.613336,replacement rule
+monomer,q_score_better,1,2552,0.000398,6.5e-05,0.002431,6.777778,replacement rule
+monomer,q_score_worse,1,2552,0.000398,6.5e-05,0.002431,6.777778,replacement rule
+monomer,xray_to_em,0,2552,0.0,0.0,0.001176,0.0,replacement rule
+monomer,em_to_xray,2,2552,0.000785,0.000219,0.002816,13.354979,replacement rule
+monomer,selected_em,68,2552,0.026985,0.024012,0.030314,459.013607,replacement rule
+monomer,below_50,672,2552,0.263197,0.2483,0.278655,4476.972589,replacement rule
+monomer,below_50_better_available,29,2552,0.011345,0.008194,0.01569,192.986166,replacement rule
+monomer,more_complete_available_5,112,2552,0.043848,0.037757,0.05087,745.852983,replacement rule
+monomer,more_complete_available_20,22,2552,0.008609,0.005928,0.012487,146.43469,replacement rule
+monomer,nothing_better,459,2552,0.179892,0.166713,0.193869,3059.955155,replacement rule
+monomer,only_worse,107,2552,0.041961,0.035376,0.049707,713.74972,replacement rule
+monomer,gain_with_two_quality_losses,0,2552,0.0,0.0,0.001176,0.0,replacement rule
+monomer,gain_with_1A_loss,0,2552,0.0,0.0,0.001176,0.0,replacement rule
+monomer,small_gain_with_1A_loss,0,2552,0.0,0.0,0.001176,0.0,replacement rule
+monomer,worse_1A_without_gain,0,2552,0.0,0.0,0.001176,0.0,replacement rule
+homomer,changed,563,2618,0.215017,0.200939,0.229798,3752.910544,replacement rule
+homomer,changed_entry,377,2618,0.143984,0.132136,0.156703,2513.104332,replacement rule
+homomer,coverage_up_5,2,2618,0.000756,0.000211,0.002706,13.186567,replacement rule
+homomer,coverage_down_5,33,2618,0.01262,0.009324,0.01706,220.270528,replacement rule
+homomer,coverage_up_10,0,2618,0.0,0.0,0.001146,0.0,replacement rule
+homomer,coverage_down_10,10,2618,0.003814,0.002158,0.006733,66.574409,replacement rule
+homomer,coverage_up_20,0,2618,0.0,0.0,0.001146,0.0,replacement rule
+homomer,coverage_down_20,1,2618,0.000372,6.1e-05,0.002257,6.5,replacement rule
+homomer,resolution_better_0.3,100,2618,0.038203,0.031989,0.045567,666.792258,replacement rule
+homomer,resolution_worse_0.3,4,2618,0.001517,0.000615,0.00374,26.482059,replacement rule
+homomer,resolution_better_0.5,34,2618,0.012988,0.009551,0.017638,226.685415,replacement rule
+homomer,resolution_worse_0.5,1,2618,0.000381,6.3e-05,0.002321,6.658065,replacement rule
+homomer,resolution_better_1.0,5,2618,0.001914,0.000852,0.004291,33.403652,replacement rule
+homomer,resolution_worse_1.0,0,2618,0.0,0.0,0.001146,0.0,replacement rule
+homomer,geometry_better,27,2618,0.0103,0.007287,0.014541,179.773306,replacement rule
+homomer,geometry_worse,150,2618,0.057258,0.049634,0.065971,999.378103,replacement rule
+homomer,xray_pair_changed,517,2618,0.197455,0.184009,0.211627,3446.373173,replacement rule
+homomer,rfree_better,20,2618,0.007648,0.005117,0.011418,133.496054,replacement rule
+homomer,rfree_worse,90,2618,0.034377,0.028516,0.041392,600.023938,replacement rule
+homomer,em_pair_changed,35,2618,0.013388,0.010113,0.017706,233.681394,replacement rule
+homomer,q_score_better,6,2618,0.002292,0.001108,0.004733,40.002166,replacement rule
+homomer,q_score_worse,8,2618,0.003045,0.001625,0.005696,53.141636,replacement rule
+homomer,xray_to_em,0,2618,0.0,0.0,0.001146,0.0,replacement rule
+homomer,em_to_xray,11,2618,0.004174,0.002481,0.007015,72.855977,replacement rule
+homomer,selected_em,234,2618,0.089553,0.085435,0.09385,1563.058445,replacement rule
+homomer,below_50,484,2618,0.184885,0.171587,0.198966,3226.984282,replacement rule
+homomer,below_50_better_available,18,2618,0.006864,0.004495,0.010468,119.80036,replacement rule
+homomer,more_complete_available_5,110,2618,0.041881,0.035959,0.048729,730.993365,replacement rule
+homomer,more_complete_available_20,7,2618,0.00265,0.001342,0.005225,46.253609,replacement rule
+homomer,nothing_better,429,2618,0.163843,0.151243,0.177273,2859.71611,replacement rule
+homomer,only_worse,140,2618,0.053448,0.046081,0.061917,932.88612,replacement rule
+homomer,gain_with_two_quality_losses,0,2618,0.0,0.0,0.001146,0.0,replacement rule
+homomer,gain_with_1A_loss,0,2618,0.0,0.0,0.001146,0.0,replacement rule
+homomer,small_gain_with_1A_loss,0,2618,0.0,0.0,0.001146,0.0,replacement rule
+homomer,worse_1A_without_gain,0,2618,0.0,0.0,0.001146,0.0,replacement rule
+heteromer,changed,211,1213,0.173979,0.155319,0.194364,1406.791357,replacement rule
+heteromer,changed_entry,129,1213,0.106358,0.091623,0.123142,860.01293,replacement rule
+heteromer,coverage_up_5,0,1213,0.0,0.0,0.002473,0.0,replacement rule
+heteromer,coverage_down_5,9,1213,0.007395,0.00414,0.013175,59.795081,replacement rule
+heteromer,coverage_up_10,0,1213,0.0,0.0,0.002473,0.0,replacement rule
+heteromer,coverage_down_10,3,1213,0.002471,0.00087,0.006999,19.979261,replacement rule
+heteromer,coverage_up_20,0,1213,0.0,0.0,0.002473,0.0,replacement rule
+heteromer,coverage_down_20,1,1213,0.000826,0.000135,0.00502,6.678571,replacement rule
+heteromer,resolution_better_0.3,41,1213,0.033798,0.025594,0.044511,273.288532,replacement rule
+heteromer,resolution_worse_0.3,3,1213,0.002465,0.000868,0.006982,19.934185,replacement rule
+heteromer,resolution_better_0.5,17,1213,0.013994,0.009067,0.021538,113.152712,replacement rule
+heteromer,resolution_worse_0.5,1,1213,0.000826,0.000135,0.005023,6.68254,replacement rule
+heteromer,resolution_better_1.0,7,1213,0.005757,0.00292,0.011319,46.547686,replacement rule
+heteromer,resolution_worse_1.0,0,1213,0.0,0.0,0.002473,0.0,replacement rule
+heteromer,geometry_better,10,1213,0.008229,0.004662,0.014487,66.540104,replacement rule
+heteromer,geometry_worse,50,1213,0.041232,0.032089,0.052838,333.401092,replacement rule
+heteromer,xray_pair_changed,162,1213,0.133642,0.117475,0.15165,1080.627208,replacement rule
+heteromer,rfree_better,6,1213,0.004946,0.002366,0.010309,39.994147,replacement rule
+heteromer,rfree_worse,20,1213,0.016505,0.011091,0.024498,133.463143,replacement rule
+heteromer,em_pair_changed,45,1213,0.037075,0.02895,0.04737,299.789149,replacement rule
+heteromer,q_score_better,9,1213,0.007416,0.004079,0.013446,59.965432,replacement rule
+heteromer,q_score_worse,3,1213,0.002473,0.000873,0.006985,19.99833,replacement rule
+heteromer,xray_to_em,0,1213,0.0,0.0,0.002473,0.0,replacement rule
+heteromer,em_to_xray,4,1213,0.003262,0.001382,0.007679,26.375,replacement rule
+heteromer,selected_em,296,1213,0.243806,0.236586,0.251174,1971.41527,replacement rule
+heteromer,below_50,766,1213,0.631357,0.606789,0.655261,5105.150251,replacement rule
+heteromer,below_50_better_available,4,1213,0.00329,0.001345,0.008029,26.606423,replacement rule
+heteromer,more_complete_available_5,24,1213,0.019819,0.014,0.027988,160.257711,replacement rule
+heteromer,more_complete_available_20,2,1213,0.001652,0.00046,0.005917,13.358571,replacement rule
+heteromer,nothing_better,159,1213,0.131124,0.114711,0.149489,1060.267781,replacement rule
+heteromer,only_worse,36,1213,0.029708,0.022104,0.03982,240.21713,replacement rule
+heteromer,gain_with_two_quality_losses,0,1213,0.0,0.0,0.002473,0.0,replacement rule
+heteromer,gain_with_1A_loss,0,1213,0.0,0.0,0.002473,0.0,replacement rule
+heteromer,small_gain_with_1A_loss,0,1213,0.0,0.0,0.002473,0.0,replacement rule
+heteromer,worse_1A_without_gain,0,1213,0.0,0.0,0.002473,0.0,replacement rule
+all,changed,41,6383,0.00641,0.004876,0.008421,272.737654,keep unscored current
+all,changed_entry,41,6383,0.00641,0.004876,0.008421,272.737654,keep unscored current
+all,coverage_up_5,8,6383,0.00125,0.000667,0.002342,53.197652,keep unscored current
+all,coverage_down_5,11,6383,0.001714,0.001002,0.002931,72.946562,keep unscored current
+all,coverage_up_10,5,6383,0.00078,0.00035,0.001736,33.191723,keep unscored current
+all,coverage_down_10,10,6383,0.001559,0.000888,0.002733,66.314983,keep unscored current
+all,coverage_up_20,2,6383,0.000312,8.9e-05,0.001096,13.257142,keep unscored current
+all,coverage_down_20,9,6383,0.001401,0.000775,0.002534,59.626304,keep unscored current
+all,resolution_better_0.3,4,6383,0.000627,0.000254,0.001548,26.688751,keep unscored current
+all,resolution_worse_0.3,2,6383,0.000317,8.8e-05,0.001137,13.468493,keep unscored current
+all,resolution_better_0.5,3,6383,0.000471,0.000166,0.001335,20.020258,keep unscored current
+all,resolution_worse_0.5,1,6383,0.00016,2.6e-05,0.000976,6.8,keep unscored current
+all,resolution_better_1.0,1,6383,0.000157,2.6e-05,0.00096,6.7,keep unscored current
+all,resolution_worse_1.0,1,6383,0.00016,2.6e-05,0.000976,6.8,keep unscored current
+all,geometry_better,0,6383,0.0,0.0,0.00047,0.0,keep unscored current
+all,geometry_worse,8,6383,0.001257,0.000664,0.002378,53.477065,keep unscored current
+all,xray_pair_changed,0,6383,0.0,0.0,0.00047,0.0,keep unscored current
+all,rfree_better,0,6383,0.0,0.0,0.00047,0.0,keep unscored current
+all,rfree_worse,0,6383,0.0,0.0,0.00047,0.0,keep unscored current
+all,em_pair_changed,0,6383,0.0,0.0,0.00047,0.0,keep unscored current
+all,q_score_better,0,6383,0.0,0.0,0.00047,0.0,keep unscored current
+all,q_score_worse,0,6383,0.0,0.0,0.00047,0.0,keep unscored current
+all,xray_to_em,0,6383,0.0,0.0,0.00047,0.0,keep unscored current
+all,em_to_xray,1,6383,0.000155,2.5e-05,0.000942,6.59375,keep unscored current
+all,selected_em,594,6383,0.09323,0.090747,0.095774,3966.933422,keep unscored current
+all,below_50,1925,6383,0.301507,0.292129,0.311053,12829.107431,keep unscored current
+all,below_50_better_available,54,6383,0.008446,0.006645,0.010732,359.393258,keep unscored current
+all,more_complete_available_5,248,6383,0.038782,0.035053,0.04289,1650.16429,keep unscored current
+all,more_complete_available_20,38,6383,0.005932,0.004473,0.007863,252.416032,keep unscored current
+all,nothing_better,29,6383,0.004532,0.003261,0.006297,192.851251,keep unscored current
+all,only_worse,15,6383,0.002344,0.001477,0.003718,99.746197,keep unscored current
+all,gain_with_two_quality_losses,0,6383,0.0,0.0,0.00047,0.0,keep unscored current
+all,gain_with_1A_loss,0,6383,0.0,0.0,0.00047,0.0,keep unscored current
+all,small_gain_with_1A_loss,1,6383,0.00016,2.6e-05,0.000976,6.8,keep unscored current
+all,worse_1A_without_gain,1,6383,0.00016,2.6e-05,0.000976,6.8,keep unscored current
+monomer,changed,33,2552,0.012905,0.009535,0.017444,219.507171,keep unscored current
+monomer,changed_entry,33,2552,0.012905,0.009535,0.017444,219.507171,keep unscored current
+monomer,coverage_up_5,8,2552,0.003127,0.001668,0.005856,53.197652,keep unscored current
+monomer,coverage_down_5,9,2552,0.003516,0.001945,0.006349,59.814983,keep unscored current
+monomer,coverage_up_10,5,2552,0.001951,0.000876,0.004341,33.191723,keep unscored current
+monomer,coverage_down_10,9,2552,0.003516,0.001945,0.006349,59.814983,keep unscored current
+monomer,coverage_up_20,2,2552,0.000779,0.000221,0.00274,13.257142,keep unscored current
+monomer,coverage_down_20,8,2552,0.003123,0.001667,0.005845,53.126304,keep unscored current
+monomer,resolution_better_0.3,1,2552,0.000393,6.4e-05,0.002394,6.688679,keep unscored current
+monomer,resolution_worse_0.3,0,2552,0.0,0.0,0.001176,0.0,keep unscored current
+monomer,resolution_better_0.5,1,2552,0.000393,6.4e-05,0.002394,6.688679,keep unscored current
+monomer,resolution_worse_0.5,0,2552,0.0,0.0,0.001176,0.0,keep unscored current
+monomer,resolution_better_1.0,0,2552,0.0,0.0,0.001176,0.0,keep unscored current
+monomer,resolution_worse_1.0,0,2552,0.0,0.0,0.001176,0.0,keep unscored current
+monomer,geometry_better,0,2552,0.0,0.0,0.001176,0.0,keep unscored current
+monomer,geometry_worse,4,2552,0.001568,0.000636,0.003859,26.671911,keep unscored current
+monomer,xray_pair_changed,0,2552,0.0,0.0,0.001176,0.0,keep unscored current
+monomer,rfree_better,0,2552,0.0,0.0,0.001176,0.0,keep unscored current
+monomer,rfree_worse,0,2552,0.0,0.0,0.001176,0.0,keep unscored current
+monomer,em_pair_changed,0,2552,0.0,0.0,0.001176,0.0,keep unscored current
+monomer,q_score_better,0,2552,0.0,0.0,0.001176,0.0,keep unscored current
+monomer,q_score_worse,0,2552,0.0,0.0,0.001176,0.0,keep unscored current
+monomer,xray_to_em,0,2552,0.0,0.0,0.001176,0.0,keep unscored current
+monomer,em_to_xray,0,2552,0.0,0.0,0.001176,0.0,keep unscored current
+monomer,selected_em,67,2552,0.026595,0.023688,0.029849,452.385036,keep unscored current
+monomer,below_50,675,2552,0.264372,0.249482,0.27982,4496.972898,keep unscored current
+monomer,below_50_better_available,32,2552,0.012521,0.009201,0.017019,212.986475,keep unscored current
+monomer,more_complete_available_5,112,2552,0.043844,0.037769,0.050844,745.781635,keep unscored current
+monomer,more_complete_available_20,28,2552,0.010953,0.007915,0.015139,186.303852,keep unscored current
+monomer,nothing_better,24,2552,0.009384,0.006542,0.013444,159.62084,keep unscored current
+monomer,only_worse,11,2552,0.004298,0.002511,0.007347,73.109536,keep unscored current
+monomer,gain_with_two_quality_losses,0,2552,0.0,0.0,0.001176,0.0,keep unscored current
+monomer,gain_with_1A_loss,0,2552,0.0,0.0,0.001176,0.0,keep unscored current
+monomer,small_gain_with_1A_loss,0,2552,0.0,0.0,0.001176,0.0,keep unscored current
+monomer,worse_1A_without_gain,0,2552,0.0,0.0,0.001176,0.0,keep unscored current
+homomer,changed,6,2618,0.002282,0.001092,0.004766,39.836733,keep unscored current
+homomer,changed_entry,6,2618,0.002282,0.001092,0.004766,39.836733,keep unscored current
+homomer,coverage_up_5,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+homomer,coverage_down_5,2,2618,0.000752,0.00021,0.002693,13.131579,keep unscored current
+homomer,coverage_up_10,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+homomer,coverage_down_10,1,2618,0.000372,6.1e-05,0.002257,6.5,keep unscored current
+homomer,coverage_up_20,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+homomer,coverage_down_20,1,2618,0.000372,6.1e-05,0.002257,6.5,keep unscored current
+homomer,resolution_better_0.3,3,2618,0.001146,0.000403,0.00325,20.000072,keep unscored current
+homomer,resolution_worse_0.3,1,2618,0.000382,6.3e-05,0.002325,6.668493,keep unscored current
+homomer,resolution_better_0.5,2,2618,0.000764,0.000213,0.002738,13.331579,keep unscored current
+homomer,resolution_worse_0.5,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+homomer,resolution_better_1.0,1,2618,0.000384,6.3e-05,0.002338,6.7,keep unscored current
+homomer,resolution_worse_1.0,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+homomer,geometry_better,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+homomer,geometry_worse,3,2618,0.001146,0.000404,0.003247,20.005154,keep unscored current
+homomer,xray_pair_changed,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+homomer,rfree_better,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+homomer,rfree_worse,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+homomer,em_pair_changed,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+homomer,q_score_better,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+homomer,q_score_worse,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+homomer,xray_to_em,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+homomer,em_to_xray,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+homomer,selected_em,232,2618,0.088789,0.084733,0.093019,1549.726866,keep unscored current
+homomer,below_50,484,2618,0.184885,0.171587,0.198966,3226.984282,keep unscored current
+homomer,below_50_better_available,18,2618,0.006864,0.004495,0.010468,119.80036,keep unscored current
+homomer,more_complete_available_5,112,2618,0.042633,0.036703,0.049474,744.124944,keep unscored current
+homomer,more_complete_available_20,8,2618,0.003022,0.001599,0.005705,52.753609,keep unscored current
+homomer,nothing_better,3,2618,0.001137,0.0004,0.003221,19.836661,keep unscored current
+homomer,only_worse,3,2618,0.001137,0.0004,0.003221,19.836661,keep unscored current
+homomer,gain_with_two_quality_losses,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+homomer,gain_with_1A_loss,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+homomer,small_gain_with_1A_loss,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+homomer,worse_1A_without_gain,0,2618,0.0,0.0,0.001146,0.0,keep unscored current
+heteromer,changed,2,1213,0.001656,0.000461,0.005935,13.39375,keep unscored current
+heteromer,changed_entry,2,1213,0.001656,0.000461,0.005935,13.39375,keep unscored current
+heteromer,coverage_up_5,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,coverage_down_5,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,coverage_up_10,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,coverage_down_10,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,coverage_up_20,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,coverage_down_20,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,resolution_better_0.3,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,resolution_worse_0.3,1,1213,0.000841,0.000137,0.005125,6.8,keep unscored current
+heteromer,resolution_better_0.5,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,resolution_worse_0.5,1,1213,0.000841,0.000137,0.005125,6.8,keep unscored current
+heteromer,resolution_better_1.0,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,resolution_worse_1.0,1,1213,0.000841,0.000137,0.005125,6.8,keep unscored current
+heteromer,geometry_better,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,geometry_worse,1,1213,0.000841,0.000137,0.005125,6.8,keep unscored current
+heteromer,xray_pair_changed,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,rfree_better,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,rfree_worse,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,em_pair_changed,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,q_score_better,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,q_score_worse,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,xray_to_em,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,em_to_xray,1,1213,0.000815,0.000134,0.004946,6.59375,keep unscored current
+heteromer,selected_em,295,1213,0.242991,0.235775,0.250354,1964.82152,keep unscored current
+heteromer,below_50,766,1213,0.631357,0.606789,0.655261,5105.150251,keep unscored current
+heteromer,below_50_better_available,4,1213,0.00329,0.001345,0.008029,26.606423,keep unscored current
+heteromer,more_complete_available_5,24,1213,0.019819,0.014,0.027988,160.257711,keep unscored current
+heteromer,more_complete_available_20,2,1213,0.001652,0.00046,0.005917,13.358571,keep unscored current
+heteromer,nothing_better,2,1213,0.001656,0.000461,0.005935,13.39375,keep unscored current
+heteromer,only_worse,1,1213,0.000841,0.000137,0.005125,6.8,keep unscored current
+heteromer,gain_with_two_quality_losses,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,gain_with_1A_loss,0,1213,0.0,0.0,0.002473,0.0,keep unscored current
+heteromer,small_gain_with_1A_loss,1,1213,0.000841,0.000137,0.005125,6.8,keep unscored current
+heteromer,worse_1A_without_gain,1,1213,0.000841,0.000137,0.005125,6.8,keep unscored current

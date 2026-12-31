@@ -1,0 +1,4 @@
+score,complexes_with_unscored,could_change,basis,current_unscored
+M_shared,40,11,every missing part set to its best value,16
+M_shared,40,6,missing fit set to the typical value of its method,16
+P_additive,55,6,missing fit set to the typical value of its method,20

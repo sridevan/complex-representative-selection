@@ -1,0 +1,60 @@
+{
+  "fitted": {
+    "geometry": 2.7935,
+    "rfree": 16.6392,
+    "q_score": 5.7453,
+    "coverage": 2.0411,
+    "em_offset": 1.3917,
+    "resolution_sd": 0.6799,
+    "n_xray": 430,
+    "n_em": 358,
+    "n_matched_xray": 106,
+    "n_matched_em": 247
+  },
+  "interval_95": {
+    "geometry": [
+      2.6432,
+      2.9402
+    ],
+    "rfree": [
+      14.7866,
+      18.8171
+    ],
+    "q_score": [
+      5.0731,
+      6.5618
+    ],
+    "coverage": [
+      1.9461,
+      2.1386
+    ],
+    "em_offset": [
+      0.7583,
+      2.0285
+    ]
+  },
+  "used": {
+    "geometry": 3,
+    "rfree": 17,
+    "q_score": 6,
+    "em_offset": 1.5,
+    "coverage": 2
+  },
+  "offset_for_rounded_weights": 1.339,
+  "extra_angstrom_per_angstrom_from_fit": {
+    "xray": 0.7575,
+    "em": 1.0582
+  },
+  "fit_quantiles": {
+    "x-ray diffraction": [
+      0.1772,
+      0.2382,
+      0.2965
+    ],
+    "electron microscopy": [
+      0.2907,
+      0.49,
+      0.6622
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+measure,entries,median_abs_difference,p90_abs_difference
+R-free (value x 100),18544,0.03,0.61
+R-free percentile,18544,1.3,9.5
+RSRZ percentile,18949,9.0,40.1
+harmonic mean of both percentiles,18279,4.756565,25.692989

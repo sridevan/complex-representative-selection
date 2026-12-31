@@ -1,0 +1,9 @@
+method,measurement,entries,available,missing
+x-ray diffraction,data_quality,20304,19230,1074
+x-ray diffraction,"R-free, validated",20304,18765,1539
+x-ray diffraction,"R-free, validated or author-reported",20304,19795,509
+x-ray diffraction,geometry_quality,20304,20119,185
+electron microscopy,data_quality,10048,0,10048
+electron microscopy,"Q-score, wwPDB file",10048,9952,96
+electron microscopy,"Q-score, file or EMDB",10048,9974,74
+electron microscopy,geometry_quality,10048,9988,60

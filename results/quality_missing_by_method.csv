@@ -1,0 +1,3 @@
+method,entries,resolution,overall_quality,geometry_quality,data_quality,clashscore,clashscore_pct,rama_outliers,rama_outliers_pct,rota_outliers,rota_outliers_pct,rfree,rfree_pct,rsrz_outliers,rsrz_outliers_pct,em_q_score,em_atom_inclusion,xml_created
+electron microscopy,77,0,0,0,77,2,2,5,5,8,8,77,77,77,77,0,0,0
+x-ray diffraction,203,0,2,2,30,6,6,2,2,3,3,42,42,33,33,203,203,203

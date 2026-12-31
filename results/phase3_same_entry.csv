@@ -1,0 +1,10 @@
+score,kind,sign,cases,less_complete
+S,heteromer,all positive,21,0
+S,homomer,all positive,109,0
+S,monomer,all positive,169,0
+score8_mean,heteromer,all negative,18,18
+score8_mean,heteromer,all positive,3,0
+score8_mean,homomer,all negative,81,81
+score8_mean,homomer,all positive,28,0
+score8_mean,monomer,all negative,127,127
+score8_mean,monomer,all positive,42,0

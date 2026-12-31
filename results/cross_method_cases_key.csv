@@ -1,0 +1,154 @@
+case,candidate,assembly,selected_by,complex_id,category
+case_01,A,8el9_1,,PDB-CPX-133407,coverage_first_and_shared_choose_different_methods
+case_01,B,9t0k_1,C2_q2_min N_grouped P_additive M_shared,PDB-CPX-133407,coverage_first_and_shared_choose_different_methods
+case_01,C,1dgf_1,A_current B_coverage_first,PDB-CPX-133407,coverage_first_and_shared_choose_different_methods
+case_01,D,1dgb_1,,PDB-CPX-133407,coverage_first_and_shared_choose_different_methods
+case_01,E,1dgg_1,,PDB-CPX-133407,coverage_first_and_shared_choose_different_methods
+case_01,F,8sgv_1,,PDB-CPX-133407,coverage_first_and_shared_choose_different_methods
+case_01,G,8wzk_1,,PDB-CPX-133407,coverage_first_and_shared_choose_different_methods
+case_01,H,7vd9_1,,PDB-CPX-133407,coverage_first_and_shared_choose_different_methods
+case_02,A,4ub8_1,,PDB-CPX-114240,grouped_em_others_xray
+case_02,B,5gti_1,,PDB-CPX-114240,grouped_em_others_xray
+case_02,C,7eda_1,N_grouped,PDB-CPX-114240,grouped_em_others_xray
+case_02,D,5ws5_1,C2_q2_min P_additive M_shared,PDB-CPX-114240,grouped_em_others_xray
+case_02,E,5gth_1,,PDB-CPX-114240,grouped_em_others_xray
+case_02,F,4ub6_1,A_current B_coverage_first,PDB-CPX-114240,grouped_em_others_xray
+case_02,G,5ws6_1,,PDB-CPX-114240,grouped_em_others_xray
+case_03,A,4wrt_1,P_additive,PDB-CPX-175968,grouped_em_others_xray
+case_03,B,5epi_5,,PDB-CPX-175968,grouped_em_others_xray
+case_03,C,5epi_4,,PDB-CPX-175968,grouped_em_others_xray
+case_03,D,8rn6_1,A_current,PDB-CPX-175968,grouped_em_others_xray
+case_03,E,6qct_1,N_grouped,PDB-CPX-175968,grouped_em_others_xray
+case_03,F,6qcx_1,C2_q2_min,PDB-CPX-175968,grouped_em_others_xray
+case_03,G,6qcw_1,B_coverage_first M_shared,PDB-CPX-175968,grouped_em_others_xray
+case_03,H,8rn1_1,,PDB-CPX-175968,grouped_em_others_xray
+case_04,A,9ilt_1,A_current B_coverage_first,PDB-CPX-107900,earlier_case
+case_04,B,8k9f_1,C2_q2_min M_shared,PDB-CPX-107900,earlier_case
+case_04,C,8k9e_1,N_grouped P_additive,PDB-CPX-107900,earlier_case
+case_05,A,4i81_1,,PDB-CPX-137208,additive_and_shared_choose_different_methods
+case_05,B,6pp8_1,B_coverage_first P_additive,PDB-CPX-137208,additive_and_shared_choose_different_methods
+case_05,C,3hws_1,A_current M_shared,PDB-CPX-137208,additive_and_shared_choose_different_methods
+case_05,D,6pp7_1,,PDB-CPX-137208,additive_and_shared_choose_different_methods
+case_05,E,4i63_1,,PDB-CPX-137208,additive_and_shared_choose_different_methods
+case_05,F,6pp5_1,C2_q2_min N_grouped,PDB-CPX-137208,additive_and_shared_choose_different_methods
+case_05,G,4i34_1,,PDB-CPX-137208,additive_and_shared_choose_different_methods
+case_05,H,6pp6_1,,PDB-CPX-137208,additive_and_shared_choose_different_methods
+case_06,A,8dpu_1,A_current B_coverage_first,PDB-CPX-144136,shared_switch_without_listed_benefit
+case_06,B,8dpt_1,,PDB-CPX-144136,shared_switch_without_listed_benefit
+case_06,C,8dpu_3,,PDB-CPX-144136,shared_switch_without_listed_benefit
+case_06,D,8dps_1,C2_q2_min N_grouped P_additive M_shared,PDB-CPX-144136,shared_switch_without_listed_benefit
+case_06,E,8dpu_2,,PDB-CPX-144136,shared_switch_without_listed_benefit
+case_07,A,8iow_1,N_grouped P_additive M_shared,PDB-CPX-136316,missing_fit_matters
+case_07,B,1n26_1,A_current B_coverage_first C2_q2_min,PDB-CPX-136316,missing_fit_matters
+case_08,A,8cl3_1,C2_q2_min N_grouped,PDB-CPX-141429,grouped_em_others_xray
+case_08,B,6pu1_1,A_current B_coverage_first P_additive M_shared,PDB-CPX-141429,grouped_em_others_xray
+case_09,A,4wym_1,,PDB-CPX-141431,earlier_case
+case_09,B,8gdv_1,,PDB-CPX-141431,earlier_case
+case_09,C,6ay9_1,,PDB-CPX-141431,earlier_case
+case_09,D,4u0b_1,,PDB-CPX-141431,earlier_case
+case_09,E,4u0b_2,M_shared,PDB-CPX-141431,earlier_case
+case_09,F,8cl1_1,,PDB-CPX-141431,earlier_case
+case_09,G,4u0a_1,A_current B_coverage_first C2_q2_min N_grouped P_additive,PDB-CPX-141431,earlier_case
+case_10,A,8sr2_1,,PDB-CPX-120142,current_kept_by_all
+case_10,B,7t4p_1,,PDB-CPX-120142,current_kept_by_all
+case_10,C,3rgb_1,,PDB-CPX-120142,current_kept_by_all
+case_10,D,7s4h_1,A_current B_coverage_first C2_q2_min N_grouped P_additive M_shared,PDB-CPX-120142,current_kept_by_all
+case_10,E,9cl4_1,,PDB-CPX-120142,current_kept_by_all
+case_10,F,7t4o_1,,PDB-CPX-120142,current_kept_by_all
+case_10,G,7s4k_1,,PDB-CPX-120142,current_kept_by_all
+case_10,H,9cl1_1,,PDB-CPX-120142,current_kept_by_all
+case_11,A,8oq3_1,B_coverage_first C2_q2_min N_grouped M_shared,PDB-CPX-130154,additive_and_shared_choose_different_methods
+case_11,B,6rmt_1,A_current P_additive,PDB-CPX-130154,additive_and_shared_choose_different_methods
+case_11,C,4hw5_3,,PDB-CPX-130154,additive_and_shared_choose_different_methods
+case_12,A,6gk3_1,C2_q2_min N_grouped M_shared,PDB-CPX-153346,additive_and_shared_choose_different_methods
+case_12,B,3loz_1,A_current B_coverage_first P_additive,PDB-CPX-153346,additive_and_shared_choose_different_methods
+case_13,A,6bdf_1,,PDB-CPX-145371,current_kept_by_all
+case_13,B,9buz_1,,PDB-CPX-145371,current_kept_by_all
+case_13,C,8f7k_1,A_current B_coverage_first C2_q2_min N_grouped P_additive M_shared,PDB-CPX-145371,current_kept_by_all
+case_13,D,3j9i_1,,PDB-CPX-145371,current_kept_by_all
+case_13,E,1pma_1,,PDB-CPX-145371,current_kept_by_all
+case_13,F,5vy4_1,,PDB-CPX-145371,current_kept_by_all
+case_13,G,8f66_1,,PDB-CPX-145371,current_kept_by_all
+case_13,H,5vy3_1,,PDB-CPX-145371,current_kept_by_all
+case_14,A,1nd5_2,,PDB-CPX-142451,coverage_first_and_shared_choose_different_methods
+case_14,B,2hpa_1,,PDB-CPX-142451,coverage_first_and_shared_choose_different_methods
+case_14,C,1cvi_2,,PDB-CPX-142451,coverage_first_and_shared_choose_different_methods
+case_14,D,1cvi_3,,PDB-CPX-142451,coverage_first_and_shared_choose_different_methods
+case_14,E,2hpa_2,,PDB-CPX-142451,coverage_first_and_shared_choose_different_methods
+case_14,F,1nd6_1,A_current B_coverage_first,PDB-CPX-142451,coverage_first_and_shared_choose_different_methods
+case_14,G,1nd6_2,,PDB-CPX-142451,coverage_first_and_shared_choose_different_methods
+case_14,H,8xj4_1,C2_q2_min N_grouped P_additive M_shared,PDB-CPX-142451,coverage_first_and_shared_choose_different_methods
+case_15,A,8gcl_1,C2_q2_min N_grouped P_additive M_shared,PDB-CPX-149293,all_scores_agree_on_a_change
+case_15,B,6qf5_1,,PDB-CPX-149293,all_scores_agree_on_a_change
+case_15,C,8oee_1,,PDB-CPX-149293,all_scores_agree_on_a_change
+case_15,D,4nef_1,A_current B_coverage_first,PDB-CPX-149293,all_scores_agree_on_a_change
+case_15,E,4oj2_1,,PDB-CPX-149293,all_scores_agree_on_a_change
+case_15,F,8ghj_1,,PDB-CPX-149293,all_scores_agree_on_a_change
+case_16,A,8xyz_1,A_current B_coverage_first C2_q2_min N_grouped M_shared,PDB-CPX-105749,em_replaced_by_xray
+case_16,B,9jte_2,,PDB-CPX-105749,em_replaced_by_xray
+case_16,C,9jte_1,P_additive,PDB-CPX-105749,em_replaced_by_xray
+case_16,D,8xzd_1,,PDB-CPX-105749,em_replaced_by_xray
+case_16,E,9jtd_3,,PDB-CPX-105749,em_replaced_by_xray
+case_17,A,9o7i_1,,PDB-CPX-192504,earlier_case
+case_17,B,9dry_1,,PDB-CPX-192504,earlier_case
+case_17,C,9o7h_1,,PDB-CPX-192504,earlier_case
+case_17,D,9o7d_1,B_coverage_first,PDB-CPX-192504,earlier_case
+case_17,E,9r1p_1,A_current C2_q2_min P_additive M_shared,PDB-CPX-192504,earlier_case
+case_17,F,9o7f_1,N_grouped,PDB-CPX-192504,earlier_case
+case_18,A,9p4v_1,,PDB-CPX-135276,coverage_first_and_shared_choose_different_methods
+case_18,B,9p4w_1,,PDB-CPX-135276,coverage_first_and_shared_choose_different_methods
+case_18,C,6ql6_1,,PDB-CPX-135276,coverage_first_and_shared_choose_different_methods
+case_18,D,2uv8_1,B_coverage_first,PDB-CPX-135276,coverage_first_and_shared_choose_different_methods
+case_18,E,8prw_1,A_current C2_q2_min N_grouped P_additive M_shared,PDB-CPX-135276,coverage_first_and_shared_choose_different_methods
+case_18,F,6ta1_1,,PDB-CPX-135276,coverage_first_and_shared_choose_different_methods
+case_18,G,9d4a_1,,PDB-CPX-135276,coverage_first_and_shared_choose_different_methods
+case_18,H,9d49_1,,PDB-CPX-135276,coverage_first_and_shared_choose_different_methods
+case_19,A,4kvn_1,A_current,PDB-CPX-113731,all_scores_agree_on_a_change
+case_19,B,8ut3_1,B_coverage_first C2_q2_min N_grouped P_additive M_shared,PDB-CPX-113731,all_scores_agree_on_a_change
+case_19,C,8uwa_1,,PDB-CPX-113731,all_scores_agree_on_a_change
+case_20,A,9zm7_2,,PDB-CPX-179358,additive_and_shared_choose_different_methods
+case_20,B,9zm8_1,,PDB-CPX-179358,additive_and_shared_choose_different_methods
+case_20,C,9zm9_1,A_current B_coverage_first P_additive,PDB-CPX-179358,additive_and_shared_choose_different_methods
+case_20,D,8dyt_1,C2_q2_min N_grouped M_shared,PDB-CPX-179358,additive_and_shared_choose_different_methods
+case_21,A,8h7k_1,A_current B_coverage_first P_additive,PDB-CPX-140099,shared_switch_without_listed_benefit
+case_21,B,8eir_1,C2_q2_min N_grouped M_shared,PDB-CPX-140099,shared_switch_without_listed_benefit
+case_22,A,9zp4_1,C2_q2_min N_grouped P_additive M_shared,PDB-CPX-137490,earlier_case
+case_22,B,7mkp_1,A_current B_coverage_first,PDB-CPX-137490,earlier_case
+case_22,C,8fix_1,,PDB-CPX-137490,earlier_case
+case_22,D,5ezk_1,,PDB-CPX-137490,earlier_case
+case_22,E,9zp3_1,,PDB-CPX-137490,earlier_case
+case_22,F,3lu0_1,,PDB-CPX-137490,earlier_case
+case_22,G,9zp1_1,,PDB-CPX-137490,earlier_case
+case_22,H,9zp2_1,,PDB-CPX-137490,earlier_case
+case_23,A,5ofb_1,,PDB-CPX-193919,grouped_em_others_xray
+case_23,B,9cdg_1,,PDB-CPX-193919,grouped_em_others_xray
+case_23,C,5of9_1,A_current B_coverage_first P_additive M_shared,PDB-CPX-193919,grouped_em_others_xray
+case_23,D,9cdh_1,C2_q2_min N_grouped,PDB-CPX-193919,grouped_em_others_xray
+case_23,E,9cdi_1,,PDB-CPX-193919,grouped_em_others_xray
+case_23,F,9cdj_1,,PDB-CPX-193919,grouped_em_others_xray
+case_23,G,9cdf_1,,PDB-CPX-193919,grouped_em_others_xray
+case_23,H,5ofa_1,,PDB-CPX-193919,grouped_em_others_xray
+case_24,A,1ivo_1,A_current B_coverage_first,PDB-CPX-129276,shared_switch_without_listed_benefit
+case_24,B,3njp_1,,PDB-CPX-129276,shared_switch_without_listed_benefit
+case_24,C,7sz0_1,,PDB-CPX-129276,shared_switch_without_listed_benefit
+case_24,D,7sz1_1,,PDB-CPX-129276,shared_switch_without_listed_benefit
+case_24,E,7syd_1,C2_q2_min N_grouped P_additive M_shared,PDB-CPX-129276,shared_switch_without_listed_benefit
+case_24,F,8hgs_1,,PDB-CPX-129276,shared_switch_without_listed_benefit
+case_24,G,7sye_1,,PDB-CPX-129276,shared_switch_without_listed_benefit
+case_24,H,7om4_1,,PDB-CPX-129276,shared_switch_without_listed_benefit
+case_25,A,2j68_1,A_current B_coverage_first C2_q2_min,PDB-CPX-111695,missing_fit_matters
+case_25,B,2w6d_1,N_grouped P_additive M_shared,PDB-CPX-111695,missing_fit_matters
+case_26,A,6bys_5,,PDB-CPX-129213,em_replaced_by_xray
+case_26,B,9ede_1,,PDB-CPX-129213,em_replaced_by_xray
+case_26,C,9edd_1,,PDB-CPX-129213,em_replaced_by_xray
+case_26,D,6bys_4,,PDB-CPX-129213,em_replaced_by_xray
+case_26,E,6bys_6,,PDB-CPX-129213,em_replaced_by_xray
+case_26,F,6bys_3,C2_q2_min M_shared,PDB-CPX-129213,em_replaced_by_xray
+case_26,G,9edc_1,A_current B_coverage_first N_grouped P_additive,PDB-CPX-129213,em_replaced_by_xray
+case_27,A,1mpo_1,,PDB-CPX-132518,earlier_case
+case_27,B,8b7v_1,N_grouped,PDB-CPX-132518,earlier_case
+case_27,C,1mpm_1,,PDB-CPX-132518,earlier_case
+case_27,D,1mpn_1,,PDB-CPX-132518,earlier_case
+case_27,E,1mal_1,,PDB-CPX-132518,earlier_case
+case_27,F,1af6_1,A_current B_coverage_first C2_q2_min P_additive M_shared,PDB-CPX-132518,earlier_case
+case_27,G,1mpq_1,,PDB-CPX-132518,earlier_case

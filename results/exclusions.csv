@@ -1,0 +1,8 @@
+reason,assemblies,complexes,current_representatives
+not_in_coverage_snapshot,332,222,194
+core_not_all_uniprot,38736,28317,28317
+chimeric_core_complex,4717,2132,2129
+ambiguous_core_mapping,47,28,16
+composition_mismatch,120,65,62
+single_candidate,36574,36574,36562
+current_representative_not_eligible,41,8,0

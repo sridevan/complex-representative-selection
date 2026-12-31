@@ -1,0 +1,16 @@
+measure,heteromer,homomer,monomer,all
+complexes,8086,17454,17010,42550
+disagree_min_vs_harm,428,595,0,1023
+disagree_either_gap_ge_0.02,85,73,0,158
+disagree_either_gap_ge_0.05,22,16,0,38
+disagree_both_gaps_ge_0.01,48,49,0,97
+harmonic_hides,7,5,0,12
+minimum_oversensitive,8,8,0,16
+disagree_harm_physical_vs_accession,42,0,0,42
+disagree_min_vs_mean,1014,641,0,1655
+disagree_min_vs_geom,598,606,0,1204
+disagree_harm_vs_mean,641,59,0,700
+current_c_min_lt_0.5,5304,3492,5057,13853
+current_c_min_lt_0.5_and_harm_ge_0.7,121,6,0,127
+current_c_min_lt_0.5_and_best_ge_0.9,22,78,114,214
+current_10pt_below_best_c_min,359,807,1112,2278

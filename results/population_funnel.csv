@@ -1,0 +1,9 @@
+step,assemblies,complexes,complexes_ge2
+complexes snapshot,374998,109830,48831
+in both snapshots,374666,109655,48768
+all core components UniProt-mapped,335930,81338,43508
+no chimeric core protein in the complex,331213,79206,42593
+core mapping clear and composition verified,331046,79132,42558
+coverage known for every core chain,331046,79132,42558
+at least two candidates,294472,42558,42558
+current representative eligible,294431,42550,42550

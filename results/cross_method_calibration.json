@@ -1,0 +1,29 @@
+{
+ "weights": {
+  "molprobity": 1.2223804238469296,
+  "unobserved": 2.059523876455557,
+  "rfree": 16.467760353541642,
+  "rsr": 27.195050129889793,
+  "rscc_loss": 17.88200850184013,
+  "q_loss": 6.029957010983206,
+  "inclusion_loss": 5.207747428434334
+ },
+ "offset": 4.414128806321824,
+ "resolution_sd": 0.6803567130434974,
+ "n": {
+  "x-ray diffraction": 436,
+  "electron microscopy": 480
+ },
+ "n_matched": {
+  "x-ray diffraction": 112,
+  "electron microscopy": 331
+ },
+ "typical_fit": {
+  "x-ray diffraction": 7.657353013467382,
+  "electron microscopy": 4.286289491478198
+ },
+ "typical_shared_fit": {
+  "x-ray diffraction": 0.46436234817813765,
+  "electron microscopy": 0.5814999999999999
+ }
+}

@@ -1,0 +1,10 @@
+situation,complexes
+current representative kept,2603
+best score is tied at six decimals,375
+no scored candidate,9
+coverage-first decides,72
+current representative excluded by the safeguard,5
+current representative has no score,55
+current representative has no score and is replaced on score,18
+"of these, new coverage lower by 5 points or more",6
+"of these, new resolution worse by 0.3 angstrom or more",6

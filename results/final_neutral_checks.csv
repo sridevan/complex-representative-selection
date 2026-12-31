@@ -1,0 +1,64 @@
+check,strategy,group,changed,only_worse
+without fit,coverage_first,em_only,67,7
+without fit,coverage_first,mixed,241,11
+without fit,coverage_first,xray_only,49,10
+RSRZ as X-ray fit,coverage_first,em_only,67,7
+RSRZ as X-ray fit,coverage_first,mixed,241,12
+RSRZ as X-ray fit,coverage_first,xray_only,49,8
+RSRZ better / worse,coverage_first,em_only,0,0
+RSRZ better / worse,coverage_first,mixed,17,15
+RSRZ better / worse,coverage_first,xray_only,19,11
+without fit,Q2,em_only,259,12
+without fit,Q2,mixed,823,77
+without fit,Q2,xray_only,421,64
+RSRZ as X-ray fit,Q2,em_only,259,12
+RSRZ as X-ray fit,Q2,mixed,823,55
+RSRZ as X-ray fit,Q2,xray_only,421,25
+RSRZ better / worse,Q2,em_only,0,0
+RSRZ better / worse,Q2,mixed,121,26
+RSRZ better / worse,Q2,xray_only,127,21
+without fit,M_exclude,em_only,240,33
+without fit,M_exclude,mixed,784,89
+without fit,M_exclude,xray_only,415,84
+RSRZ as X-ray fit,M_exclude,em_only,240,33
+RSRZ as X-ray fit,M_exclude,mixed,784,50
+RSRZ as X-ray fit,M_exclude,xray_only,415,27
+RSRZ better / worse,M_exclude,em_only,0,0
+RSRZ better / worse,M_exclude,mixed,158,13
+RSRZ better / worse,M_exclude,xray_only,161,12
+without fit,M_exclude_fallback,em_only,224,27
+without fit,M_exclude_fallback,mixed,740,73
+without fit,M_exclude_fallback,xray_only,383,67
+RSRZ as X-ray fit,M_exclude_fallback,em_only,224,27
+RSRZ as X-ray fit,M_exclude_fallback,mixed,740,37
+RSRZ as X-ray fit,M_exclude_fallback,xray_only,383,19
+RSRZ better / worse,M_exclude_fallback,em_only,0,0
+RSRZ better / worse,M_exclude_fallback,mixed,151,14
+RSRZ better / worse,M_exclude_fallback,xray_only,149,10
+without fit,M_partial,em_only,229,29
+without fit,M_partial,mixed,766,80
+without fit,M_partial,xray_only,426,79
+RSRZ as X-ray fit,M_partial,em_only,229,29
+RSRZ as X-ray fit,M_partial,mixed,766,43
+RSRZ as X-ray fit,M_partial,xray_only,426,26
+RSRZ better / worse,M_partial,em_only,0,0
+RSRZ better / worse,M_partial,mixed,156,13
+RSRZ better / worse,M_partial,xray_only,157,10
+without fit,M_partial_fallback,em_only,224,27
+without fit,M_partial_fallback,mixed,758,78
+without fit,M_partial_fallback,xray_only,421,75
+RSRZ as X-ray fit,M_partial_fallback,em_only,224,27
+RSRZ as X-ray fit,M_partial_fallback,mixed,758,41
+RSRZ as X-ray fit,M_partial_fallback,xray_only,421,24
+RSRZ better / worse,M_partial_fallback,em_only,0,0
+RSRZ better / worse,M_partial_fallback,mixed,155,13
+RSRZ better / worse,M_partial_fallback,xray_only,155,10
+without fit,M_rfree_fallback,em_only,224,27
+without fit,M_rfree_fallback,mixed,708,49
+without fit,M_rfree_fallback,xray_only,420,69
+RSRZ as X-ray fit,M_rfree_fallback,em_only,224,27
+RSRZ as X-ray fit,M_rfree_fallback,mixed,708,38
+RSRZ as X-ray fit,M_rfree_fallback,xray_only,420,38
+RSRZ better / worse,M_rfree_fallback,em_only,0,0
+RSRZ better / worse,M_rfree_fallback,mixed,113,40
+RSRZ better / worse,M_rfree_fallback,xray_only,119,21

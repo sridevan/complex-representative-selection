@@ -1,0 +1,19 @@
+{
+  "scoring_version": "phase2-raw-v1",
+  "frozen_utc": "2026-12-30T23:11:41+00:00",
+  "primary": "ratio",
+  "formula": "S = c_min / (resolution + geometry*(1-G) + fit); fit = rfree*Rfree (X-ray) or q_score*(1-Q)+em_offset (cryo-EM)",
+  "coefficients": {
+    "geometry": 3,
+    "rfree": 17,
+    "q_score": 6,
+    "em_offset": 1.5,
+    "coverage": 2
+  },
+  "best_fit": {
+    "rfree": 0.15,
+    "q_score": 0.75
+  },
+  "development": "complexes used in Phases 1-3 (earlier = true in results/final_selections.csv)",
+  "holdout": "all other complexes of the final assessment"
+}

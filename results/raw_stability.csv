@@ -1,0 +1,13 @@
+score,source_changed,group,complexes,winner_changes,median_change,p90_change
+raw score,R-free from PDBe API,em_only,996,0,0.0,0.009123
+raw score,R-free from PDBe API,mixed,1243,27,0.0,0.009123
+raw score,R-free from PDBe API,xray_only,996,26,0.0,0.009123
+raw score,geometry from wwPDB file,em_only,996,38,0.009139,0.034282
+raw score,geometry from wwPDB file,mixed,1243,83,0.009139,0.034282
+raw score,geometry from wwPDB file,xray_only,996,29,0.009139,0.034282
+raw score,both,em_only,996,38,0.009265,0.038275
+raw score,both,mixed,1243,86,0.009265,0.038275
+raw score,both,xray_only,996,44,0.009265,0.038275
+simplified M,both,em_only,996,22,0.021242,0.160393
+simplified M,both,mixed,1243,96,0.021242,0.160393
+simplified M,both,xray_only,998,63,0.021242,0.160393

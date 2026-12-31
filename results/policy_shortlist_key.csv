@@ -1,0 +1,57 @@
+case,candidate,complex_id,assembly,category,selected_by,S,M_simplified
+case_01,A,PDB-CPX-122450,8za9_1,S_and_M_choose_different_methods,coverage_first S S+safeguard+fallback S+safeguard+fallback+margin,0.079307,0.06841
+case_01,B,PDB-CPX-122450,8jye_1,S_and_M_choose_different_methods,current M_simplified,0.05096,0.225728
+case_02,A,PDB-CPX-146990,2e4u_1,coverage_against_quality,current,0.060376,0.093185
+case_02,B,PDB-CPX-146990,8tr2_1,coverage_against_quality,S S+safeguard+fallback S+safeguard+fallback+margin,0.088877,0.149589
+case_02,C,PDB-CPX-146990,8tr0_1,coverage_against_quality,coverage_first M_simplified,0.087134,0.190474
+case_03,A,PDB-CPX-101905,8bqe_1,extreme_resolution_other,current coverage_first M_simplified S+safeguard+fallback S+safeguard+fallback+margin,0.028594,0.044228
+case_03,B,PDB-CPX-101905,5n97_1,extreme_resolution_other,S,0.044997,0.014065
+case_04,A,PDB-CPX-168223,8ih5_1,S_and_M_choose_different_methods,S S+safeguard+fallback S+safeguard+fallback+margin,0.091981,0.080727
+case_04,B,PDB-CPX-168223,8i6t_1,S_and_M_choose_different_methods,coverage_first,0.089081,0.110448
+case_04,C,PDB-CPX-168223,8kbw_1,S_and_M_choose_different_methods,current M_simplified,0.080323,0.114892
+case_05,A,PDB-CPX-150728,8ajm_1,extreme_resolution_other,current M_simplified S+safeguard+fallback S+safeguard+fallback+margin,0.001148,0.002306
+case_05,B,PDB-CPX-150728,8ajo_1,extreme_resolution_other,coverage_first S,0.023048,0.000694
+case_06,A,PDB-CPX-143307,7zqe_1,missing_data,S,0.079226,0.047322
+case_06,B,PDB-CPX-143307,2plt_1,missing_data,current coverage_first M_simplified S+safeguard+fallback S+safeguard+fallback+margin,,
+case_07,A,PDB-CPX-128902,8yio_1,replacement_rule_decides,current coverage_first M_simplified S+safeguard+fallback+margin,0.068987,0.275826
+case_07,B,PDB-CPX-128902,8zmt_1,replacement_rule_decides,S S+safeguard+fallback,0.072638,0.269653
+case_08,A,PDB-CPX-105356,8ylu_1,extreme_resolution_other,M_simplified S+safeguard+fallback S+safeguard+fallback+margin,0.042224,0.139957
+case_08,B,PDB-CPX-105356,8yo5_1,extreme_resolution_other,current,0.029407,0.028694
+case_08,C,PDB-CPX-105356,8yod_1,extreme_resolution_other,coverage_first S,0.063546,0.021388
+case_09,A,PDB-CPX-141922,7s24_1,cryo_em_for_geometry_only,current coverage_first M_simplified S+safeguard+fallback+margin,0.126992,0.545434
+case_09,B,PDB-CPX-141922,9rh3_1,cryo_em_for_geometry_only,S S+safeguard+fallback,0.131218,0.462455
+case_10,A,PDB-CPX-145555,6al2_1,coverage_against_quality,coverage_first M_simplified S S+safeguard+fallback S+safeguard+fallback+margin,0.096905,0.307059
+case_10,B,PDB-CPX-145555,3bs6_1,coverage_against_quality,current,0.067678,0.294249
+case_11,A,PDB-CPX-128417,8ewi_1,replacement_rule_decides,current coverage_first M_simplified S+safeguard+fallback+margin,0.053573,0.045998
+case_11,B,PDB-CPX-128417,8p83_1,replacement_rule_decides,S S+safeguard+fallback,0.057939,0.038051
+case_12,A,PDB-CPX-157096,38kz_1,cryo_em_for_geometry_only,S S+safeguard+fallback,0.114058,0.279281
+case_12,B,PDB-CPX-157096,9p8z_1,cryo_em_for_geometry_only,current coverage_first M_simplified S+safeguard+fallback+margin,0.11104,0.369531
+case_13,A,PDB-CPX-140467,4o59_1,S_and_M_choose_different_methods,current coverage_first S S+safeguard+fallback S+safeguard+fallback+margin,0.153038,0.49216
+case_13,B,PDB-CPX-140467,7u5m_1,S_and_M_choose_different_methods,M_simplified,0.147539,0.600019
+case_14,A,PDB-CPX-142706,4jj2_1,extreme_resolution_named,current M_simplified S+safeguard+fallback S+safeguard+fallback+margin,0.025723,0.08182
+case_14,B,PDB-CPX-142706,1pdl_1,extreme_resolution_named,coverage_first S,0.049197,0.006213
+case_15,A,PDB-CPX-144746,7ysj_1,coverage_against_quality,S S+safeguard+fallback S+safeguard+fallback+margin,0.051132,0.025455
+case_15,B,PDB-CPX-144746,4e0x_1,coverage_against_quality,current coverage_first M_simplified,0.039229,0.181768
+case_16,A,PDB-CPX-149635,5wbh_1,extreme_resolution_named,current coverage_first,0.005589,0.024674
+case_16,B,PDB-CPX-149635,9dbo_1,extreme_resolution_named,S+safeguard+fallback S+safeguard+fallback+margin,0.006325,0.016635
+case_16,C,PDB-CPX-149635,5wbh_3,extreme_resolution_named,M_simplified,0.005832,0.025747
+case_16,D,PDB-CPX-149635,3jbz_1,extreme_resolution_named,S,0.009913,0.000414
+case_17,A,PDB-CPX-147672,27py_1,cryo_em_for_geometry_only,M_simplified S S+safeguard+fallback S+safeguard+fallback+margin,0.084491,0.292368
+case_17,B,PDB-CPX-147672,3vkg_2,cryo_em_for_geometry_only,current coverage_first,0.056987,0.04691
+case_18,A,PDB-CPX-226212,9nlc_1,extreme_resolution_named,S,0.033009,0.004978
+case_18,B,PDB-CPX-226212,9ni6_1,extreme_resolution_named,current coverage_first M_simplified S+safeguard+fallback S+safeguard+fallback+margin,0.025021,0.063925
+case_19,A,PDB-CPX-122379,6h60_1,poor_resolution_kept,S S+safeguard+fallback S+safeguard+fallback+margin,0.033633,0.014402
+case_19,B,PDB-CPX-122379,2f60_1,poor_resolution_kept,current coverage_first M_simplified,0.018712,0.036126
+case_20,A,PDB-CPX-187305,6i9d_1,S_and_M_choose_different_methods,coverage_first S S+safeguard+fallback S+safeguard+fallback+margin,0.093627,0.079265
+case_20,B,PDB-CPX-187305,3beh_1,S_and_M_choose_different_methods,M_simplified,0.067377,0.166494
+case_20,C,PDB-CPX-187305,3co2_1,S_and_M_choose_different_methods,current,0.032898,0.067144
+case_21,A,PDB-CPX-188737,9ekv_1,missing_data,coverage_first M_simplified S+safeguard+fallback S+safeguard+fallback+margin,0.10281,0.339876
+case_21,B,PDB-CPX-188737,5tja_1,missing_data,current,0.039618,0.153124
+case_21,C,PDB-CPX-188737,9hl4_1,missing_data,S,0.134107,0.561599
+case_22,A,PDB-CPX-187327,8rbg_1,poor_resolution_kept,S S+safeguard+fallback S+safeguard+fallback+margin,0.030607,0.016072
+case_22,B,PDB-CPX-187327,3wb8_1,poor_resolution_kept,current coverage_first M_simplified,0.025861,0.102262
+case_23,A,PDB-CPX-128282,6orb_1,extreme_resolution_other,S,0.047163,0.012524
+case_23,B,PDB-CPX-128282,6or5_1,extreme_resolution_other,current coverage_first M_simplified S+safeguard+fallback S+safeguard+fallback+margin,0.041415,0.038566
+case_24,A,PDB-CPX-140478,8udn_1,coverage_against_quality,current coverage_first,0.011523,0.035461
+case_24,B,PDB-CPX-140478,9jmh_1,coverage_against_quality,S S+safeguard+fallback S+safeguard+fallback+margin,0.052841,0.151645
+case_24,C,PDB-CPX-140478,1ox3_1,coverage_against_quality,M_simplified,0.037354,0.165668

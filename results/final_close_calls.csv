@@ -1,0 +1,10 @@
+score,group,complexes_with_two_entries,runner_up_within_5pct,runner_up_within_10pct,runner_up_within_20pct
+M,em_only,980,0.152041,0.27551,0.469388
+M,mixed,1232,0.201299,0.323052,0.494318
+M,xray_only,608,0.212171,0.375,0.567434
+M_rfree,em_only,980,0.152041,0.27551,0.469388
+M_rfree,mixed,1232,0.1875,0.318994,0.496753
+M_rfree,xray_only,608,0.200658,0.360197,0.569079
+Q2,em_only,979,0.153218,0.27477,0.494382
+Q2,mixed,1230,0.188618,0.317073,0.507317
+Q2,xray_only,609,0.211823,0.341544,0.555008

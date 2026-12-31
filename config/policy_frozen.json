@@ -1,0 +1,14 @@
+{
+  "policy_version": "phase2-policy-v1",
+  "frozen_utc": "2026-12-30T23:41:13+00:00",
+  "score": "phase2-raw-v1, unchanged (config/raw_metrics_frozen.json)",
+  "safeguard": {
+    "rule": "conditional",
+    "limit": 6,
+    "good": 4.0
+  },
+  "missing_data": "recorded values, then coverage-first among eligible candidates",
+  "replacement_margin": 0.1,
+  "chosen_on": "the 3,243 complexes of the final assessment, all examined before",
+  "test_set": "data/safeguard_test: complexes not used in any earlier phase, not scored before this file was written"
+}

@@ -1,0 +1,5 @@
+match,chain_copies,assemblies,entries,complexes
+chain has another accession in export,6,3,3,3
+entry not in export,361,86,61,36
+matched,158404,48123,33249,6359
+stored zero although the chain has coverage,1358,139,99,48

@@ -1,0 +1,15 @@
+item,value
+segment rows,4541002
+fully repeated rows,40
+entries,246086
+source chain and accession pairs,1367743
+pairs with conflicting scores,0
+rows without a score,0
+pairs with more than one entity,0
+"pairs, isoform accession",349743
+"isoform pairs, negative",10058
+"isoform pairs, zero",335922
+"isoform pairs, positive",3763
+"canonical pairs, negative",776421
+"canonical pairs, zero",5623
+"canonical pairs, positive",235956

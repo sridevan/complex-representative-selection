@@ -1,0 +1,5 @@
+group,S+fallback,S+safeguard+fallback,nothing_scored
+em_only,19,19,4
+mixed,32,32,0
+safeguard_test,9,10,1
+xray_only,12,12,4

@@ -1,0 +1,45 @@
+kind,group,problem,candidates,complexes
+heteromer,em,fit_value missing,12,7
+heteromer,em,none,978,256
+heteromer,mixed,fit_value missing,7,3
+heteromer,mixed,g missing,3,2
+heteromer,mixed,g missing;fit_value missing,8,2
+heteromer,mixed,none,534,44
+heteromer,other,fit_value missing,9,2
+heteromer,other,g missing,6,1
+heteromer,other,none,419,46
+heteromer,other,resolution missing;g missing;fit_value missing,41,22
+heteromer,xray,fit_value missing,42,22
+heteromer,xray,none,3693,849
+homomer,em,fit_value missing,5,5
+homomer,em,g missing,2,2
+homomer,em,g missing;fit_value missing,2,1
+homomer,em,none,726,176
+homomer,em,resolution missing,2,1
+homomer,mixed,fit_value missing,56,9
+homomer,mixed,g missing,2,2
+homomer,mixed,g missing;fit_value missing,3,2
+homomer,mixed,none,2279,100
+homomer,mixed,resolution missing;g missing;fit_value missing,22,6
+homomer,other,fit_value missing,70,11
+homomer,other,g missing;fit_value missing,18,11
+homomer,other,none,1191,83
+homomer,other,resolution missing;g missing;fit_value missing,90,46
+homomer,xray,fit_value missing,261,71
+homomer,xray,none,10917,2223
+monomer,em,fit_value missing,3,2
+monomer,em,none,203,40
+monomer,mixed,fit_value missing,98,6
+monomer,mixed,g missing,2,1
+monomer,mixed,g missing;fit_value missing,52,2
+monomer,mixed,none,5459,43
+monomer,mixed,resolution missing;g missing;fit_value missing,27,7
+monomer,other,fit_value missing,203,29
+monomer,other,g missing;fit_value missing,121,17
+monomer,other,none,5594,310
+monomer,other,resolution missing;fit_value missing,3,2
+monomer,other,resolution missing;g missing;fit_value missing,959,407
+monomer,xray,fit_value missing,171,52
+monomer,xray,fit_value out of range,1,1
+monomer,xray,g missing;fit_value missing,2,1
+monomer,xray,none,14030,1997

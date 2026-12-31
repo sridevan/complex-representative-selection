@@ -1,0 +1,9 @@
+first,second,group,complexes,different_assembly,first_em_second_xray,first_xray_second_em,coverage_first,coverage_second,resolution_first,resolution_second,geometry_first,geometry_second,fit_first,fit_second,first_only_better,second_only_better,used_fallback
+M_partial_fallback,Q2,em_only,1000,151,0,0,10,16,20,21,15,66,65,0,26,36,4
+M_partial_fallback,Q2,mixed,1243,317,27,104,33,37,113,50,58,141,43,23,50,64,5
+M_partial_fallback,Q2,xray_only,1000,162,0,0,4,3,38,30,20,40,51,21,55,51,3
+M_rfree_fallback,M_partial_fallback,mixed,1243,183,4,62,12,19,73,15,40,43,29,12,59,14,0
+M_rfree_fallback,M_partial_fallback,xray_only,1000,93,0,0,0,2,21,7,22,25,22,5,32,18,1
+M_rfree_fallback,Q2,em_only,1000,151,0,0,10,16,20,21,15,66,65,0,26,36,4
+M_rfree_fallback,Q2,mixed,1243,329,8,143,30,42,150,27,57,141,55,16,78,41,5
+M_rfree_fallback,Q2,xray_only,1000,166,0,0,2,3,45,23,25,48,64,12,60,37,2

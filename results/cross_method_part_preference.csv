@@ -1,0 +1,5 @@
+part,em_preferred,n_em,n_xray
+additive: fit,0.4994,330,111
+additive: geometry,0.7535,330,111
+shared: fit,0.6004,330,111
+shared: geometry,0.7965,330,111

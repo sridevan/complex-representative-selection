@@ -1,0 +1,4 @@
+group,current,coverage_first,Q2,M_rfree_fallback,raw_ratio,raw_additive
+em_only,18,12,3,2,0,0
+mixed,28,23,19,3,1,1
+xray_only,16,8,27,12,0,0

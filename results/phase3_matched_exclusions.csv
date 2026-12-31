@@ -1,0 +1,422 @@
+complex_id,kind,method_group,outcome
+PDB-CPX-102484,monomer,other,current without S
+PDB-CPX-102948,monomer,other,current without S
+PDB-CPX-103056,monomer,other,fewer than two candidates with both scores
+PDB-CPX-103168,heteromer,xray,current without score 8
+PDB-CPX-103743,homomer,xray,current without score 8
+PDB-CPX-107088,monomer,other,current without S
+PDB-CPX-107206,homomer,xray,current without score 8
+PDB-CPX-108052,monomer,other,current without S
+PDB-CPX-108688,monomer,other,current without S
+PDB-CPX-108996,monomer,xray,current without S
+PDB-CPX-109108,monomer,other,fewer than two candidates with both scores
+PDB-CPX-111220,monomer,other,fewer than two candidates with both scores
+PDB-CPX-111248,homomer,other,current without S
+PDB-CPX-111430,monomer,other,current without S
+PDB-CPX-111689,monomer,other,current without S
+PDB-CPX-111901,monomer,other,current without S
+PDB-CPX-113583,monomer,other,fewer than two candidates with both scores
+PDB-CPX-114290,monomer,other,current without S
+PDB-CPX-114439,monomer,other,current without score 8
+PDB-CPX-114808,monomer,other,fewer than two candidates with both scores
+PDB-CPX-118907,homomer,xray,current without S
+PDB-CPX-118928,monomer,other,current without S
+PDB-CPX-119474,monomer,other,current without S
+PDB-CPX-120103,monomer,other,fewer than two candidates with both scores
+PDB-CPX-120153,monomer,other,fewer than two candidates with both scores
+PDB-CPX-121916,monomer,other,current without score 8
+PDB-CPX-122319,heteromer,other,fewer than two candidates with both scores
+PDB-CPX-122405,monomer,other,current without S
+PDB-CPX-122641,monomer,other,current without S
+PDB-CPX-122816,monomer,other,current without S
+PDB-CPX-123305,monomer,other,fewer than two candidates with both scores
+PDB-CPX-123337,heteromer,mixed,current without S
+PDB-CPX-123573,monomer,other,fewer than two candidates with both scores
+PDB-CPX-123697,monomer,other,current without S
+PDB-CPX-124303,monomer,other,current without S
+PDB-CPX-124612,monomer,other,fewer than two candidates with both scores
+PDB-CPX-125023,monomer,other,current without S
+PDB-CPX-125123,heteromer,other,fewer than two candidates with both scores
+PDB-CPX-125359,monomer,other,fewer than two candidates with both scores
+PDB-CPX-125409,heteromer,other,current without S
+PDB-CPX-125623,monomer,other,current without S
+PDB-CPX-126540,monomer,other,current without S
+PDB-CPX-126647,monomer,other,fewer than two candidates with both scores
+PDB-CPX-126916,heteromer,other,current without either score
+PDB-CPX-127047,monomer,other,fewer than two candidates with both scores
+PDB-CPX-127207,monomer,other,current without S
+PDB-CPX-127534,homomer,other,fewer than two candidates with both scores
+PDB-CPX-127675,monomer,other,current without S
+PDB-CPX-127761,monomer,other,current without S
+PDB-CPX-128467,monomer,other,current without S
+PDB-CPX-128535,monomer,other,current without S
+PDB-CPX-128543,monomer,other,current without S
+PDB-CPX-128697,monomer,other,current without S
+PDB-CPX-128909,monomer,other,fewer than two candidates with both scores
+PDB-CPX-128997,monomer,other,current without S
+PDB-CPX-128998,monomer,xray,current without S
+PDB-CPX-129041,homomer,xray,fewer than two candidates with both scores
+PDB-CPX-129044,homomer,xray,current without S
+PDB-CPX-129076,homomer,xray,current without S
+PDB-CPX-129182,homomer,xray,current without S
+PDB-CPX-129387,monomer,other,current without S
+PDB-CPX-129401,heteromer,xray,current without S
+PDB-CPX-129446,monomer,xray,current without S
+PDB-CPX-129458,monomer,xray,current without S
+PDB-CPX-129560,monomer,xray,current without S
+PDB-CPX-129632,homomer,xray,current without S
+PDB-CPX-129641,heteromer,xray,current without S
+PDB-CPX-129675,homomer,xray,current without S
+PDB-CPX-129737,monomer,other,current without S
+PDB-CPX-129802,homomer,xray,current without S
+PDB-CPX-129810,heteromer,xray,current without S
+PDB-CPX-129861,heteromer,xray,current without S
+PDB-CPX-130042,homomer,xray,current without S
+PDB-CPX-130214,heteromer,xray,current without S
+PDB-CPX-130218,homomer,other,current without S
+PDB-CPX-130229,homomer,other,current without S
+PDB-CPX-130232,monomer,other,current without S
+PDB-CPX-130238,monomer,other,fewer than two candidates with both scores
+PDB-CPX-130242,monomer,other,fewer than two candidates with both scores
+PDB-CPX-130376,monomer,other,current without S
+PDB-CPX-130467,monomer,other,current without S
+PDB-CPX-130564,homomer,xray,current without S
+PDB-CPX-130577,monomer,other,current without S
+PDB-CPX-130636,homomer,xray,current without S
+PDB-CPX-130655,monomer,other,current without S
+PDB-CPX-131484,monomer,xray,current without S
+PDB-CPX-131489,monomer,xray,current without S
+PDB-CPX-131991,monomer,other,current without S
+PDB-CPX-132141,heteromer,em,current without S
+PDB-CPX-132151,homomer,xray,current without S
+PDB-CPX-132158,monomer,other,current without S
+PDB-CPX-132187,monomer,other,current without S
+PDB-CPX-132189,monomer,other,current without S
+PDB-CPX-132260,heteromer,other,current without S
+PDB-CPX-132276,monomer,other,current without S
+PDB-CPX-132367,monomer,other,current without S
+PDB-CPX-132419,monomer,other,current without S
+PDB-CPX-132460,homomer,xray,current without S
+PDB-CPX-132467,monomer,other,fewer than two candidates with both scores
+PDB-CPX-132473,monomer,other,current without S
+PDB-CPX-132491,monomer,xray,current without S
+PDB-CPX-132513,monomer,xray,fewer than two candidates with both scores
+PDB-CPX-132514,homomer,xray,current without S
+PDB-CPX-132535,monomer,xray,fewer than two candidates with both scores
+PDB-CPX-132588,monomer,other,fewer than two candidates with both scores
+PDB-CPX-132835,homomer,mixed,current without S
+PDB-CPX-132901,monomer,xray,fewer than two candidates with both scores
+PDB-CPX-132949,homomer,xray,current without S
+PDB-CPX-133071,monomer,other,fewer than two candidates with both scores
+PDB-CPX-133102,monomer,other,current without S
+PDB-CPX-133201,homomer,xray,current without S
+PDB-CPX-133228,heteromer,xray,current without S
+PDB-CPX-133451,heteromer,em,current without S
+PDB-CPX-133591,heteromer,xray,current without score 8
+PDB-CPX-133725,homomer,xray,current without S
+PDB-CPX-133727,heteromer,xray,current without S
+PDB-CPX-133747,heteromer,xray,current without score 8
+PDB-CPX-133777,heteromer,other,current without S
+PDB-CPX-133880,homomer,xray,current without S
+PDB-CPX-133958,monomer,other,current without S
+PDB-CPX-134112,monomer,xray,current without S
+PDB-CPX-134332,homomer,other,current without S
+PDB-CPX-134569,monomer,other,fewer than two candidates with both scores
+PDB-CPX-134690,monomer,other,current without S
+PDB-CPX-134772,monomer,other,current without S
+PDB-CPX-134831,homomer,xray,current without S
+PDB-CPX-134944,monomer,other,current without S
+PDB-CPX-134987,monomer,xray,current without S
+PDB-CPX-135023,heteromer,other,fewer than two candidates with both scores
+PDB-CPX-135037,homomer,xray,current without S
+PDB-CPX-135057,monomer,other,current without S
+PDB-CPX-135174,homomer,other,fewer than two candidates with both scores
+PDB-CPX-135291,monomer,other,current without S
+PDB-CPX-135548,homomer,xray,current without S
+PDB-CPX-135608,monomer,other,current without S
+PDB-CPX-135652,monomer,other,fewer than two candidates with both scores
+PDB-CPX-135965,homomer,xray,fewer than two candidates with both scores
+PDB-CPX-136294,homomer,xray,current without S
+PDB-CPX-136312,homomer,xray,fewer than two candidates with both scores
+PDB-CPX-136349,monomer,other,current without S
+PDB-CPX-136657,monomer,other,current without score 8
+PDB-CPX-136902,monomer,em,current without S
+PDB-CPX-136955,monomer,other,fewer than two candidates with both scores
+PDB-CPX-137066,monomer,other,current without S
+PDB-CPX-137117,monomer,other,current without S
+PDB-CPX-137243,monomer,other,current without S
+PDB-CPX-137373,homomer,xray,current without S
+PDB-CPX-137514,homomer,other,current without S
+PDB-CPX-137640,monomer,other,fewer than two candidates with both scores
+PDB-CPX-137781,homomer,xray,current without S
+PDB-CPX-138104,monomer,other,current without S
+PDB-CPX-138386,monomer,other,fewer than two candidates with both scores
+PDB-CPX-138641,heteromer,other,current without score 8
+PDB-CPX-138736,monomer,other,current without S
+PDB-CPX-138782,monomer,other,current without S
+PDB-CPX-138833,monomer,other,fewer than two candidates with both scores
+PDB-CPX-138861,monomer,other,current without S
+PDB-CPX-139561,monomer,other,fewer than two candidates with both scores
+PDB-CPX-139690,monomer,other,current without S
+PDB-CPX-139853,heteromer,other,current without S
+PDB-CPX-139890,heteromer,other,current without S
+PDB-CPX-140056,monomer,other,current without S
+PDB-CPX-140505,monomer,other,current without S
+PDB-CPX-140708,homomer,other,current without S
+PDB-CPX-140737,monomer,other,fewer than two candidates with both scores
+PDB-CPX-140753,monomer,other,current without S
+PDB-CPX-140877,monomer,other,fewer than two candidates with both scores
+PDB-CPX-140898,monomer,other,current without S
+PDB-CPX-141006,monomer,other,current without S
+PDB-CPX-141083,monomer,other,current without S
+PDB-CPX-141227,monomer,other,current without S
+PDB-CPX-141240,heteromer,mixed,current without S
+PDB-CPX-141315,monomer,other,current without S
+PDB-CPX-141409,monomer,other,current without S
+PDB-CPX-141546,homomer,em,current without S
+PDB-CPX-141811,monomer,other,current without S
+PDB-CPX-141829,homomer,other,fewer than two candidates with both scores
+PDB-CPX-142171,monomer,other,current without S
+PDB-CPX-142204,heteromer,other,current without S
+PDB-CPX-142318,monomer,other,current without S
+PDB-CPX-142457,monomer,xray,current without S
+PDB-CPX-142481,monomer,other,current without S
+PDB-CPX-142573,monomer,other,current without S
+PDB-CPX-142615,monomer,other,current without S
+PDB-CPX-142794,monomer,xray,current without S
+PDB-CPX-143081,monomer,other,current without S
+PDB-CPX-143140,monomer,other,current without S
+PDB-CPX-143169,monomer,other,current without S
+PDB-CPX-143192,monomer,xray,current without S
+PDB-CPX-143572,monomer,other,current without S
+PDB-CPX-143584,monomer,other,current without S
+PDB-CPX-143714,monomer,other,current without S
+PDB-CPX-144026,heteromer,other,current without S
+PDB-CPX-144191,monomer,xray,current without S
+PDB-CPX-144202,monomer,other,current without S
+PDB-CPX-144233,monomer,xray,current without S
+PDB-CPX-144512,monomer,other,current without S
+PDB-CPX-144684,monomer,other,current without S
+PDB-CPX-144748,heteromer,other,current without S
+PDB-CPX-144811,homomer,xray,current without S
+PDB-CPX-145015,monomer,other,current without S
+PDB-CPX-145068,monomer,xray,current without S
+PDB-CPX-145094,monomer,xray,current without S
+PDB-CPX-145109,monomer,other,fewer than two candidates with both scores
+PDB-CPX-145123,monomer,xray,current without S
+PDB-CPX-145229,monomer,other,current without S
+PDB-CPX-145800,homomer,xray,current without S
+PDB-CPX-145802,homomer,xray,current without S
+PDB-CPX-145818,homomer,other,current without S
+PDB-CPX-145943,monomer,other,current without S
+PDB-CPX-145965,heteromer,xray,current without S
+PDB-CPX-146146,homomer,xray,current without S
+PDB-CPX-146326,monomer,other,current without S
+PDB-CPX-146490,monomer,other,fewer than two candidates with both scores
+PDB-CPX-146720,monomer,other,current without S
+PDB-CPX-146767,homomer,other,current without S
+PDB-CPX-146948,homomer,xray,current without S
+PDB-CPX-146993,homomer,other,current without S
+PDB-CPX-147041,monomer,other,fewer than two candidates with both scores
+PDB-CPX-147133,monomer,other,current without S
+PDB-CPX-147318,monomer,other,fewer than two candidates with both scores
+PDB-CPX-147460,monomer,other,current without S
+PDB-CPX-147473,monomer,other,current without S
+PDB-CPX-147758,monomer,xray,current without S
+PDB-CPX-147875,heteromer,other,fewer than two candidates with both scores
+PDB-CPX-148049,monomer,xray,current without S
+PDB-CPX-148057,monomer,other,current without S
+PDB-CPX-148068,homomer,other,current without S
+PDB-CPX-148109,monomer,other,fewer than two candidates with both scores
+PDB-CPX-148252,heteromer,xray,current without S
+PDB-CPX-148302,monomer,other,current without S
+PDB-CPX-148309,homomer,xray,current without S
+PDB-CPX-148556,heteromer,other,fewer than two candidates with both scores
+PDB-CPX-148772,monomer,other,current without S
+PDB-CPX-149404,monomer,other,current without S
+PDB-CPX-149724,homomer,other,current without score 8
+PDB-CPX-150403,homomer,xray,current without S
+PDB-CPX-150449,monomer,other,current without S
+PDB-CPX-150638,monomer,other,fewer than two candidates with both scores
+PDB-CPX-151154,homomer,xray,current without S
+PDB-CPX-151234,monomer,other,current without S
+PDB-CPX-151311,monomer,other,current without S
+PDB-CPX-152105,monomer,other,current without S
+PDB-CPX-152107,monomer,other,fewer than two candidates with both scores
+PDB-CPX-152324,monomer,other,current without S
+PDB-CPX-152327,heteromer,other,fewer than two candidates with both scores
+PDB-CPX-152451,monomer,other,current without S
+PDB-CPX-152759,monomer,other,fewer than two candidates with both scores
+PDB-CPX-153000,monomer,other,current without S
+PDB-CPX-153129,monomer,other,current without S
+PDB-CPX-153211,heteromer,em,current without S
+PDB-CPX-153215,monomer,other,current without S
+PDB-CPX-153254,monomer,other,current without S
+PDB-CPX-153375,monomer,xray,current without S
+PDB-CPX-154108,homomer,other,current without S
+PDB-CPX-154748,homomer,other,current without S
+PDB-CPX-154753,monomer,other,current without S
+PDB-CPX-154764,monomer,other,current without S
+PDB-CPX-154913,homomer,other,fewer than two candidates with both scores
+PDB-CPX-154996,monomer,other,current without S
+PDB-CPX-155422,monomer,other,current without S
+PDB-CPX-155606,monomer,other,current without S
+PDB-CPX-155744,monomer,other,current without S
+PDB-CPX-155815,monomer,other,current without S
+PDB-CPX-155827,monomer,other,current without S
+PDB-CPX-155833,monomer,other,current without S
+PDB-CPX-155842,monomer,other,fewer than two candidates with both scores
+PDB-CPX-155900,monomer,other,fewer than two candidates with both scores
+PDB-CPX-155913,monomer,other,fewer than two candidates with both scores
+PDB-CPX-155915,monomer,other,current without S
+PDB-CPX-156487,heteromer,other,current without S
+PDB-CPX-156500,monomer,other,current without S
+PDB-CPX-156587,monomer,other,current without S
+PDB-CPX-156737,homomer,xray,current without S
+PDB-CPX-156918,homomer,other,current without S
+PDB-CPX-156988,monomer,other,fewer than two candidates with both scores
+PDB-CPX-157080,monomer,other,current without S
+PDB-CPX-166827,monomer,other,current without S
+PDB-CPX-166861,monomer,other,current without S
+PDB-CPX-166890,monomer,other,fewer than two candidates with both scores
+PDB-CPX-166960,monomer,other,current without S
+PDB-CPX-167111,monomer,other,current without S
+PDB-CPX-167186,homomer,other,current without S
+PDB-CPX-167202,homomer,other,current without S
+PDB-CPX-167283,monomer,other,fewer than two candidates with both scores
+PDB-CPX-167354,monomer,other,current without S
+PDB-CPX-167533,monomer,other,fewer than two candidates with both scores
+PDB-CPX-167783,monomer,other,fewer than two candidates with both scores
+PDB-CPX-168588,monomer,other,current without S
+PDB-CPX-168607,monomer,other,current without S
+PDB-CPX-168752,homomer,other,current without S
+PDB-CPX-168834,heteromer,xray,current without score 8
+PDB-CPX-169210,monomer,other,current without S
+PDB-CPX-169328,monomer,other,current without S
+PDB-CPX-169445,monomer,other,current without S
+PDB-CPX-169508,monomer,other,current without S
+PDB-CPX-169579,monomer,other,current without S
+PDB-CPX-169614,monomer,other,fewer than two candidates with both scores
+PDB-CPX-169636,monomer,other,current without S
+PDB-CPX-169658,monomer,other,current without S
+PDB-CPX-170002,monomer,other,current without S
+PDB-CPX-170308,monomer,other,current without S
+PDB-CPX-170568,monomer,other,current without S
+PDB-CPX-170674,monomer,other,current without S
+PDB-CPX-170841,monomer,other,fewer than two candidates with both scores
+PDB-CPX-170962,monomer,other,fewer than two candidates with both scores
+PDB-CPX-171714,homomer,em,current without S
+PDB-CPX-171749,monomer,other,current without S
+PDB-CPX-171869,monomer,other,fewer than two candidates with both scores
+PDB-CPX-171913,monomer,other,fewer than two candidates with both scores
+PDB-CPX-172517,homomer,em,fewer than two candidates with both scores
+PDB-CPX-172729,homomer,other,fewer than two candidates with both scores
+PDB-CPX-172932,monomer,other,current without S
+PDB-CPX-173800,monomer,xray,fewer than two candidates with both scores
+PDB-CPX-173844,monomer,other,current without S
+PDB-CPX-174084,monomer,other,current without S
+PDB-CPX-174194,monomer,other,current without S
+PDB-CPX-175566,monomer,other,fewer than two candidates with both scores
+PDB-CPX-175862,monomer,other,current without S
+PDB-CPX-175993,monomer,other,current without S
+PDB-CPX-176363,homomer,other,fewer than two candidates with both scores
+PDB-CPX-176402,monomer,other,current without S
+PDB-CPX-176466,monomer,other,current without S
+PDB-CPX-176481,monomer,other,current without S
+PDB-CPX-176760,monomer,other,current without S
+PDB-CPX-177002,monomer,other,current without S
+PDB-CPX-177882,homomer,xray,current without S
+PDB-CPX-177965,monomer,other,current without S
+PDB-CPX-179015,homomer,em,current without S
+PDB-CPX-179144,monomer,other,current without S
+PDB-CPX-179178,heteromer,xray,current without S
+PDB-CPX-179415,monomer,other,current without S
+PDB-CPX-180205,homomer,xray,current without S
+PDB-CPX-181073,monomer,other,current without S
+PDB-CPX-181154,homomer,other,current without score 8
+PDB-CPX-181817,monomer,other,current without S
+PDB-CPX-181914,monomer,other,fewer than two candidates with both scores
+PDB-CPX-182909,monomer,other,current without S
+PDB-CPX-183108,monomer,other,current without S
+PDB-CPX-183167,homomer,other,fewer than two candidates with both scores
+PDB-CPX-183961,monomer,other,current without S
+PDB-CPX-183977,monomer,other,fewer than two candidates with both scores
+PDB-CPX-184313,monomer,other,current without S
+PDB-CPX-184665,homomer,em,current without S
+PDB-CPX-184692,monomer,other,fewer than two candidates with both scores
+PDB-CPX-184714,monomer,other,current without S
+PDB-CPX-184872,monomer,other,current without S
+PDB-CPX-184907,monomer,other,current without score 8
+PDB-CPX-184982,monomer,other,current without S
+PDB-CPX-185233,monomer,other,fewer than two candidates with both scores
+PDB-CPX-185492,monomer,other,current without S
+PDB-CPX-185498,monomer,other,current without S
+PDB-CPX-185661,monomer,other,current without S
+PDB-CPX-185699,monomer,other,fewer than two candidates with both scores
+PDB-CPX-185725,monomer,other,current without S
+PDB-CPX-185917,monomer,other,current without S
+PDB-CPX-186124,monomer,other,current without S
+PDB-CPX-186594,monomer,other,current without S
+PDB-CPX-186692,monomer,other,fewer than two candidates with both scores
+PDB-CPX-186698,monomer,other,fewer than two candidates with both scores
+PDB-CPX-186889,monomer,other,current without S
+PDB-CPX-187832,homomer,xray,current without score 8
+PDB-CPX-187849,monomer,other,current without S
+PDB-CPX-187855,monomer,other,current without S
+PDB-CPX-188251,monomer,other,current without S
+PDB-CPX-188821,heteromer,other,current without S
+PDB-CPX-189340,monomer,other,current without S
+PDB-CPX-189385,monomer,other,current without S
+PDB-CPX-189998,monomer,other,fewer than two candidates with both scores
+PDB-CPX-190014,monomer,other,current without S
+PDB-CPX-190872,monomer,other,fewer than two candidates with both scores
+PDB-CPX-192550,monomer,other,fewer than two candidates with both scores
+PDB-CPX-192584,monomer,other,fewer than two candidates with both scores
+PDB-CPX-192612,monomer,other,fewer than two candidates with both scores
+PDB-CPX-192679,monomer,other,fewer than two candidates with both scores
+PDB-CPX-192849,monomer,other,current without S
+PDB-CPX-193657,monomer,other,current without S
+PDB-CPX-193671,monomer,other,current without S
+PDB-CPX-193716,monomer,other,current without S
+PDB-CPX-193768,monomer,other,fewer than two candidates with both scores
+PDB-CPX-193782,monomer,other,fewer than two candidates with both scores
+PDB-CPX-194186,monomer,other,current without S
+PDB-CPX-194216,homomer,other,current without S
+PDB-CPX-194329,monomer,other,current without S
+PDB-CPX-195412,monomer,other,fewer than two candidates with both scores
+PDB-CPX-195452,homomer,xray,current without S
+PDB-CPX-203902,monomer,other,current without S
+PDB-CPX-208944,monomer,other,current without score 8
+PDB-CPX-213087,homomer,other,fewer than two candidates with both scores
+PDB-CPX-213433,monomer,other,fewer than two candidates with both scores
+PDB-CPX-214713,heteromer,mixed,fewer than two candidates with both scores
+PDB-CPX-224726,monomer,other,current without score 8
+PDB-CPX-227142,heteromer,xray,current without score 8
+PDB-CPX-229942,monomer,xray,current without S
+PDB-CPX-229951,homomer,em,current without S
+PDB-CPX-234430,heteromer,other,current without score 8
+PDB-CPX-234448,heteromer,xray,current without score 8
+PDB-CPX-234472,monomer,other,current without score 8
+PDB-CPX-234840,homomer,xray,current without score 8
+PDB-CPX-234916,heteromer,other,current without score 8
+PDB-CPX-234918,heteromer,other,current without score 8
+PDB-CPX-234919,heteromer,other,current without score 8
+PDB-CPX-234920,heteromer,other,current without score 8
+PDB-CPX-234974,homomer,other,current without score 8
+PDB-CPX-237090,homomer,xray,current without score 8
+PDB-CPX-237125,heteromer,other,current without score 8
+PDB-CPX-237416,monomer,other,current without score 8
+PDB-CPX-237418,homomer,other,current without score 8
+PDB-CPX-237587,homomer,other,current without score 8
+PDB-CPX-237707,heteromer,other,current without score 8
+PDB-CPX-237726,heteromer,other,current without score 8
+PDB-CPX-237733,homomer,other,current without score 8
+PDB-CPX-237755,homomer,xray,current without score 8
+PDB-CPX-237898,homomer,other,current without score 8
+PDB-CPX-237923,homomer,other,current without score 8
+PDB-CPX-237937,monomer,other,current without score 8
+PDB-CPX-238083,monomer,other,current without score 8
+PDB-CPX-238353,heteromer,other,current without score 8
+PDB-CPX-238691,heteromer,other,current without score 8
+PDB-CPX-238705,heteromer,other,current without score 8
+PDB-CPX-238707,heteromer,other,current without score 8

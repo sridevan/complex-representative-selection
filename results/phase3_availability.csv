@@ -1,0 +1,4 @@
+method,entries,resolution,geometry_pdbe,geometry_validation_file,geometry_missing,fit_validated,fit_author_reported,fit_validation_file,fit_emdb,fit_none,scored
+electron microscopy,3838,3836,3822,6,10,0,0,3795,10,33,3797
+other or unknown,1327,186,3,0,1324,0,0,0,0,1327,0
+x-ray diffraction,28233,28233,27969,258,6,25747,1686,0,0,800,27427

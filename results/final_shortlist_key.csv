@@ -1,0 +1,62 @@
+case,candidate,complex_id,assembly,category,selected_by,M_rfree,M,Q2
+case_01,A,PDB-CPX-140958,1g2c_1,missing_data_decides,current coverage_first M_exclude,0.007524,0.007524,0.006979
+case_01,B,PDB-CPX-140958,1g2c_4,missing_data_decides,Q2 M_partial_fallback M_rfree_fallback best_xray,0.007941,0.007941,0.007366
+case_02,A,PDB-CPX-107841,8u38_2,xray_and_em_nearly_equal,current coverage_first M_exclude M_partial_fallback best_xray,0.172335,0.176489,0.183809
+case_02,B,PDB-CPX-107841,9d5b_1,xray_and_em_nearly_equal,Q2 M_rfree_fallback best_em,0.174687,0.174687,0.201246
+case_03,A,PDB-CPX-118719,6hdb_1,M_and_Q2_differ_within_one_method,M_rfree_fallback best_xray,0.241304,0.079706,0.005092
+case_03,B,PDB-CPX-118719,6hd9_1,M_and_Q2_differ_within_one_method,Q2 M_exclude M_partial_fallback,0.15263,0.153245,0.14594
+case_03,C,PDB-CPX-118719,6hd8_1,M_and_Q2_differ_within_one_method,current coverage_first,0.067643,0.116623,0.022941
+case_04,A,PDB-CPX-134254,7s0q_1,coverage_against_resolution,Q2 M_exclude M_partial_fallback M_rfree_fallback best_em,0.026447,0.026447,0.037015
+case_04,B,PDB-CPX-134254,4xss_1,coverage_against_resolution,current coverage_first best_xray,0.003199,0.002306,0.00321
+case_05,A,PDB-CPX-179450,2ey4_2,missing_data_decides,Q2 M_partial_fallback M_rfree_fallback best_xray,0.208101,0.172356,0.165534
+case_05,B,PDB-CPX-179450,2ey4_1,missing_data_decides,current coverage_first,0.202551,0.16776,0.161119
+case_05,C,PDB-CPX-179450,3mqk_1,missing_data_decides,M_exclude,0.168932,0.166372,0.132248
+case_06,A,PDB-CPX-205410,9lw1_1,questionable_by_automated_checks,current coverage_first,0.093213,0.093213,0.047686
+case_06,B,PDB-CPX-205410,9lw3_1,questionable_by_automated_checks,Q2 M_exclude M_partial_fallback M_rfree_fallback best_em,0.099959,0.099959,0.05792
+case_07,A,PDB-CPX-110105,6dle_1,questionable_by_automated_checks,current coverage_first M_exclude M_partial_fallback M_rfree_fallback best_xray,0.070375,0.0695,0.045489
+case_07,B,PDB-CPX-110105,29cp_1,questionable_by_automated_checks,Q2 best_em,0.046061,0.046061,0.07846
+case_08,A,PDB-CPX-142451,1nd6_1,xray_and_em_nearly_equal,current coverage_first M_partial_fallback M_rfree_fallback best_xray,0.236948,0.236948,0.165329
+case_08,B,PDB-CPX-142451,8xj4_1,xray_and_em_nearly_equal,Q2 M_exclude best_em,0.235553,0.235553,0.276141
+case_09,A,PDB-CPX-114182,7oe2_1,missing_data_decides,current coverage_first Q2 M_partial_fallback M_rfree_fallback best_em,0.037954,0.037954,0.037416
+case_09,B,PDB-CPX-114182,7oeu_1,missing_data_decides,M_exclude,0.033525,0.033525,0.036072
+case_10,A,PDB-CPX-171165,6mtn_1,M_and_Q2_choose_different_methods,current coverage_first M_rfree_fallback best_xray,0.048572,0.021624,0.026961
+case_10,B,PDB-CPX-171165,7mdu_1,M_and_Q2_choose_different_methods,Q2 M_exclude M_partial_fallback best_em,0.035372,0.035372,0.044253
+case_11,A,PDB-CPX-194043,1w9z_1,M_and_Q2_choose_different_methods,current coverage_first M_partial_fallback M_rfree_fallback best_xray,0.154527,0.154527,0.087367
+case_11,B,PDB-CPX-194043,8k44_1,M_and_Q2_choose_different_methods,Q2 M_exclude best_em,0.112884,0.112884,0.13411
+case_12,A,PDB-CPX-186780,3qf2_1,coverage_against_resolution,current,0.028628,0.028452,0.026952
+case_12,B,PDB-CPX-186780,8wsm_1,coverage_against_resolution,M_rfree_fallback best_xray,0.218882,0.193607,0.171085
+case_12,C,PDB-CPX-186780,9ihn_1,coverage_against_resolution,coverage_first,0.20056,0.20056,0.260596
+case_12,D,PDB-CPX-186780,9z03_1,coverage_against_resolution,Q2,0.208823,0.208823,0.272469
+case_12,E,PDB-CPX-186780,9mgy_1,coverage_against_resolution,M_exclude M_partial_fallback best_em,0.213491,0.213491,0.242952
+case_13,A,PDB-CPX-187603,4cmp_2,coverage_against_resolution,coverage_first,0.187159,0.174304,0.108629
+case_13,B,PDB-CPX-187603,8sca_1,coverage_against_resolution,current,0.119641,0.116842,0.127808
+case_13,C,PDB-CPX-187603,7vk9_1,coverage_against_resolution,Q2 M_exclude M_partial_fallback M_rfree_fallback best_xray,0.308127,0.300339,0.325343
+case_13,D,PDB-CPX-187603,9wdx_1,coverage_against_resolution,best_em,0.058624,0.058624,0.108993
+case_14,A,PDB-CPX-184353,5gxh_1,M_and_Q2_differ_within_one_method,Q2,0.223498,0.205394,0.368459
+case_14,B,PDB-CPX-184353,5tha_1,M_and_Q2_differ_within_one_method,M_rfree_fallback best_xray,0.35704,0.306845,0.313827
+case_14,C,PDB-CPX-184353,7xgr_1,M_and_Q2_differ_within_one_method,best_em,0.137275,0.137275,0.176329
+case_14,D,PDB-CPX-184353,5tee_1,M_and_Q2_differ_within_one_method,current coverage_first M_exclude M_partial_fallback,0.346436,0.329178,0.365138
+case_15,A,PDB-CPX-103802,8ifk_1,M_and_Q2_choose_different_methods,M_exclude M_partial_fallback best_em,0.300849,0.300849,0.207508
+case_15,B,PDB-CPX-103802,8u7b_1,M_and_Q2_choose_different_methods,current coverage_first M_rfree_fallback best_xray,0.315781,0.233676,0.162734
+case_15,C,PDB-CPX-103802,8isy_1,M_and_Q2_choose_different_methods,Q2,0.232823,0.232823,0.269915
+case_16,A,PDB-CPX-169437,4xar_1,questionable_by_automated_checks,Q2 M_exclude M_partial_fallback,0.246374,0.155034,0.244738
+case_16,B,PDB-CPX-169437,7wih_1,questionable_by_automated_checks,coverage_first best_em,0.112074,0.112074,0.140422
+case_16,C,PDB-CPX-169437,3sm9_1,questionable_by_automated_checks,current M_rfree_fallback best_xray,0.26634,0.060317,0.1799
+case_17,A,PDB-CPX-179031,5yzc_1,xray_and_em_nearly_equal,current coverage_first best_xray,0.089381,0.066025,0.078904
+case_17,B,PDB-CPX-179031,8uup_1,xray_and_em_nearly_equal,Q2 M_exclude M_partial_fallback M_rfree_fallback best_em,0.092083,0.092083,0.102912
+case_18,A,PDB-CPX-187415,4ccz_1,questionable_by_automated_checks,current coverage_first best_xray,0.199586,0.210606,0.209377
+case_18,B,PDB-CPX-187415,9ssu_1,questionable_by_automated_checks,Q2 M_exclude M_partial_fallback M_rfree_fallback best_em,0.248362,0.248362,0.259651
+case_19,A,PDB-CPX-150858,8vg4_1,coverage_against_resolution,Q2 M_exclude M_partial_fallback M_rfree_fallback best_em,0.13177,0.13177,0.152755
+case_19,B,PDB-CPX-150858,4w9n_2,coverage_against_resolution,current coverage_first best_xray,0.078978,0.085545,0.033097
+case_20,A,PDB-CPX-130244,1dpj_2,missing_data_decides,current coverage_first M_partial_fallback M_rfree_fallback best_xray,0.239567,0.227588,0.191811
+case_20,B,PDB-CPX-130244,1g0v_2,missing_data_decides,Q2 M_exclude,0.197537,0.205451,0.196571
+case_21,A,PDB-CPX-225077,9yxw_1,M_and_Q2_choose_different_methods,current coverage_first M_rfree_fallback best_xray,0.064019,0.005681,0.006615
+case_21,B,PDB-CPX-225077,9ygr_1,M_and_Q2_choose_different_methods,Q2 M_exclude M_partial_fallback best_em,0.016525,0.016525,0.022271
+case_22,A,PDB-CPX-140229,7owx_1,M_and_Q2_choose_different_methods,current coverage_first,0.012549,0.013093,0.015665
+case_22,B,PDB-CPX-140229,9xaw_1,M_and_Q2_choose_different_methods,M_rfree_fallback best_xray,0.047837,0.028484,0.035385
+case_22,C,PDB-CPX-140229,6zow_1,M_and_Q2_choose_different_methods,Q2 M_exclude M_partial_fallback best_em,0.038568,0.038568,0.045356
+case_23,A,PDB-CPX-128550,9e1t_1,xray_and_em_nearly_equal,Q2 best_em,0.245393,0.245393,0.317858
+case_23,B,PDB-CPX-128550,7zvj_1,xray_and_em_nearly_equal,current M_exclude M_partial_fallback M_rfree_fallback best_xray,0.253138,0.259908,0.23483
+case_23,C,PDB-CPX-128550,7ui7_1,xray_and_em_nearly_equal,coverage_first,0.0676,0.0676,0.165823
+case_24,A,PDB-CPX-102832,9qx1_1,M_and_Q2_differ_within_one_method,current coverage_first M_exclude M_partial_fallback M_rfree_fallback best_em,0.09015,0.09015,
+case_24,B,PDB-CPX-102832,9hyf_1,M_and_Q2_differ_within_one_method,Q2,0.055577,0.055577,0.168442

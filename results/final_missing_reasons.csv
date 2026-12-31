@@ -1,0 +1,10 @@
+method,reason,entries,median_year,reported_rfree,scored_after_recovery,share_of_method
+electron microscopy,"Q-score step run, no result",78,2022.5,0,59,0.007763
+electron microscopy,"map linked, Q-score step not run",7,2023.5,0,1,0.000697
+electron microscopy,no EMDB map linked,16,2003.0,0,0,0.001592
+electron microscopy,no validation file,8,,0,0,0.000796
+x-ray diffraction,"data deposited, density step not run",9,2006.0,9,9,0.000443
+x-ray diffraction,"density step run, no free reflections flagged",701,2000.0,491,701,0.034525
+x-ray diffraction,"density step run, no result",16,2009.0,16,14,0.000788
+x-ray diffraction,no experimental data deposited,809,1999.0,514,511,0.039844
+x-ray diffraction,no validation file,4,,0,0,0.000197

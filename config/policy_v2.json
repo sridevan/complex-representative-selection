@@ -1,0 +1,9 @@
+{
+  "policy_version": "phase2-policy-v2",
+  "replaces": "phase2-policy-v1 (config/policy_frozen.json)",
+  "status": "exploratory: the change was made after inspecting PDB-CPX-154740 in the test set",
+  "score": "phase2-raw-v1, unchanged (config/raw_metrics_frozen.json)",
+  "safeguard": {"rule": "conditional", "limit": 6, "good": 4.0, "good_alternative_must_be_scored": true},
+  "missing_data": "coverage-first among eligible candidates, if an unscored candidate could win or nothing is scored",
+  "replacement_margin": 0.1
+}

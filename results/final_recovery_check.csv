@@ -1,0 +1,6 @@
+entries,source,n,median_difference,median_abs_difference,within_10_points,correlation
+all,from_validated,3962,0.0,0.3,0.992933,0.996271
+all,from_reported,3962,0.0,2.9,0.717819,0.880394
+deposited before 2008,from_validated,401,0.0,0.0,0.997506,0.997995
+deposited before 2008,from_reported,401,0.0,7.0,0.583541,0.7987
+cryo-EM,from_q_score,9149,0.0,0.8,0.982402,0.993907

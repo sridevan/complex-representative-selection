@@ -1,0 +1,15 @@
+strategy,measure,population,exact,estimate,low,high,inside_interval
+current,below_50_better_available,42550,0.025358,0.02977,0.02638,0.033582,False
+current,more_complete_available_20,42550,0.033325,0.034139,0.03058,0.038095,True
+coverage_first,below_50_better_available,42224,0.016081,0.020818,0.017909,0.024187,False
+coverage_first,more_complete_available_20,42224,0.017526,0.019713,0.016919,0.022958,True
+coverage_first,changed,42224,0.044903,0.040507,0.036418,0.045034,True
+coverage_first,coverage_up_5,42224,0.025388,0.022532,0.019583,0.025913,True
+coverage_first,coverage_down_5,42224,0.00045,0.0,0.0,0.000473,True
+coverage_first,resolution_worse_0.3,42224,0.017715,0.018462,0.015733,0.021654,True
+score8_mean,below_50_better_available,42224,0.028017,0.03169,0.028195,0.035602,False
+score8_mean,more_complete_available_20,42224,0.036164,0.034355,0.030784,0.038325,True
+score8_mean,changed,42224,0.42464,0.425747,0.414956,0.43661,True
+score8_mean,coverage_up_5,42224,0.018757,0.018143,0.015454,0.021289,True
+score8_mean,coverage_down_5,42224,0.030551,0.03075,0.02733,0.034582,True
+score8_mean,resolution_worse_0.3,42224,0.064442,0.066607,0.06129,0.07235,True

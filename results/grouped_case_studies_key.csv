@@ -1,0 +1,93 @@
+case,candidate,assembly,selected_by,complex_id,category
+case_01,A,9yb0_1,B_coverage_first C2_q2_min N_grouped,PDB-CPX-227566,minimum and harmonic scores choose differently
+case_01,B,9nah_1,A_current,PDB-CPX-227566,minimum and harmonic scores choose differently
+case_02,A,8jr1_1,,PDB-CPX-157276,minimum and harmonic scores choose differently
+case_02,B,8j57_1,A_current B_coverage_first C2_q2_min N_grouped,PDB-CPX-157276,minimum and harmonic scores choose differently
+case_02,C,8j58_1,,PDB-CPX-157276,minimum and harmonic scores choose differently
+case_03,A,3cw2_1,B_coverage_first,PDB-CPX-187149,score selects a much more complete structure
+case_03,B,2qn6_1,A_current,PDB-CPX-187149,score selects a much more complete structure
+case_03,C,3cw2_3,C2_q2_min N_grouped,PDB-CPX-187149,score selects a much more complete structure
+case_03,D,2qmu_1,,PDB-CPX-187149,score selects a much more complete structure
+case_03,E,3cw2_4,,PDB-CPX-187149,score selects a much more complete structure
+case_03,F,3cw2_2,,PDB-CPX-187149,score selects a much more complete structure
+case_04,A,6u60_1,B_coverage_first C2_q2_min N_grouped,PDB-CPX-180446,score selects a much more complete structure
+case_04,B,5v0s_1,A_current,PDB-CPX-180446,score selects a much more complete structure
+case_04,C,7mqv_1,,PDB-CPX-180446,score selects a much more complete structure
+case_04,D,5uyy_2,,PDB-CPX-180446,score selects a much more complete structure
+case_04,E,5uyy_1,,PDB-CPX-180446,score selects a much more complete structure
+case_04,F,7mqv_2,,PDB-CPX-180446,score selects a much more complete structure
+case_05,A,3e3i_1,A_current B_coverage_first,PDB-CPX-150162,score lowers coverage
+case_05,B,3e2w_2,,PDB-CPX-150162,score lowers coverage
+case_05,C,3e1v_1,,PDB-CPX-150162,score lowers coverage
+case_05,D,4waj_1,C2_q2_min,PDB-CPX-150162,score lowers coverage
+case_05,E,3e3i_2,,PDB-CPX-150162,score lowers coverage
+case_05,F,3e31_1,,PDB-CPX-150162,score lowers coverage
+case_05,G,2a8d_2,N_grouped,PDB-CPX-150162,score lowers coverage
+case_05,H,3e2x_1,,PDB-CPX-150162,score lowers coverage
+case_06,A,9w2t_1,,PDB-CPX-129964,score lowers coverage
+case_06,B,6zbb_1,A_current B_coverage_first C2_q2_min N_grouped,PDB-CPX-129964,score lowers coverage
+case_07,A,9o7f_1,N_grouped,PDB-CPX-192504,score accepts much worse resolution
+case_07,B,9dry_1,,PDB-CPX-192504,score accepts much worse resolution
+case_07,C,9o7i_1,,PDB-CPX-192504,score accepts much worse resolution
+case_07,D,9r1p_1,A_current C2_q2_min,PDB-CPX-192504,score accepts much worse resolution
+case_07,E,9o7h_1,,PDB-CPX-192504,score accepts much worse resolution
+case_07,F,9o7d_1,B_coverage_first,PDB-CPX-192504,score accepts much worse resolution
+case_08,A,8b7v_1,N_grouped,PDB-CPX-132518,score switches from X-ray to EM
+case_08,B,1mpo_1,,PDB-CPX-132518,score switches from X-ray to EM
+case_08,C,1mal_1,,PDB-CPX-132518,score switches from X-ray to EM
+case_08,D,1mpm_1,,PDB-CPX-132518,score switches from X-ray to EM
+case_08,E,1mpn_1,,PDB-CPX-132518,score switches from X-ray to EM
+case_08,F,1mpq_1,,PDB-CPX-132518,score switches from X-ray to EM
+case_08,G,1af6_1,A_current B_coverage_first C2_q2_min,PDB-CPX-132518,score switches from X-ray to EM
+case_09,A,8k9e_1,N_grouped,PDB-CPX-107900,score switches from X-ray to EM
+case_09,B,9ilt_1,A_current B_coverage_first,PDB-CPX-107900,score switches from X-ray to EM
+case_09,C,8k9f_1,C2_q2_min,PDB-CPX-107900,score switches from X-ray to EM
+case_10,A,8w86_2,,PDB-CPX-123965,adding resolution to quality changes the choice
+case_10,B,6mff_1,A_current B_coverage_first,PDB-CPX-123965,adding resolution to quality changes the choice
+case_10,C,8w84_1,,PDB-CPX-123965,adding resolution to quality changes the choice
+case_10,D,8w83_2,,PDB-CPX-123965,adding resolution to quality changes the choice
+case_10,E,8w83_3,,PDB-CPX-123965,adding resolution to quality changes the choice
+case_10,F,9ejg_1,C2_q2_min N_grouped,PDB-CPX-123965,adding resolution to quality changes the choice
+case_10,G,8w83_4,,PDB-CPX-123965,adding resolution to quality changes the choice
+case_10,H,8w86_1,,PDB-CPX-123965,adding resolution to quality changes the choice
+case_11,A,4u0b_2,,PDB-CPX-141431,adding resolution to quality changes the choice
+case_11,B,4u0a_1,A_current B_coverage_first C2_q2_min N_grouped,PDB-CPX-141431,adding resolution to quality changes the choice
+case_11,C,6ay9_1,,PDB-CPX-141431,adding resolution to quality changes the choice
+case_11,D,4u0b_1,,PDB-CPX-141431,adding resolution to quality changes the choice
+case_11,E,4wym_1,,PDB-CPX-141431,adding resolution to quality changes the choice
+case_11,F,8cl1_1,,PDB-CPX-141431,adding resolution to quality changes the choice
+case_11,G,8gdv_1,,PDB-CPX-141431,adding resolution to quality changes the choice
+case_12,A,9yqp_1,A_current B_coverage_first,PDB-CPX-223987,score and coverage-first disagree
+case_12,B,9yrp_1,C2_q2_min N_grouped,PDB-CPX-223987,score and coverage-first disagree
+case_13,A,7pec_1,C2_q2_min N_grouped,PDB-CPX-149647,score and coverage-first disagree
+case_13,B,7peb_1,A_current B_coverage_first,PDB-CPX-149647,score and coverage-first disagree
+case_14,A,9zp3_1,,PDB-CPX-137490,"same method, better quality at similar coverage"
+case_14,B,5ezk_1,,PDB-CPX-137490,"same method, better quality at similar coverage"
+case_14,C,9zp4_1,C2_q2_min N_grouped,PDB-CPX-137490,"same method, better quality at similar coverage"
+case_14,D,9zp2_1,,PDB-CPX-137490,"same method, better quality at similar coverage"
+case_14,E,7mkp_1,A_current B_coverage_first,PDB-CPX-137490,"same method, better quality at similar coverage"
+case_14,F,8fix_1,,PDB-CPX-137490,"same method, better quality at similar coverage"
+case_14,G,3lu0_1,,PDB-CPX-137490,"same method, better quality at similar coverage"
+case_14,H,9zp1_1,,PDB-CPX-137490,"same method, better quality at similar coverage"
+case_15,A,6u1k_1,A_current B_coverage_first,PDB-CPX-175456,"same method, better quality at similar coverage"
+case_15,B,6u1j_1,,PDB-CPX-175456,"same method, better quality at similar coverage"
+case_15,C,6u1d_1,N_grouped,PDB-CPX-175456,"same method, better quality at similar coverage"
+case_15,D,6u1e_1,,PDB-CPX-175456,"same method, better quality at similar coverage"
+case_15,E,6u1c_1,,PDB-CPX-175456,"same method, better quality at similar coverage"
+case_15,F,6u1k_2,,PDB-CPX-175456,"same method, better quality at similar coverage"
+case_15,G,6u1f_1,C2_q2_min,PDB-CPX-175456,"same method, better quality at similar coverage"
+case_15,H,2fb9_1,,PDB-CPX-175456,"same method, better quality at similar coverage"
+case_16,A,7cvv_2,,PDB-CPX-120588,current representative retained
+case_16,B,7cvu_1,,PDB-CPX-120588,current representative retained
+case_16,C,7cvw_1,A_current B_coverage_first C2_q2_min N_grouped,PDB-CPX-120588,current representative retained
+case_16,D,7cvx_1,,PDB-CPX-120588,current representative retained
+case_16,E,7cvv_1,,PDB-CPX-120588,current representative retained
+case_16,F,7cvu_2,,PDB-CPX-120588,current representative retained
+case_17,A,1bhj_1,,PDB-CPX-141727,current representative retained
+case_17,B,3thr_1,A_current B_coverage_first C2_q2_min N_grouped,PDB-CPX-141727,current representative retained
+case_17,C,3ths_1,,PDB-CPX-141727,current representative retained
+case_17,D,1kia_1,,PDB-CPX-141727,current representative retained
+case_17,E,1d2h_1,,PDB-CPX-141727,current representative retained
+case_17,F,1d2c_2,,PDB-CPX-141727,current representative retained
+case_17,G,2idj_1,,PDB-CPX-141727,current representative retained
+case_17,H,1xva_1,,PDB-CPX-141727,current representative retained

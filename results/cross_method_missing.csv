@@ -1,0 +1,11 @@
+method,missing_fit,entries
+electron crystallography,none,4
+electron microscopy,inclusion_loss,1
+electron microscopy,none,753
+electron microscopy,q_loss,5
+electron microscopy,q_loss;inclusion_loss,4
+hybrid,none,1
+solution nmr,none,4
+x-ray diffraction,none,483
+x-ray diffraction,rfree,49
+x-ray diffraction,rfree;rsr;rscc_loss,46

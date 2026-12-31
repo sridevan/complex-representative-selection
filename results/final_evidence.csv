@@ -1,0 +1,9 @@
+method,evidence,entries
+electron microscopy,complete,9939
+electron microscopy,emdb_q_score,60
+electron microscopy,none,49
+x-ray diffraction,complete,18765
+x-ray diffraction,none,304
+x-ray diffraction,reported_only,534
+x-ray diffraction,reported_rfree,488
+x-ray diffraction,rsrz_only,213

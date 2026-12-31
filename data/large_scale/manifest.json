@@ -1,0 +1,26 @@
+{
+  "frozen_utc": "2026-12-31T00:23:21+00:00",
+  "sha256": "684c60d0f8a3b1e1b70b18fef3b0d6095ae9162984cf7a9d315ad3068cce7da4",
+  "seed": 20270401,
+  "fraction": 0.15,
+  "population": {
+    "homomer": 17454,
+    "monomer": 17010,
+    "heteromer": 8086
+  },
+  "sample": {
+    "homomer": 2618,
+    "monomer": 2552,
+    "heteromer": 1213
+  },
+  "strata": 56,
+  "score": "phase2-raw-v1",
+  "policy": "phase2-policy-v2",
+  "inputs": {
+    "coverage_zip": "66865e751da3bd07ad6e7cf58a62c68fc372c0b59283a8fe38fa339f2d427c48",
+    "complexes_zip": "e138e75758f2be417829f4f98a52ec0e2cc916242d33e626a7784127a452b8a0",
+    "entry_methods": "298bc78a5ca65c3f64db3857622fd0af2355da58a8d5ba3dc398881a6be56b35",
+    "negative_score_examples": "5de2384f991eb982842082280be168804b713f544a09e32e36e90ace02ffe3c0"
+  },
+  "note": "written before any quality value of the new complexes was retrieved"
+}

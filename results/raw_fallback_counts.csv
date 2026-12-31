@@ -1,0 +1,7 @@
+group,earlier,raw_official_fallback,raw_ratio,M_rfree_fallback
+em_only,False,36,19,11
+em_only,True,0,0,0
+mixed,False,208,26,9
+mixed,True,32,6,4
+xray_only,False,129,12,7
+xray_only,True,0,0,0

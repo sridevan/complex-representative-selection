@@ -1,0 +1,54 @@
+name: tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  quick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.lock
+      - run: pip install -r requirements.lock && pip install -e . --no-deps
+      - run: pytest -q
+      - run: python scripts/verify_benchmark.py quick
+      - run: python scripts/data_manifest.py --check
+  phase3:
+    needs: quick
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.lock
+      - run: pip install -r requirements.lock && pip install -e . --no-deps
+      - run: python scripts/run_large_scale.py
+      - run: python scripts/verify_benchmark.py full
+      - run: git diff --exit-code -- results ':!results/*.parquet'
+      - run: jupyter nbconvert --to notebook --execute --output-dir /tmp/notebooks notebooks/*.ipynb
+  earlier-phases:
+    needs: quick
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.lock
+      - run: pip install -r requirements.lock && pip install -e . --no-deps
+      - run: |
+          for step in analyse_coverage run_benchmark run_grouped_benchmark run_cross_method_benchmark run_final_assessment \
+                      calibrate_raw_score run_raw_metrics_assessment run_policy_assessment run_reconciliation; do
+            python "scripts/$step.py"
+          done
+      - run: git diff --exit-code -- results ':!results/*.parquet'
+      - run: jupyter nbconvert --to notebook --execute --output-dir /tmp/notebooks notebooks/history/*.ipynb

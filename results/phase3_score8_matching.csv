@@ -1,0 +1,5 @@
+kind,candidates,with_score8,with_S,with_both,ambiguous_zero,not_in_export,negative_mean
+all,48326,48098,46023,45803,139,89,26403
+heteromer,5752,5687,5624,5565,48,17,4329
+homomer,15646,15565,15113,15032,66,15,9919
+monomer,26928,26846,25286,25206,25,57,12155

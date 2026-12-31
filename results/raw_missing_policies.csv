@@ -1,0 +1,13 @@
+group,strategy,complexes,changed,picks_em,xray_to_em,em_to_xray,coverage_better,coverage_worse,resolution_better,resolution_worse,geometry_better,geometry_worse,fit_better,fit_worse,no_gain,only_worse,worse_on_two,resolution_worse_1A_no_coverage_gain,mean_d_c_min
+holdout/em_only,raw_ratio,996,324,996,0,0,106,1,30,90,144,40,57,84,74,15,6,2,0.025509
+holdout/em_only,raw_official_only,996,333,996,0,0,106,1,30,93,145,42,57,85,82,18,7,2,0.025482
+holdout/em_only,raw_official_fallback,996,320,996,0,0,105,1,30,90,142,41,57,84,73,15,6,2,0.025362
+holdout/em_only,raw_no_fallback,996,333,996,0,0,106,1,30,93,145,41,57,85,82,19,7,2,0.02545
+holdout/mixed,raw_ratio,1096,671,518,417,14,318,14,60,357,386,120,65,47,80,20,4,17,0.116041
+holdout/mixed,raw_official_only,1096,704,544,443,14,318,19,60,386,410,125,66,48,91,32,14,30,0.113509
+holdout/mixed,raw_official_fallback,1096,576,471,370,14,299,10,52,316,298,124,43,47,77,22,4,12,0.112447
+holdout/mixed,raw_no_fallback,1096,685,531,430,14,318,16,60,366,399,120,66,46,83,22,6,19,0.115409
+holdout/xray_only,raw_ratio,999,361,0,0,0,29,0,12,62,130,20,97,25,170,11,5,2,0.009993
+holdout/xray_only,raw_official_only,999,361,0,0,0,27,3,12,71,126,24,93,32,177,22,10,3,0.008943
+holdout/xray_only,raw_official_fallback,999,314,0,0,0,26,1,12,50,110,17,78,26,155,10,4,2,0.009259
+holdout/xray_only,raw_no_fallback,999,364,0,0,0,29,1,12,65,131,22,97,26,172,13,7,2,0.009986

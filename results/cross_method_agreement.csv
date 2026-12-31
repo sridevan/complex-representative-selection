@@ -1,0 +1,16 @@
+first,second,same_assembly,same_method,complexes
+A_current,B_coverage_first,105,108,135
+A_current,C2_q2_min,43,80,135
+A_current,N_grouped,27,58,135
+A_current,P_additive,57,86,135
+A_current,M_shared,46,83,135
+B_coverage_first,C2_q2_min,50,87,135
+B_coverage_first,N_grouped,35,67,135
+B_coverage_first,P_additive,58,87,135
+B_coverage_first,M_shared,52,88,135
+C2_q2_min,N_grouped,90,106,135
+C2_q2_min,P_additive,81,109,135
+C2_q2_min,M_shared,100,119,135
+N_grouped,P_additive,65,95,135
+N_grouped,M_shared,81,104,135
+P_additive,M_shared,91,116,135

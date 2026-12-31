@@ -1,0 +1,14 @@
+kind,outcome,complexes
+heteromer,compared,1161
+heteromer,current without S,25
+heteromer,current without either score,1
+heteromer,current without score 8,19
+heteromer,fewer than two candidates with both scores,7
+homomer,compared,2534
+homomer,current without S,58
+homomer,current without score 8,14
+homomer,fewer than two candidates with both scores,12
+monomer,compared,2267
+monomer,current without S,204
+monomer,current without score 8,10
+monomer,fewer than two candidates with both scores,71

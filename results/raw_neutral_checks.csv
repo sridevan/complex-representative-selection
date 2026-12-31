@@ -1,0 +1,46 @@
+check,strategy,group,changed,only_worse
+without fit,coverage_first,em_only,65,7
+without fit,coverage_first,mixed,208,10
+without fit,coverage_first,xray_only,49,10
+RSRZ as X-ray fit,coverage_first,em_only,65,7
+RSRZ as X-ray fit,coverage_first,mixed,208,11
+RSRZ as X-ray fit,coverage_first,xray_only,49,8
+RSRZ better / worse,coverage_first,em_only,0,0
+RSRZ better / worse,coverage_first,mixed,16,15
+RSRZ better / worse,coverage_first,xray_only,19,11
+without fit,Q2,em_only,257,12
+without fit,Q2,mixed,724,69
+without fit,Q2,xray_only,420,64
+RSRZ as X-ray fit,Q2,em_only,257,12
+RSRZ as X-ray fit,Q2,mixed,724,48
+RSRZ as X-ray fit,Q2,xray_only,420,25
+RSRZ better / worse,Q2,em_only,0,0
+RSRZ better / worse,Q2,mixed,113,26
+RSRZ better / worse,Q2,xray_only,127,21
+without fit,M_rfree_fallback,em_only,222,27
+without fit,M_rfree_fallback,mixed,623,41
+without fit,M_rfree_fallback,xray_only,419,69
+RSRZ as X-ray fit,M_rfree_fallback,em_only,222,27
+RSRZ as X-ray fit,M_rfree_fallback,mixed,623,31
+RSRZ as X-ray fit,M_rfree_fallback,xray_only,419,38
+RSRZ better / worse,M_rfree_fallback,em_only,0,0
+RSRZ better / worse,M_rfree_fallback,mixed,107,39
+RSRZ better / worse,M_rfree_fallback,xray_only,119,21
+without fit,raw_ratio,em_only,324,17
+without fit,raw_ratio,mixed,671,26
+without fit,raw_ratio,xray_only,361,20
+RSRZ as X-ray fit,raw_ratio,em_only,324,17
+RSRZ as X-ray fit,raw_ratio,mixed,671,26
+RSRZ as X-ray fit,raw_ratio,xray_only,361,12
+RSRZ better / worse,raw_ratio,em_only,0,0
+RSRZ better / worse,raw_ratio,mixed,77,28
+RSRZ better / worse,raw_ratio,xray_only,96,23
+without fit,raw_additive,em_only,261,8
+without fit,raw_additive,mixed,540,22
+without fit,raw_additive,xray_only,349,16
+RSRZ as X-ray fit,raw_additive,em_only,261,8
+RSRZ as X-ray fit,raw_additive,mixed,540,21
+RSRZ as X-ray fit,raw_additive,xray_only,349,9
+RSRZ better / worse,raw_additive,em_only,0,0
+RSRZ better / worse,raw_additive,mixed,81,30
+RSRZ better / worse,raw_additive,xray_only,88,20

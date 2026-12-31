@@ -1,0 +1,37 @@
+test,margin,group,complexes,changes
+values from the other source,False,em_only,1000,37
+values from the other source,False,mixed,1243,86
+values from the other source,False,xray_only,1000,44
+values from the other source,True,em_only,1000,2
+values from the other source,True,mixed,1243,4
+values from the other source,True,xray_only,1000,4
+entries of 2022 added,False,em_only,375,23
+entries of 2022 added,False,mixed,1069,122
+entries of 2022 added,False,xray_only,885,10
+entries of 2023 added,False,em_only,514,39
+entries of 2023 added,False,mixed,1129,140
+entries of 2023 added,False,xray_only,912,11
+entries of 2024 added,False,em_only,669,53
+entries of 2024 added,False,mixed,1181,150
+entries of 2024 added,False,xray_only,945,6
+entries of 2025 added,False,em_only,845,53
+entries of 2025 added,False,mixed,1218,124
+entries of 2025 added,False,xray_only,971,3
+entries of 2026 added,False,em_only,983,9
+entries of 2026 added,False,mixed,1243,33
+entries of 2026 added,False,xray_only,995,2
+entries of 2022 added,True,em_only,375,15
+entries of 2022 added,True,mixed,1069,94
+entries of 2022 added,True,xray_only,885,9
+entries of 2023 added,True,em_only,514,21
+entries of 2023 added,True,mixed,1129,107
+entries of 2023 added,True,xray_only,912,7
+entries of 2024 added,True,em_only,669,38
+entries of 2024 added,True,mixed,1181,114
+entries of 2024 added,True,xray_only,945,3
+entries of 2025 added,True,em_only,845,37
+entries of 2025 added,True,mixed,1218,83
+entries of 2025 added,True,xray_only,971,2
+entries of 2026 added,True,em_only,983,6
+entries of 2026 added,True,mixed,1243,20
+entries of 2026 added,True,xray_only,995,1

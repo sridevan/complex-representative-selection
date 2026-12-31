@@ -1,0 +1,8 @@
+item,matched,total
+physical core chain copies,938248,944889
+assemblies with every core chain scored,292633,294431
+complexes with two or more scored candidates,42307,42550
+current representatives scored,42246,42550
+complexes compared (both conditions),42224,42550
+complexes with every candidate scored,41959,42550
+assembly chain identifiers that differ from the source chain,341200,944889

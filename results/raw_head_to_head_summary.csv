@@ -1,0 +1,7 @@
+first,second,group,complexes,different_assembly,first_em_second_xray,first_xray_second_em,coverage_first,coverage_second,resolution_first,resolution_second,geometry_first,geometry_second,fit_first,fit_second,first_only_better,second_only_better,used_fallback
+raw_ratio,M_rfree_fallback,em_only,996,202,0,0,48,1,14,67,90,24,5,68,55,14,5
+raw_ratio,M_rfree_fallback,mixed,1096,314,131,33,119,2,48,172,108,96,23,35,47,20,13
+raw_ratio,M_rfree_fallback,xray_only,999,161,0,0,14,0,51,16,44,30,29,24,60,7,4
+raw_ratio,Q2,em_only,996,171,0,0,43,1,9,62,53,37,38,34,50,15,6
+raw_ratio,Q2,mixed,1096,349,68,87,109,4,106,119,86,138,55,35,92,22,15
+raw_ratio,Q2,xray_only,999,181,0,0,13,0,68,12,34,46,72,18,81,9,6

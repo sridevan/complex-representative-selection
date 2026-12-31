@@ -1,0 +1,7 @@
+outcome,strategy,minus_M_shared,low,high
+xray_to_em,C2_q2_min,4,-3.0,11.0
+xray_to_em,N_grouped,28,19.0,38.0
+xray_to_em,P_additive,-6,-14.0,1.0
+switch_no_benefit,C2_q2_min,2,-3.0,8.0
+switch_no_benefit,N_grouped,17,9.0,26.0
+switch_no_benefit,P_additive,5,0.0,11.0

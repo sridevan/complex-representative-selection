@@ -1,0 +1,5 @@
+group,complexes,compared,current_without_score8,current_without_S,with_candidates_without_score8,with_candidates_without_S,candidates_without_score8,candidates_without_S
+em_only,1000,983,3,12,4,27,6,38
+mixed,1243,1207,8,25,61,190,205,918
+safeguard_test,270,256,1,11,4,34,6,89
+xray_only,1000,987,2,7,4,22,4,94

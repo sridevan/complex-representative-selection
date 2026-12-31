@@ -1,0 +1,11 @@
+complex_id,assembly,method,resolution,c_min,S
+PDB-CPX-132263,4aq5_1,electron microscopy,6.2,0.708812,0.044127
+PDB-CPX-132263,4aq9_1,electron microscopy,6.2,0.708812,0.044108
+PDB-CPX-132263,4boi_1,electron microscopy,41.0,0.708812,0.013835
+PDB-CPX-132263,4bon_1,electron microscopy,40.0,0.708812,0.014109
+PDB-CPX-132263,4boo_1,electron microscopy,42.0,0.708812,0.013568
+PDB-CPX-132263,4bor_1,electron microscopy,42.0,0.708812,0.01357
+PDB-CPX-132263,4bot_1,electron microscopy,42.0,0.708812,0.013567
+PDB-CPX-150595,3iyz_1,electron crystallography,10.0,0.690402,
+PDB-CPX-154740,2hi5_1,electron microscopy,8.0,0.575342,0.031442
+PDB-CPX-171714,4an5_1,electron microscopy,8.8,0.719136,0.040231

@@ -1,0 +1,13 @@
+set,replacement_rule,safeguard,complexes,candidates_excluded,selections_affected,worse_than_6A_despite_4A,coverage_lost_5,coverage_lost_20,ends_below_10pct,em_to_xray,coverage_gain_vs_current_lost,coverage_first_decides
+examined,False,none,3243,0,0,7,0,0,0,0,0,63
+safeguard_test,False,none,270,0,0,11,0,0,0,0,0,9
+examined,False,original,3243,374,7,0,7,7,3,5,5,63
+safeguard_test,False,original,270,274,11,0,9,7,3,0,7,10
+examined,False,corrected,3243,374,7,0,7,7,3,5,5,63
+safeguard_test,False,corrected,270,264,10,1,9,7,3,0,7,9
+examined,True,none,3243,0,0,7,0,0,0,0,0,63
+safeguard_test,True,none,270,0,0,10,0,0,0,0,0,9
+examined,True,original,3243,374,7,0,7,7,3,5,5,63
+safeguard_test,True,original,270,274,10,0,8,6,3,0,6,10
+examined,True,corrected,3243,374,7,0,7,7,3,5,5,63
+safeguard_test,True,corrected,270,264,9,1,8,6,3,0,6,9

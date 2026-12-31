@@ -1,0 +1,70 @@
+kind,strategy,near,complexes
+heteromer,M_simplified,best resolved,22
+heteromer,M_simplified,both,4
+heteromer,M_simplified,most complete,25
+heteromer,M_simplified,neither,3
+heteromer,S,best resolved,5
+heteromer,S,both,4
+heteromer,S,most complete,43
+heteromer,S,neither,2
+heteromer,S+policy_v2,best resolved,16
+heteromer,S+policy_v2,both,3
+heteromer,S+policy_v2,most complete,33
+heteromer,S+policy_v2,neither,2
+heteromer,coverage_first,best resolved,38
+heteromer,coverage_first,most complete,13
+heteromer,coverage_first,neither,3
+heteromer,current,best resolved,49
+heteromer,current,most complete,1
+heteromer,current,neither,4
+heteromer,score8_mean,best resolved,44
+heteromer,score8_mean,both,2
+heteromer,score8_mean,most complete,3
+heteromer,score8_mean,neither,5
+homomer,M_simplified,best resolved,66
+homomer,M_simplified,both,7
+homomer,M_simplified,most complete,51
+homomer,M_simplified,neither,7
+homomer,S,best resolved,45
+homomer,S,both,6
+homomer,S,most complete,77
+homomer,S,neither,3
+homomer,S+policy_v2,best resolved,61
+homomer,S+policy_v2,both,3
+homomer,S+policy_v2,most complete,65
+homomer,S+policy_v2,neither,2
+homomer,coverage_first,best resolved,77
+homomer,coverage_first,both,3
+homomer,coverage_first,most complete,45
+homomer,coverage_first,neither,6
+homomer,current,best resolved,123
+homomer,current,most complete,4
+homomer,current,neither,4
+homomer,score8_mean,best resolved,106
+homomer,score8_mean,both,3
+homomer,score8_mean,most complete,12
+homomer,score8_mean,neither,10
+monomer,M_simplified,best resolved,54
+monomer,M_simplified,both,6
+monomer,M_simplified,most complete,77
+monomer,M_simplified,neither,9
+monomer,S,best resolved,30
+monomer,S,both,5
+monomer,S,most complete,109
+monomer,S,neither,2
+monomer,S+policy_v2,best resolved,41
+monomer,S+policy_v2,both,5
+monomer,S+policy_v2,most complete,98
+monomer,S+policy_v2,neither,2
+monomer,coverage_first,best resolved,98
+monomer,coverage_first,both,2
+monomer,coverage_first,most complete,44
+monomer,coverage_first,neither,2
+monomer,current,best resolved,138
+monomer,current,both,2
+monomer,current,most complete,4
+monomer,current,neither,2
+monomer,score8_mean,best resolved,103
+monomer,score8_mean,both,4
+monomer,score8_mean,most complete,24
+monomer,score8_mean,neither,15

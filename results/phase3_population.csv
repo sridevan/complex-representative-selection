@@ -1,0 +1,13 @@
+kind,method_group,population,sampled,seen_before
+heteromer,em,1711,257,135
+heteromer,mixed,293,44,44
+heteromer,other,368,55,4
+heteromer,xray,5714,857,55
+homomer,em,1186,177,85
+homomer,mixed,663,100,100
+homomer,other,644,98,10
+homomer,xray,14961,2243,111
+monomer,em,279,41,15
+monomer,mixed,287,43,43
+monomer,other,3047,458,2
+monomer,xray,13397,2010,63
