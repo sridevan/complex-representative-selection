@@ -9,6 +9,7 @@ Run them from the repository folder. Only the `fetch_*` scripts use the network.
 | `verify_benchmark.py quick` | check the method on 58 included complexes |
 | **`run_large_scale.py`** | compare all methods on the 15% sample; writes `results/phase3_*` |
 | `verify_benchmark.py full` | compare those tables with the published numbers |
+| `compare_results.py` | compare regenerated tables with the committed ones, allowing for rounding |
 | `data_manifest.py` | check or list the data files |
 | `prepare_large_scale.py` | draw the sample, or confirm the frozen one (needs `data/processed/`) |
 | `prepare_score8.py` | match stored `ranking_score_8` values to assemblies (needs the exports) |

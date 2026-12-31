@@ -31,7 +31,8 @@ jobs:
       - run: pip install -r requirements.lock && pip install -e . --no-deps
       - run: python scripts/run_large_scale.py
       - run: python scripts/verify_benchmark.py full
-      - run: git diff --exit-code -- results ':!results/*.parquet'
+      - run: python scripts/compare_results.py
+      - run: git diff --exit-code -- 'results/*.json'
       - run: jupyter nbconvert --to notebook --execute --output-dir /tmp/notebooks notebooks/*.ipynb
   earlier-phases:
     needs: quick
@@ -50,5 +51,6 @@ jobs:
                       calibrate_raw_score run_raw_metrics_assessment run_policy_assessment run_reconciliation; do
             python "scripts/$step.py"
           done
-      - run: git diff --exit-code -- results ':!results/*.parquet'
+      - run: python scripts/compare_results.py
+      - run: git diff --exit-code -- 'results/*.json'
       - run: jupyter nbconvert --to notebook --execute --output-dir /tmp/notebooks notebooks/history/*.ipynb

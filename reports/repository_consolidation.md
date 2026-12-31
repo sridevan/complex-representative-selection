@@ -53,7 +53,7 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/08_large_scale_ben
 
 - `verify_benchmark.py`, `data_manifest.py` and `data/fixtures/`.
 - `config/phase3_reference.json`, with numbers taken from the Phase 3 report.
-- 12 new tests.
+- 13 new tests.
 
 **Organisation**
 
@@ -124,10 +124,11 @@ Rebuilding the frozen data from the original exports is a third option for anyon
 
 - **Dependencies:** one unused direct dependency (`nbformat`) was removed from `pyproject.toml`. The locked versions are unchanged.
 - **A fresh installation** from a clean copy works (Python 3.11, macOS).
-- **Tests:** 132 of 132 pass. They cover every item requested in the brief.
+- **Tests:** 133 of 133 pass. They cover every item requested in the brief.
 - **Changes are detected:** tests confirm that the quick check fails if the R-free coefficient or the 10% rule is changed.
 - **Notebooks:** all 8 run without errors.
-- **GitHub Actions:** three jobs (quick check, Phase 3, earlier phases), all without data downloads. Every step was run locally, **but not on GitHub or Linux**. Small numerical differences on Linux are possible and would show in the first run.
+- **GitHub Actions:** three jobs on Linux (quick check, Phase 3, earlier phases), all without data downloads.
+- **Difference between macOS and Linux:** some Phase 2 numbers differ in the last digit. In the two Phase 1 case lists (`case_studies_*.csv`), the extra examples shown differ when candidates have equal coverage. The automated comparison allows for rounding and leaves out these two lists. No Phase 3 table is affected.
 
 ## 8. Scientific regression checks
 

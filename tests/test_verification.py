@@ -24,3 +24,10 @@ def test_a_changed_setting_is_detected(monkeypatch, section, key, value):
     check = vb.Checks()
     vb.quick(check)
     assert check.failed
+
+
+def test_result_comparison_accepts_rounding_but_not_a_changed_value_or_selection():
+    from compare_results import difference
+    old = b"assembly,score\n1abc_1,0.123456789012345\n"
+    assert difference(old, b"assembly,score\n1abc_1,0.123456789012346\n", "csv") == ""
+    assert difference(old, b"assembly,score\n1abc_1,0.1235\n", "csv") and difference(old, b"assembly,score\n1abc_2,0.123456789012345\n", "csv")
